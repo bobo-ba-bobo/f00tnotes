@@ -34,5 +34,16 @@
     "createdAt": "2026-07-06T00:00:00.000Z",
     "updatedAt": "2026-07-06T00:00:00.000Z",
     "url": "/research/top-30-unicorns"
+  },
+  {
+    "id": "ai-gaming-vc-overview",
+    "title": "AI Gaming: A VC Market Overview",
+    "subtitle": "Where the money goes, and why developers are pushing back",
+    "category": "Markets",
+    "status": "draft",
+    "createdBy": "Draft (Claude)",
+    "createdAt": "2026-12-06T00:00:00.000Z",
+    "updatedAt": "2026-12-06T00:00:00.000Z",
+    "url": "/research/ai-gaming-vc-overview"
   }
 ]
