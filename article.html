@@ -113,6 +113,16 @@
     .art-body pre{background:var(--bg-raised);border:1px solid var(--border-s);border-radius:6px;padding:18px 20px;overflow-x:auto;margin:0 0 22px;}
     .art-body pre code{background:none;border:none;padding:0;font-size:13px;line-height:1.7;}
     .art-body hr{border:none;border-top:1px solid var(--border-s);margin:40px 0;}
+    .art-body table{width:100%;border-collapse:collapse;margin:8px 0 30px;font-size:14.5px;line-height:1.65;}
+    .art-body th{font-family:'IBMPlexMono',monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3);text-align:left;vertical-align:top;padding:0 20px 12px 0;border-bottom:1px solid var(--border);}
+    .art-body td{color:var(--text-2);text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-bottom:1px solid var(--border-s);}
+    .art-body th:last-child,.art-body td:last-child{padding-right:0;}
+    .art-body td:first-child{color:var(--text-1);font-weight:600;min-width:118px;}
+    @media (max-width:600px){
+      .art-body table{font-size:13px;}
+      .art-body th,.art-body td{padding-right:14px;}
+      .art-body td:first-child{min-width:84px;}
+    }
 
     footer{max-width:1216px;margin:0 auto;border-top:1px solid var(--border-s);padding:32px var(--pad);display:flex;align-items:center;justify-content:space-between;}
     .footer-brand img{height:20px;width:auto;display:block;}
