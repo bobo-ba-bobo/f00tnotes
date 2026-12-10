@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0C0C0C"/>
+  <text x="80" y="110" font-family="monospace" font-size="26" letter-spacing="6" fill="#888888">F00TNOTES&#185; &#183; NO. 004</text>
+  <text x="80" y="230" font-family="sans-serif" font-size="92" font-weight="600" fill="#F0F0F0">The 90% Margin</text>
+  <text x="80" y="330" font-family="sans-serif" font-size="92" font-weight="600" fill="#F0F0F0">Is Dead</text>
+  <rect x="80" y="430" width="900" height="34" fill="#E8F5E0"/>
+  <text x="80" y="420" font-family="monospace" font-size="24" fill="#888888">CLASSIC SAAS &#183; ~90%</text>
+  <rect x="80" y="560" width="520" height="34" fill="#B33A2B"/>
+  <text x="80" y="550" font-family="monospace" font-size="24" fill="#888888">AI-NATIVE &#183; ~50%</text>
+  <text x="80" y="700" font-family="sans-serif" font-size="30" fill="#888888">Why AI rewrites SaaS economics</text>
+</svg>

@@ -1,4 +1,4 @@
-/* f00tnotes glossary - single source of truth
+/* f00tnotes glossary data.
  * Bilingual: English fields + parallel <field>_ko (Korean). Renderer (glossary.js)
  * picks _ko when the language toggle is Korean, otherwise the English field.
  *   slug       - URL id (/glossary/<slug>)
@@ -738,6 +738,270 @@ window.F00T_GLOSSARY = {
       ],
       analogy: 'Knowing where your hand is without looking, and the fingertips that finally grip the cup.',
       analogy_ko: '보지 않고도 손의 위치를 아는 감각과, 마침내 컵을 쥐는 손끝.'
+    },
+    {
+      slug: 'saas',
+      term: 'SaaS',
+      term_ko: 'SaaS',
+      aliases: ['SaaS'],
+      aliases_ko: ['SaaS'],
+      category: 'Business',
+      difficulty: 1,
+      hover: 'Software you rent by subscription over the internet instead of buying and installing once.',
+      hover_ko: '한 번 사서 설치하는 대신, 인터넷으로 구독해 빌려 쓰는 소프트웨어.',
+      infographic: 'old way: buy a box, install it, own it\nSaaS:    rent access monthly, it lives on their servers',
+      body: [
+        'SaaS stands for software as a service. Instead of buying a program and running it on your own computers, you pay a recurring subscription and use it through a browser, while the vendor runs it on their servers.',
+        'The subscription matters more than the technology. It turned software revenue into something that repeats every year, which made companies predictable, financeable, and valuable in a way one-time license sales never were.'
+      ],
+      body_ko: [
+        'SaaS는 서비스형 소프트웨어라는 뜻이다. 프로그램을 사서 내 컴퓨터에 설치하는 대신, 정기 구독료를 내고 브라우저로 쓰며, 실행은 벤더의 서버에서 이뤄진다.',
+        '기술보다 구독이 중요하다. 소프트웨어 매출이 매년 반복되는 것으로 바뀌면서, 기업은 일회성 라이선스 판매 시절에는 없던 예측 가능성과 자금 조달 가능성을 얻었다.'
+      ],
+      analogy: 'Renting an apartment with utilities included instead of buying a house and maintaining it yourself.',
+      analogy_ko: '집을 사서 직접 관리하는 대신, 관리비가 포함된 집을 빌려 사는 것.'
+    },
+    {
+      slug: 'gross-margin',
+      term: 'Gross Margin',
+      term_ko: '매출총이익률',
+      aliases: ['gross margins', 'gross margin'],
+      aliases_ko: ['매출총이익률'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'Of each dollar of revenue, how much is left after the direct cost of delivering the product.',
+      hover_ko: '매출 1달러 중, 제품을 전달하는 직접 비용을 빼고 얼마가 남는가.',
+      infographic: 'revenue $100 - direct cost $10 = $90 left -> 90% gross margin\nrevenue $100 - direct cost $50 = $50 left -> 50% gross margin',
+      body: [
+        'Gross margin is revenue minus the direct cost of delivering the product, divided by revenue. It does not include salaries for sales, marketing, or building new features. It only asks: what does it cost to serve the customers you already have?',
+        'Classic software had gross margins of 80 to 90 percent because serving one more customer cost almost nothing. AI products pay for compute on every request, so their margins land far lower. That gap is the subject of this piece.'
+      ],
+      body_ko: [
+        '매출총이익률은 매출에서 제품을 전달하는 직접 비용을 빼고 매출로 나눈 값이다. 영업과 마케팅, 새 기능 개발 인건비는 포함되지 않는다. 이미 있는 고객을 상대하는 데 얼마가 드는가만 묻는다.',
+        '고전적인 소프트웨어는 고객 한 명이 늘어도 비용이 거의 들지 않아 80~90%였다. AI 제품은 모든 요청에 컴퓨트 비용을 내므로 훨씬 낮게 나온다. 그 간격이 이 글의 주제다.'
+      ],
+      analogy: 'A bakery that keeps 90 cents of every dollar after flour and ovens, versus one that keeps 50.',
+      analogy_ko: '밀가루와 오븐 비용을 빼고 1달러 중 90센트가 남는 빵집과 50센트가 남는 빵집의 차이.'
+    },
+    {
+      slug: 'marginal-cost',
+      term: 'Marginal Cost',
+      term_ko: '한계비용',
+      aliases: ['marginal cost'],
+      aliases_ko: ['한계비용'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'What it costs to serve one additional customer or one additional request.',
+      hover_ko: '고객 한 명, 또는 요청 하나를 추가로 상대하는 데 드는 비용.',
+      infographic: 'one more software user:   ~$0\none more AI request:      real compute, billed every time',
+      body: [
+        'Marginal cost is the cost of one more unit: one more customer, one more request, one more ticket resolved. It ignores everything already spent building the product and asks only what the next unit adds.',
+        'Software was famous for near-zero marginal cost, which is why it scaled so profitably. AI breaks that: every additional request burns metered compute, so the next unit always costs something.'
+      ],
+      body_ko: [
+        '한계비용은 한 단위가 더 늘어날 때의 비용이다. 고객 한 명, 요청 하나, 해결되는 티켓 하나. 제품을 만드는 데 이미 쓴 돈은 무시하고, 다음 단위가 무엇을 더하는지만 묻는다.',
+        '소프트웨어는 한계비용이 거의 0이라 유명했고, 그래서 규모가 커질수록 수익성이 좋아졌다. AI는 그것을 깬다. 요청이 하나 늘 때마다 계량되는 컴퓨트가 타므로, 다음 단위는 항상 비용이 든다.'
+      ],
+      analogy: 'One more person watching a recorded video costs nothing; one more person at a live class needs a chair, a teacher, and time.',
+      analogy_ko: '녹화 영상을 한 명이 더 보는 건 비용이 없지만, 실시간 수업에 한 명이 더 오면 의자와 선생님과 시간이 필요하다.'
+    },
+    {
+      slug: 'multi-tenancy',
+      term: 'Multi-tenancy',
+      term_ko: '멀티테넌시',
+      aliases: ['multi-tenancy'],
+      aliases_ko: ['멀티테넌시'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'One shared copy of the software serves every customer at once, instead of a separate copy each.',
+      hover_ko: '고객마다 별도 사본이 아니라, 공유된 하나의 소프트웨어가 모든 고객을 동시에 상대하는 구조.',
+      infographic: 'before: [copy][copy][copy]  one per customer\nSaaS:   [ one shared system ] -> every customer',
+      body: [
+        'Multi-tenancy means a single codebase and a single infrastructure serve all customers simultaneously, with their data kept separate inside it. It is the technical essence of SaaS.',
+        'Earlier hosted software gave each customer their own copy, so costs never fell with scale. Sharing one system is what made serving the next customer nearly free.'
+      ],
+      body_ko: [
+        '멀티테넌시는 하나의 코드베이스와 하나의 인프라가 모든 고객을 동시에 상대하고, 데이터만 그 안에서 분리되는 구조다. SaaS의 기술적 본질이다.',
+        '이전의 호스팅 소프트웨어는 고객마다 사본을 줘서 규모가 커져도 비용이 줄지 않았다. 하나의 시스템을 공유한 것이 다음 고객을 거의 공짜로 만든 이유다.'
+      ],
+      analogy: 'An apartment building with shared plumbing and elevators, instead of a separate house built for every tenant.',
+      analogy_ko: '세입자마다 집을 따로 짓는 대신, 배관과 엘리베이터를 공유하는 아파트 건물.'
+    },
+    {
+      slug: 'arr',
+      term: 'ARR',
+      term_ko: 'ARR (연간 반복 매출)',
+      aliases: ['ARR'],
+      aliases_ko: ['ARR'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'Annual recurring revenue: subscription revenue expressed as a yearly run rate.',
+      hover_ko: '연간 반복 매출. 구독 매출을 1년 단위 속도로 환산한 값.',
+      infographic: '$10,000/month in subscriptions -> $120,000 ARR',
+      body: [
+        'ARR, annual recurring revenue, takes recurring subscription revenue and expresses it as a yearly figure. A company collecting $10,000 a month in subscriptions has $120,000 of ARR.',
+        'Investors loved ARR because it looked like locked-in revenue. When much of that revenue is usage-based rather than fixed subscription, ARR becomes closer to a forecast than a promise.'
+      ],
+      body_ko: [
+        'ARR은 연간 반복 매출로, 반복되는 구독 매출을 1년 단위 수치로 환산한 것이다. 월 1만 달러의 구독 매출을 걷는 회사의 ARR은 12만 달러다.',
+        '투자자들이 ARR을 사랑한 이유는 확정된 매출처럼 보였기 때문이다. 그 매출의 큰 부분이 고정 구독이 아니라 사용량 기반이면, ARR은 약속보다 예측에 가까워진다.'
+      ],
+      analogy: 'A salary quoted yearly even though it arrives monthly, except usage-based ARR is a salary that changes with overtime.',
+      analogy_ko: '월급을 연봉으로 말하는 것과 비슷하다. 다만 사용량 기반 ARR은 야근에 따라 변하는 연봉이다.'
+    },
+    {
+      slug: 'seat-pricing',
+      term: 'Seat Pricing',
+      term_ko: '시트 가격',
+      aliases: ['seat pricing'],
+      aliases_ko: ['시트 가격'],
+      category: 'Business',
+      difficulty: 1,
+      hover: 'Charging a flat fee per person who uses the software, per month.',
+      hover_ko: '소프트웨어를 쓰는 사람 한 명당 월 고정 요금을 받는 방식.',
+      infographic: '100 employees x $20/seat = $2,000/month\nagent replaces 30 people -> 70 seats -> revenue falls',
+      body: [
+        'Seat pricing charges per named user. It assumes the number of people using the tool tracks the value delivered, so revenue grows as the customer hires.',
+        'AI agents invert that assumption: if software does the work, fewer people need seats, and the vendor earns less precisely when the product works best.'
+      ],
+      body_ko: [
+        '시트 가격은 사용자 한 명당 과금한다. 도구를 쓰는 사람의 수가 전달되는 가치를 따라간다고 가정하므로, 고객이 채용하면 매출도 는다.',
+        'AI 에이전트는 그 가정을 뒤집는다. 소프트웨어가 일을 하면 시트가 필요한 사람이 줄고, 제품이 가장 잘 작동할 때 벤더는 적게 번다.'
+      ],
+      analogy: 'Charging per chair in a restaurant that just learned to serve takeout to the whole city.',
+      analogy_ko: '도시 전체에 배달을 시작한 식당이 여전히 의자 수로만 돈을 받는 것.'
+    },
+    {
+      slug: 'outcome-pricing',
+      term: 'Outcome Pricing',
+      term_ko: '성과 기반 가격',
+      aliases: ['outcome pricing'],
+      aliases_ko: ['성과 기반 가격'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'Charging per finished result, like a resolved ticket, instead of per user or per use.',
+      hover_ko: '사용자 수나 사용 횟수가 아니라, 해결된 티켓 같은 끝난 결과당 받는 방식.',
+      infographic: 'per seat:    pay whether it works or not\nper outcome: pay $0.99 when a ticket is resolved',
+      body: [
+        'Outcome pricing charges for a completed result: a resolved support ticket, a booked meeting, a processed claim. If the result does not happen, the customer does not pay.',
+        'It aligns price with value, but both sides must agree on what counts as success, and the vendor still pays the compute cost of failed attempts.'
+      ],
+      body_ko: [
+        '성과 기반 가격은 완료된 결과에 과금한다. 해결된 고객 지원 티켓, 잡힌 미팅, 처리된 청구. 결과가 일어나지 않으면 고객은 내지 않는다.',
+        '가격을 가치와 정렬시키지만, 무엇이 성공인지 양쪽이 합의해야 하고, 실패한 시도의 컴퓨트 비용은 여전히 벤더가 낸다.'
+      ],
+      analogy: 'Paying a locksmith only when the door opens, not by the hour spent trying.',
+      analogy_ko: '열쇠공에게 시도한 시간이 아니라 문이 열렸을 때만 돈을 내는 것.'
+    },
+    {
+      slug: 'tam',
+      term: 'TAM',
+      term_ko: 'TAM (전체 시장 규모)',
+      aliases: ['TAM'],
+      aliases_ko: ['TAM'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'Total addressable market: the total revenue available if a company captured its whole market.',
+      hover_ko: '전체 시장 규모. 회사가 시장 전체를 잡으면 얻을 수 있는 총매출.',
+      infographic: 'software budget TAM:   what companies spend on tools\npayroll budget TAM:    what companies spend on people',
+      body: [
+        'TAM is the total addressable market, the revenue pool a company could capture if it won everything. It is a ceiling, not a forecast.',
+        'AI companies often claim payroll-sized TAMs because they replace work rather than tools. The catch is that budgets do not open on size alone; accountability for wrong outputs has to be settled first.'
+      ],
+      body_ko: [
+        'TAM은 전체 시장 규모로, 회사가 전부 이기면 잡을 수 있는 매출 풀이다. 예측이 아니라 천장이다.',
+        'AI 기업들은 도구가 아니라 일을 교체한다며 급여 규모의 TAM을 주장하곤 한다. 함정은 예산이 크기만으로 열리지 않는다는 것이다. 틀린 결과물에 대한 책임이 먼저 정해져야 한다.'
+      ],
+      analogy: 'The size of the whole ocean, quoted by someone who still needs a boat, a crew, and permission to fish.',
+      analogy_ko: '배와 선원과 낚시 허가가 아직 필요한 사람이 말하는 바다 전체의 크기.'
+    },
+    {
+      slug: 'services-as-software',
+      term: 'Services-as-Software',
+      term_ko: '서비스형 소프트웨어',
+      aliases: ['services-as-software'],
+      aliases_ko: ['서비스형 소프트웨어'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'Selling the finished work itself, priced against labor, instead of selling a tool humans operate.',
+      hover_ko: '사람이 조작하는 도구가 아니라, 끝난 일 자체를 노동 가격과 비교해 파는 것.',
+      infographic: 'SaaS:                rent the tool, your team does the work\nservices-as-software: buy the work, their agent does it',
+      body: [
+        'Services-as-software flips SaaS: instead of renting software for your team to operate, you buy the completed work, priced against the human labor or outsourcing it replaces.',
+        'The market is far larger, but the vendor inherits service-like costs: human review, exception handling, and accountability when the output is wrong.'
+      ],
+      body_ko: [
+        '서비스형 소프트웨어는 SaaS를 뒤집는다. 팀이 조작할 소프트웨어를 빌리는 대신, 교체되는 인간 노동이나 외주와 비교되는 가격으로 완료된 일을 산다.',
+        '시장은 훨씬 크지만 벤더는 서비스 같은 비용을 물려받는다. 사람 검토, 예외 처리, 결과물이 틀렸을 때의 책임이다.'
+      ],
+      analogy: 'Buying clean laundry by the bag instead of renting a washing machine.',
+      analogy_ko: '세탁기를 빌리는 대신, 깨끗한 빨래를 봉지 단위로 사는 것.'
+    },
+    {
+      slug: 'forward-deployed-engineer',
+      term: 'Forward Deployed Engineer (FDE)',
+      term_ko: '전진 배치 엔지니어 (FDE)',
+      aliases: ['forward deployed engineers'],
+      aliases_ko: ['전진 배치 엔지니어'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'An engineer embedded inside the customer to integrate and customize the product on site.',
+      hover_ko: '고객사 안에 들어가 현장에서 제품을 통합하고 맞춤화하는 엔지니어.',
+      infographic: 'normal SaaS: ship product, customer configures it\nFDE model:   engineer sits with customer, builds the last mile',
+      body: [
+        'A forward deployed engineer works embedded with a customer, integrating the product into messy real systems and customizing it to their workflow. Palantir popularized the model; AI startups adopted it widely.',
+        'FDEs break adoption friction that pure software cannot, but they are expensive humans, so a company leaning on them starts to carry a services cost structure.'
+      ],
+      body_ko: [
+        '전진 배치 엔지니어는 고객사에 들어가, 지저분한 실제 시스템에 제품을 통합하고 워크플로에 맞게 맞춤화한다. Palantir가 널리 알렸고 AI 스타트업들이 널리 받아들였다.',
+        'FDE는 순수 소프트웨어가 넘지 못하는 도입 마찰을 깨지만 비싼 사람이라, 여기에 기대는 회사는 서비스 비용 구조를 지기 시작한다.'
+      ],
+      analogy: 'A chef who moves into your kitchen for a month instead of just selling you a cookbook.',
+      analogy_ko: '요리책만 파는 대신, 한 달간 당신의 주방에 들어와 사는 셰프.'
+    },
+    {
+      slug: 'system-of-record',
+      term: 'System of Record',
+      term_ko: '기록 시스템',
+      aliases: ['system of record'],
+      aliases_ko: ['기록 시스템'],
+      category: 'Business',
+      difficulty: 2,
+      hover: 'The authoritative database where a company\u2019s core data lives, like its CRM or ledger.',
+      hover_ko: 'CRM이나 원장처럼, 기업의 핵심 데이터가 사는 권위 있는 데이터베이스.',
+      infographic: 'tools come and go -> the system of record stays\nwhoever holds the data can attach the AI',
+      body: [
+        'A system of record is the source of truth for a kind of data: the CRM for customers, the ledger for money, the medical record for patients. Other tools read from it and write back to it.',
+        'In the AI era it is a powerful position, because whoever already holds the data can attach AI features better than any newcomer who must first beg for access.'
+      ],
+      body_ko: [
+        '기록 시스템은 어떤 데이터의 진실의 원천이다. 고객에 대해서는 CRM, 돈에 대해서는 원장, 환자에 대해서는 의료 기록. 다른 도구들은 여기서 읽고 여기로 쓴다.',
+        'AI 시대에 강력한 위치다. 이미 데이터를 보유한 쪽이, 접근 권한을 먼저 구걸해야 하는 신규 진입자보다 AI 기능을 더 잘 붙일 수 있기 때문이다.'
+      ],
+      analogy: 'The land registry office: everyone can build, but only its records say who owns what.',
+      analogy_ko: '등기소. 누구나 지을 수 있지만, 누가 무엇을 소유하는지는 그 기록만이 말한다.'
+    },
+    {
+      slug: 'ndr',
+      term: 'NDR (Net Revenue Retention)',
+      term_ko: 'NDR (순매출 유지율)',
+      aliases: ['NDR'],
+      aliases_ko: ['NDR'],
+      category: 'Business',
+      difficulty: 3,
+      hover: 'How much revenue existing customers generate this year versus last, including expansion and churn.',
+      hover_ko: '기존 고객이 확장과 이탈을 포함해, 작년 대비 올해 얼마의 매출을 만드는가.',
+      infographic: 'NDR 120%: last year\u2019s customers now pay 20% more\nNDR 90%:  they pay 10% less, even before new sales',
+      body: [
+        'Net revenue retention compares what existing customers pay now with what they paid a year ago, counting expansion, contraction, and churn, but not new customers. Above 100 percent means the base grows by itself.',
+        'With usage-based AI pricing, high NDR may simply mean customers used more, which also means the vendor\u2019s compute costs grew. The number needs its cost side read alongside it.'
+      ],
+      body_ko: [
+        '순매출 유지율은 신규 고객을 빼고, 확장과 축소와 이탈을 포함해 기존 고객이 지금 내는 돈과 1년 전에 낸 돈을 비교한다. 100%를 넘으면 기반이 스스로 자란다.',
+        '사용량 기반 AI 가격에서는 높은 NDR이 고객이 더 많이 썼다는 뜻일 뿐일 수 있고, 벤더의 컴퓨트 비용도 함께 자랐다는 뜻이다. 비용 쪽을 함께 읽어야 한다.'
+      ],
+      analogy: 'A gym whose existing members keep upgrading, versus one that must constantly recruit replacements.',
+      analogy_ko: '기존 회원이 계속 업그레이드하는 헬스장과, 끊임없이 대체 회원을 모집해야 하는 헬스장.'
     }
   ]
 };

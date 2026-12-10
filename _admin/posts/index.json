@@ -34,5 +34,17 @@
     "createdAt": "2026-07-06T00:00:00.000Z",
     "updatedAt": "2026-07-06T00:00:00.000Z",
     "url": "/research/top-30-unicorns"
+  },
+  {
+    "id": "the-90-percent-margin-is-dead",
+    "title": "The 90% Margin Is Dead",
+    "subtitle": "Why AI Doesn't Kill SaaS, It Rewrites Its Economics",
+    "category": "AI / Business",
+    "status": "published",
+    "createdBy": "Bobo",
+    "cover": "/assets/cover-90-percent-margin.svg",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "url": "/research/the-90-percent-margin-is-dead"
   }
 ]
