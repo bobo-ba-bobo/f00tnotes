@@ -198,7 +198,7 @@
         <div class="gloss-hint">
           <span class="gloss-hint-mark">term¹</span>
           <span data-en>Underlined terms are <b>f00tnotes</b>. Hover for a quick note, or click to open the full explainer.</span>
-          <span data-ko>밑줄 친 용어는 <b>f00tnotes</b>입니다. 마우스를 올리면 짧은 설명이, 클릭하면 전체 설명이 열립니다.</span>
+          <span data-ko>밑줄 친 용어에는 <b>f00tnotes</b> 각주가 달려 있습니다. 마우스를 올리면 짧은 설명이 뜨고, 클릭하면 자세한 설명이 열립니다.</span>
         </div>
         <div class="art-body" id="art-body"><p>Loading…</p></div>
       </main>
@@ -290,7 +290,7 @@
         var dr = m.match(/(?:Draft|Updated|Published):\s*(.+)/i); if (dr) date = dr[1].trim();
       });
       var lbl = (lang === 'ko')
-        ? { date: '날짜', read: '읽는 시간', author: '글쓴이' }
+        ? { date: '날짜', read: '소요 시간', author: '작성자' }
         : { date: 'Date', read: 'Reading Time', author: 'Author' };
       var meta = [
         { label: lbl.date, val: date || '-' },

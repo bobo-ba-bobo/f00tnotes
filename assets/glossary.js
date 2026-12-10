@@ -34,16 +34,16 @@
           searchPlaceholder: 'Search terms...', noResult: 'No terms match that search.',
           notes: function (n) { return n + ' notes'; }, articleTitle: 'The Forgetting Problem' },
     ko: { openNote: '전체 각주 열기 &rarr;', related: '관련 각주', more: '다른 각주',
-          appearsIn: '수록 글: ', thinkLike: '비유하자면', contents: '목차',
-          glossaryAll: '각주 전체', glossary: '각주', notFound: '각주를 찾을 수 없음',
-          notExist: '아직 등록되지 않은 각주입니다.',
-          indexLede: '글에 등장하는 모든 용어를 쉬운 말로 풀어둔 각주입니다. 글 속 밑줄 친 용어에 마우스를 올리면 짧은 설명이, 클릭하면 전체 설명이 열립니다.',
-          searchPlaceholder: '용어 검색...', noResult: '검색과 일치하는 용어가 없습니다.',
+          appearsIn: '나온 글: ', thinkLike: '비유하자면', contents: '목차',
+          glossaryAll: '각주 전체', glossary: '각주', notFound: '각주를 찾을 수 없다',
+          notExist: '아직 없는 각주다.',
+          indexLede: '글에 나오는 용어를 쉬운 말로 풀어 둔 각주다. 밑줄 친 용어에 커서를 올리면 짧은 설명이 뜨고, 누르면 전체 설명이 열린다.',
+          searchPlaceholder: '용어 검색...', noResult: '검색 결과가 없다.',
           notes: function (n) { return n + '개'; }, articleTitle: '망각의 문제' }
   };
   function S(k) { return (STR[L()] || STR.en)[k]; }
   var CAT_KO = { 'Foundations': '기초', 'Context': '컨텍스트', 'Memory': '메모리',
-    'Reasoning': '추론', 'Action': '실행', 'Business': '비즈니스', 'Plumbing': '기반',
+    'Reasoning': '추론', 'Action': '실행', 'Business': '비즈니스', 'Plumbing': '인프라',
     'Robotics': '로보틱스', 'Data': '데이터', 'Hardware': '하드웨어' };
   function catLabel(c) { return isKo() ? (CAT_KO[c] || c) : c; }
 

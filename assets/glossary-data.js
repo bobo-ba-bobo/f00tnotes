@@ -18,7 +18,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'llm',
       term: 'Large Language Model (LLM)',
-      term_ko: '대규모 언어 모델 (LLM)',
+      term_ko: 'LLM (다음 단어를 맞히는 모델)',
       aliases: ['the model', 'a language model'],
       aliases_ko: ['모델'],
       category: 'Foundations',
@@ -33,7 +33,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         'LLM은 방대한 텍스트를 읽고 딱 한 가지를 배운다. 앞에 놓인 단어를 보고 다음 단어를 맞히는 일이다. 규모가 커지면 이 단순한 예측이 글쓰기와 요약, 번역, 코딩, 추론으로 이어진다. Claude, GPT, Gemini 모두 속은 LLM이다.',
-        '모델 혼자서는 어제 일을 기억하지 못하고, 세상에서 직접 행동하지도 못한다. 텍스트를 받아 텍스트를 내놓을 뿐이다. 사용자를 기억하고 자료를 찾고 툴을 부르는 일은 모델 밖에서 붙인다. 그래서 이 글은 모델이 점점 범용재가 된다고 본다. 성능 차이는 줄고, 누구나 빌려 쓸 수 있다.'
+        '모델 혼자서는 어제 일을 기억하지 못하고, 세상에서 직접 행동하지도 못한다. 텍스트를 받아 텍스트를 내놓을 뿐이다. 사용자를 기억하고 자료를 찾고 툴을 부르는 일은 모델 밖에서 붙인다. 그래서 이 글은 모델 자체로는 차별화가 안 된다고 본다. 성능 차이는 줄고, 누구나 빌려 쓸 수 있다.'
       ],
       analogy: 'A brilliant improviser who is also a complete amnesiac: dazzling in the moment, with no idea what happened five minutes ago.',
       analogy_ko: '즉흥 연기는 기가 막히는데 5분 전 일은 까맣게 잊는 배우와 같다.'
@@ -91,7 +91,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'inference',
       term: 'Inference (a "call")',
-      term_ko: '추론 (한 번의 "호출")',
+      term_ko: 'Inference (모델을 한 번 돌리는 일)',
       aliases: ['a single call', 'a single forward pass'],
       aliases_ko: ['한 번의 호출'],
       category: 'Foundations',
@@ -121,7 +121,7 @@ window.F00T_GLOSSARY = {
       category: 'Context',
       difficulty: 3,
       hover: 'Choosing what to put in the model’s limited window each turn. The system-level, grown-up version of prompt engineering.',
-      hover_ko: '매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링을 시스템 차원으로 넓힌 개념이다.',
+      hover_ko: '매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다.',
       infographic:
         'everything you COULD show:  [docs][history][memory][tools][user]\n' +
         'window only fits:           [____ pick the right subset ____]',
@@ -155,7 +155,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         '프롬프트에는 매 호출마다 똑같이 반복되는 긴 구간이 많다. 시스템 지시문, 툴 정의, 참고 문서가 그렇다. 프롬프트 캐싱은 첫 호출 뒤 이 구간을 저장해 둔다. 매번 다시 처리하고 과금하지 않으니 반복 구간의 비용과 지연이 크게 준다.',
-        '앱마다 따로 만들 필요 없이 모델 제공사가 기능으로 준다. 이 글에서는 앱 레이어에 있던 일을 랩이 가져가는 사례로 든다. 컨텍스트 엔지니어링의 우위가 깎이는 흐름과 같다.'
+        '앱마다 따로 만들 필요 없이 모델 제공사가 기능으로 준다. 이 글에서는 앱이 하던 일을 랩이 가져가는 사례로 든다. 컨텍스트 엔지니어링의 우위가 깎이는 흐름과 같다.'
       ],
       analogy: 'Like keeping a frequently used document open in a tab instead of re-downloading it every time you need it.',
       analogy_ko: '자주 보는 문서를 매번 내려받지 않고 탭에 열어 두는 셈이다.'
@@ -213,7 +213,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'rag',
       term: 'RAG (Retrieval-Augmented Generation)',
-      term_ko: 'RAG (검색 증강 생성)',
+      term_ko: 'RAG (찾아보고 답하기)',
       aliases: ['RAG', 'retrieval'],
       aliases_ko: ['RAG'],
       category: 'Memory',
@@ -236,7 +236,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'knowledge-graph',
       term: 'Knowledge Graph (and Temporal Knowledge Graph)',
-      term_ko: '지식 그래프 (그리고 시간 지식 그래프)',
+      term_ko: 'Knowledge Graph / Temporal Knowledge Graph',
       aliases: ['temporal knowledge graph', 'knowledge graph'],
       aliases_ko: ['시간 지식 그래프', '지식 그래프'],
       category: 'Memory',
@@ -261,7 +261,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'memory-types',
       term: 'The Four Types of AI Memory',
-      term_ko: 'AI 메모리의 네 가지 유형',
+      term_ko: 'AI 메모리 네 가지',
       aliases: ['Episodic memory', 'episodic memory'],
       aliases_ko: ['에피소드 메모리'],
       category: 'Memory',
@@ -279,7 +279,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         '에이전트 기억은 네 가지다. 작업 기억(working)은 지금 컨텍스트 윈도우에 든 내용이라 세션이 끝나면 사라진다. 에피소드 기억(episodic)은 지난 사건과 대화 기록이다. 의미 기억(semantic)은 한 분야의 안정적인 사실이다. 절차 기억(procedural)은 특정 사용자에게 잘 통하는 일 처리 방식과 패턴이다.',
-        '지금 에이전트가 제대로 갖춘 쪽은 사실상 작업 기억뿐이다. 나머지 셋을 오래 남기고 잘 꺼내는 일이 어렵고 대부분 풀리지 않았다. 이 글의 중심 주장도 여기 있다. 모두 추론만 볼 때, 오래 남는 세 기억에 복리로 쌓이는 가치가 모인다.'
+        '지금 에이전트가 제대로 갖춘 쪽은 사실상 작업 기억뿐이다. 나머지 셋을 오래 남기고 잘 꺼내는 일이 어렵고 대부분 풀리지 않았다. 이 글의 중심 주장도 여기 있다. 다들 추론만 볼 때, 오래 남는 세 기억 쪽에 시간이 갈수록 커지는 가치가 모인다.'
       ],
       analogy: 'Working = scratchpad, episodic = diary, semantic = textbook, procedural = muscle memory.',
       analogy_ko: '작업 기억은 메모장, 에피소드 기억은 일기장, 의미 기억은 교과서, 절차 기억은 몸이 익힌 동작이다.'
@@ -287,9 +287,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'chain-of-thought',
       term: 'Chain-of-Thought',
-      term_ko: 'Chain-of-Thought (사고의 연쇄)',
+      term_ko: 'Chain-of-Thought',
       aliases: ['chain-of-thought'],
-      aliases_ko: ['Chain-of-Thought', '사고의 연쇄'],
+      aliases_ko: ['Chain-of-Thought'],
       category: 'Reasoning',
       difficulty: 2,
       hover: 'Asking the model to "show its work" step by step instead of blurting a final answer.',
@@ -311,9 +311,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'self-consistency',
       term: 'Self-Consistency',
-      term_ko: 'Self-Consistency (자기 일관성)',
+      term_ko: 'Self-Consistency',
       aliases: ['self-consistency'],
-      aliases_ko: ['Self-Consistency', '자기 일관성'],
+      aliases_ko: ['Self-Consistency'],
       category: 'Reasoning',
       difficulty: 2,
       hover: 'Ask the model the same question several times and go with the answer it gives most often.',
@@ -336,9 +336,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'tree-of-thought',
       term: 'Tree-of-Thought',
-      term_ko: 'Tree-of-Thought (사고의 나무)',
+      term_ko: 'Tree-of-Thought',
       aliases: ['tree-of-thought'],
-      aliases_ko: ['Tree-of-Thought', '사고의 나무'],
+      aliases_ko: ['Tree-of-Thought'],
       category: 'Reasoning',
       difficulty: 3,
       hover: 'Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options.',
@@ -354,7 +354,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         'Tree-of-thought는 처음 떠오른 생각에 매달리지 않는다. 가능한 추론을 여러 갈래로 펼치고 평가한 뒤 가장 유망한 길을 따라간다. 첫 접근이 최선이 아닌 어려운 계획 문제와 창의적인 문제에 잘 맞는다.',
-        '갈래를 여럿 탐색한 뒤에야 정하니 흔한 추론 기법 중 가장 비싸다. 예전에 앱이 짜던 정교한 추론 골조를 대표하고, 지금은 랩이 그 일을 흡수하고 있다.'
+        '갈래를 여럿 탐색한 뒤에야 정하니 흔한 추론 기법 중 가장 비싸다. 예전에 앱이 짜던 복잡한 추론 방식을 대표한다. 지금은 랩이 그 일을 모델 안으로 가져가고 있다.'
       ],
       analogy: 'Like a chess player mentally playing out several moves down different lines before choosing one.',
       analogy_ko: '체스 선수가 여러 수순을 머릿속으로 끝까지 둬 본 뒤 하나를 고르는 모습이다.'
@@ -362,9 +362,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'extended-thinking',
       term: 'Extended Thinking',
-      term_ko: 'Extended Thinking (확장 사고)',
+      term_ko: 'Extended Thinking',
       aliases: ['extended thinking'],
-      aliases_ko: ['Extended Thinking', '확장 사고'],
+      aliases_ko: ['Extended Thinking'],
       category: 'Reasoning',
       difficulty: 2,
       hover: 'The model does a long, private "thinking" pass before answering. Now a built-in feature, not something apps build.',
@@ -379,7 +379,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         'Extended thinking에서는 모델이 답을 내놓기 전에 보이지 않는 메모장에서 더 오래 추론한다. chain-of-thought로 얻던 정확도를 가져오되 앱이 손으로 만들 필요는 없다. 모델 안에서 처리하고 설정으로 켠다.',
-        '파운데이션 랩이 앱 차원의 기술을 흡수한다는 가장 또렷한 사례다. Anthropic이 2025년 초 Claude 3.7에 extended thinking을 넣자, 앱이 손으로 짜던 능력이 켜고 끄는 플래그가 됐다.'
+        '파운데이션 랩이 앱이 만들던 기능을 가져간다는 가장 또렷한 사례다. Anthropic이 2025년 초 Claude 3.7에 extended thinking을 넣자, 앱이 손으로 짜던 능력이 켜고 끄는 플래그가 됐다.'
       ],
       analogy: 'Like a contestant who gets to think silently for a full minute before answering, instead of blurting immediately.',
       analogy_ko: '바로 답하지 않고 1분 동안 조용히 생각할 시간을 받는 참가자와 같다.'
@@ -387,7 +387,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'reasoning-loop',
       term: 'Reasoning Loop / Agent Loop (ReAct)',
-      term_ko: '추론 루프 / 에이전트 루프 (ReAct)',
+      term_ko: 'Reasoning Loop / Agent Loop (ReAct)',
       aliases: ['reasoning loops', 'clever agent loop', 'reasoning loop', 'agent loop'],
       aliases_ko: ['추론 루프', '에이전트 루프'],
       category: 'Reasoning',
@@ -410,7 +410,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'tool-use',
       term: 'Tool Use / Tool Calling',
-      term_ko: '툴 사용 / 툴 호출',
+      term_ko: 'Tool Use / Tool Calling',
       aliases: ['calling tools', 'tool calling', 'tool use'],
       aliases_ko: ['툴 호출', '툴 사용'],
       category: 'Action',
@@ -426,7 +426,7 @@ window.F00T_GLOSSARY = {
       ],
       body_ko: [
         '모델 혼자서는 텍스트만 만든다. 툴을 쓰면 실제 행동을 요청할 수 있다. 모델이 "웹에서 X를 검색하라"거나 "이 파일을 쓰라"는 구조화된 호출을 내놓으면 주변 시스템이 실행하고 결과를 컨텍스트에 돌려준다. 에이전트가 파일을 읽고 데이터베이스를 조회하고 메시지를 보내는 방식이다.',
-        '실제 세계에 닿는 쪽은 모델이 아니라 툴이다. 모델은 할 일을 정하고 런타임이 실행한다. 이 분업 덕분에 에이전트가 쓸모 있어지고, 보안 레이어가 신중히 통제해야 할 지점도 생긴다.'
+        '현실에 닿는 쪽은 모델이 아니라 툴이다. 모델은 할 일을 정하고 런타임이 실행한다. 이렇게 나눠야 에이전트가 쓸모 있어진다. 보안 쪽에서 꼼꼼히 막아야 할 지점도 여기서 생긴다.'
       ],
       analogy: 'Like a smart manager who cannot lift a box, but can tell the right worker exactly which box to move.',
       analogy_ko: '상자를 직접 들지 못해도 어느 작업자에게 어떤 상자를 옮기라고 정확히 지시하는 관리자와 같다.'
@@ -459,13 +459,13 @@ window.F00T_GLOSSARY = {
     {
       slug: 'rfm',
       term: 'Robot Foundation Model (RFM)',
-      term_ko: '로봇 파운데이션 모델 (RFM)',
+      term_ko: 'Robot Foundation Model (RFM)',
       aliases: ['Robot Foundation Model', 'RFM'],
       aliases_ko: ['로봇 파운데이션 모델', 'RFM'],
       category: 'Robotics',
       difficulty: 2,
       hover: 'A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT.',
-      hover_ko: '말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 범용 AI 모델로, 로봇판 GPT를 노린다.',
+      hover_ko: '말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다.',
       infographic:
         '"clear the table" + camera feed  ->  [ RFM ]  ->  how to move each joint',
       body: [
@@ -473,7 +473,7 @@ window.F00T_GLOSSARY = {
         'The term spread after Covariant unveiled RFM-1 in 2024, and became common as NVIDIA shipped GR00T and Physical Intelligence shipped the π series. The central claim is that one model can drive many tasks and, increasingly, many robot bodies.'
       ],
       body_ko: [
-        '로봇 파운데이션 모델은 영상과 언어, 행동 데이터로 미리 학습한 하나의 정책 모델이다. 자연어 지시와 카메라 영상, 로봇 관절 상태를 받아 움직임을 내놓는다. LLM이 텍스트에서 범용성을 얻었듯 RFM은 로봇 행동에서 범용성을 노린다.',
+        'RFM은 영상과 언어, 행동 데이터로 미리 학습한 모델 하나다. 자연어 지시와 카메라 영상, 로봇 관절 상태를 받아 움직임을 내놓는다. LLM이 텍스트 하나로 여러 일을 하듯, RFM은 로봇 행동 하나로 여러 작업을 노린다.',
         'Covariant가 2024년 RFM-1을 공개하면서 이름이 퍼졌다. NVIDIA의 GR00T와 Physical Intelligence의 π 시리즈가 나오며 흔한 말이 됐다. 핵심 주장은 모델 하나가 여러 작업을 맡고, 점점 더 여러 로봇 몸까지 움직인다는 데 있다.'
       ],
       analogy: 'One driver’s license that lets you operate many different vehicles, instead of a separate manual for each machine.',
@@ -482,7 +482,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'vla',
       term: 'Vision-Language-Action (VLA)',
-      term_ko: '비전-언어-행동 (VLA)',
+      term_ko: 'Vision-Language-Action (VLA)',
       aliases: ['Vision-Language-Action', 'VLA'],
       aliases_ko: ['VLA'],
       category: 'Robotics',
@@ -496,8 +496,8 @@ window.F00T_GLOSSARY = {
         'The appeal is simplicity and transfer: one architecture, trained once, that can in principle be pointed at new tasks and new robots. It is the closest robotics analogue to the LLM recipe.'
       ],
       body_ko: [
-        'VLA는 영상(Vision)과 언어(Language)를 하나의 토큰 시퀀스로 합치고 행동(Action)을 바로 디코딩하는 단일 정책이다. LLM이 텍스트를 토큰으로 다루듯 로봇의 보고 듣고 움직이는 과정을 한 모델에서 처리한다. Google RT-2, Figure Helix, OpenVLA가 대표 사례다.',
-        '단순하고 옮겨 쓰기 쉽다는 점이 매력이다. 한 번 학습한 아키텍처를 원칙적으로 새 작업과 새 로봇에 쓸 수 있다. 로보틱스에서 LLM 레시피에 가장 가깝다.'
+        'VLA는 영상(Vision)과 언어(Language)를 토큰으로 바꿔 한 모델에 넣고, 행동(Action)을 바로 뽑아낸다. LLM이 텍스트를 토큰으로 다루듯 로봇의 보고 듣고 움직이는 과정을 한 모델에서 처리한다. Google RT-2, Figure Helix, OpenVLA가 대표 사례다.',
+        '단순하고 옮겨 쓰기 쉽다는 점이 매력이다. 한 번 학습하면 새 작업과 새 로봇에도 쓸 수 있다. 로보틱스에서 LLM 방식에 가장 가깝다.'
       ],
       analogy: 'One universal translator that reads a scene, hears the request, and speaks back in the language of motion.',
       analogy_ko: '장면을 읽고 요청을 들은 뒤 움직임의 언어로 답하는 만능 통역기와 같다.'
@@ -505,9 +505,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'diffusion-policy',
       term: 'Diffusion Policy',
-      term_ko: '확산 정책 (Diffusion Policy)',
+      term_ko: 'Diffusion Policy',
       aliases: ['Diffusion Policy'],
-      aliases_ko: ['Diffusion Policy', '확산 정책'],
+      aliases_ko: ['Diffusion Policy'],
       category: 'Robotics',
       difficulty: 3,
       hover: 'Borrows the technique behind image generators to shape a robot’s motion out of noise, step by step.',
@@ -519,8 +519,8 @@ window.F00T_GLOSSARY = {
         'The approach originated at Toyota Research Institute, and Physical Intelligence’s π0 is in this family. It is one of the two dominant recipes for RFMs alongside VLAs.'
       ],
       body_ko: [
-        '확산 정책은 이미지 생성에 쓰는 확산 모델을 로봇 행동에 적용한다. 행동을 하나로 고정하지 않고 가능한 행동의 분포를 배운다. 같은 상황에서도 자연스러운 동작을 여럿 표현할 수 있어 미세하고 다양한 조작에 강하다.',
-        'Toyota Research Institute에서 시작했고 Physical Intelligence의 π0가 이 계열이다. VLA와 함께 RFM의 양대 레시피로 꼽힌다.'
+        'Diffusion Policy는 이미지 생성에 쓰는 확산 모델을 로봇 행동에 적용한다. 행동을 하나로 고정하지 않고 가능한 행동의 분포를 배운다. 같은 상황에서도 자연스러운 동작을 여럿 표현할 수 있어 미세하고 다양한 조작에 강하다.',
+        'Toyota Research Institute에서 시작했고 Physical Intelligence의 π0가 이 방식이다. VLA와 함께 RFM을 만드는 두 가지 큰 방식 중 하나다.'
       ],
       analogy: 'A sculptor starting from a rough block and refining until a smooth figure emerges.',
       analogy_ko: '거친 돌덩이를 다듬어 매끄러운 형상을 드러내는 조각가와 같다.'
@@ -528,9 +528,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'hierarchical',
       term: 'Hierarchical Architecture (System 1 / 2)',
-      term_ko: '계층형 아키텍처 (System 1 / 2)',
+      term_ko: 'Hierarchical Architecture (System 1 / 2)',
       aliases: ['hierarchical architecture', 'System 1', 'System 2'],
-      aliases_ko: ['계층형', 'System 1', 'System 2'],
+      aliases_ko: ['System 1', 'System 2'],
       category: 'Robotics',
       difficulty: 3,
       hover: 'Splits a slow thinking brain (reasoning) from a fast moving brain (motor control).',
@@ -544,7 +544,7 @@ window.F00T_GLOSSARY = {
         'The split exists because reasoning and real-time control run at very different speeds. Keeping them in separate loops lets each run at the rate it needs.'
       ],
       body_ko: [
-        '계층형 아키텍처는 빠른 직관(System 1)과 느린 사고(System 2)를 나누는 사람 머릿속 구분을 빌려 왔다. 상위 모델은 장면과 지시를 보고 할 일을 천천히 따진다. 하위 정책은 그 계획을 받아 관절을 빠르게 움직인다. Figure의 Helix와 NVIDIA GR00T가 이 방식을 쓴다.',
+        'Hierarchical Architecture는 빠른 직관(System 1)과 느린 사고(System 2)를 나누는 사람 머릿속 구분을 빌려 왔다. 위쪽 모델은 장면과 지시를 보고 할 일을 천천히 따진다. 아래쪽 모델은 그 계획을 받아 관절을 빠르게 움직인다. Figure의 Helix와 NVIDIA GR00T가 이 방식을 쓴다.',
         '추론과 실시간 제어는 도는 속도가 크게 달라서 나눈다. 루프를 따로 두면 각자 필요한 주기로 돌릴 수 있다.'
       ],
       analogy: 'A driver deciding the route while reflexes handle the steering, moment to moment.',
@@ -553,7 +553,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'world-model',
       term: 'World Model',
-      term_ko: '월드 모델 (World Model)',
+      term_ko: 'World Model',
       aliases: ['world model'],
       aliases_ko: ['월드 모델'],
       category: 'Robotics',
@@ -567,8 +567,8 @@ window.F00T_GLOSSARY = {
         'For robotics, where real data is scarce and expensive, a model that can imagine consequences is an appealing way to stretch limited experience further.'
       ],
       body_ko: [
-        '월드 모델은 환경의 물리 법칙과 인과를 먼저 배운다. 밀면 굴러간다는 식이다. 그 위에 행동 정책을 미세조정한다. 직접 해 보지 않고 머릿속 시뮬레이션으로 결과를 예측하니 데이터 효율이 높다. World Labs와 DeepMind Genie가 이 방향을 본다.',
-        '로보틱스는 실데이터가 부족하고 비싸다. 결과를 상상할 수 있으면 제한된 경험을 더 멀리 늘릴 수 있어 매력적이다.'
+        'World Model은 세상이 어떻게 움직이는지 먼저 배운다. 밀면 굴러간다는 식이다. 그다음 행동을 가르친다. 직접 해 보지 않고 머릿속으로 결과를 그려 볼 수 있어 데이터가 적게 든다. World Labs와 DeepMind Genie가 이 방향을 본다.',
+        '로봇 데이터는 부족하고 비싸다. 결과를 미리 그려 볼 수 있으면 적은 경험으로도 더 멀리 갈 수 있다.'
       ],
       analogy: 'Rehearsing a move in your head before you make it on the board.',
       analogy_ko: '판에 두기 전에 머릿속으로 수를 미리 둬 보는 셈이다.'
@@ -576,7 +576,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'teleoperation',
       term: 'Teleoperation Demonstration',
-      term_ko: '텔레오퍼레이션 시연',
+      term_ko: 'Teleoperation (원격 조종으로 보여 주기)',
       aliases: ['teleoperated demonstration', 'teleoperation'],
       aliases_ko: ['텔레오퍼레이션'],
       category: 'Data',
@@ -623,13 +623,13 @@ window.F00T_GLOSSARY = {
     {
       slug: 'sim2real',
       term: 'Sim2Real Gap',
-      term_ko: 'Sim2Real 갭',
+      term_ko: 'Sim2Real Gap',
       aliases: ['Sim2Real gap', 'Sim2Real'],
-      aliases_ko: ['Sim2Real 갭', 'Sim2Real'],
+      aliases_ko: ['Sim2Real'],
       category: 'Data',
       difficulty: 3,
       hover: 'A robot that excelled in simulation drops in performance once it faces the real world.',
-      hover_ko: '시뮬레이션에서 잘하던 로봇이 실제 세계에 나오면 성능이 떨어지는 현상이다.',
+      hover_ko: '시뮬레이션에서 잘하던 로봇이 현실에 나오면 성능이 떨어지는 현상이다.',
       infographic:
         'in simulation:  100 (friction, light, noise all perfect)\n' +
         'in reality:      70 (full of unforeseen variables)\n' +
@@ -639,7 +639,7 @@ window.F00T_GLOSSARY = {
         'It matters commercially because simulation is the only obvious way to escape the data bottleneck at scale, and the gap is the toll you pay to use that cheap data.'
       ],
       body_ko: [
-        '시뮬레이션에서는 데이터를 싸게 대량으로 만들 수 있다. 하지만 가상 환경이 실제 마찰과 조명, 센서 노이즈까지 완벽히 흉내 내지는 못한다. 시뮬에서 배운 정책이 현실에서 그대로 통하지 않고 성능이 떨어진다. 이 차이를 줄이는 일이 Sim2Real이고 RFM 4대 난제 중 하나다.',
+        '시뮬레이션에서는 데이터를 싸게 대량으로 만들 수 있다. 하지만 가상 환경이 실제 마찰과 조명, 센서 노이즈까지 완벽히 흉내 내지는 못한다. 시뮬에서 배운 행동이 현실에서는 그대로 통하지 않는다. 이 차이를 줄이는 일이 Sim2Real이고, RFM의 큰 난제 네 가지 중 하나다.',
         '데이터 병목을 대규모로 벗어날 길은 사실상 시뮬레이션뿐이라 상업적으로도 중요하다. 값싼 데이터를 쓰는 대가로 치르는 통행료가 이 갭이다.'
       ],
       analogy: 'Acing every practice on a flight simulator, then feeling the real plane buck in a crosswind.',
@@ -648,9 +648,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'embodiment-gap',
       term: 'Embodiment Gap',
-      term_ko: '하드웨어 이질성 (Embodiment Gap)',
+      term_ko: 'Embodiment Gap (로봇 몸이 달라서 생기는 문제)',
       aliases: ['embodiment gap'],
-      aliases_ko: ['하드웨어 이질성', 'Embodiment'],
+      aliases_ko: ['Embodiment'],
       category: 'Data',
       difficulty: 3,
       hover: 'A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers.',
@@ -663,8 +663,8 @@ window.F00T_GLOSSARY = {
         'It is central to the commoditization argument: if a model truly transfers across bodies, it is by definition tied to no single hardware maker, and its value leaks toward whoever owns the data instead.'
       ],
       body_ko: [
-        '하드웨어 이질성은 학습한 로봇과 몸이 다른 로봇으로 모델을 옮길 때 생긴다. 관절 수와 팔 길이, 손 모양이 다르면 같은 명령도 다른 결과를 낸다. 모델 회사가 정책 하나로 어떤 몸에서도 돌아간다고 강조하면 이 격차를 넘었다는 주장이다.',
-        'commoditization 논점의 핵심이다. 모델이 여러 몸으로 정말 옮겨 가면 특정 하드웨어 제조사에 묶이지 않는다. 가치는 데이터를 가진 쪽으로 새어 나간다.'
+        'Embodiment Gap은 학습한 로봇과 몸이 다른 로봇으로 모델을 옮길 때 생긴다. 관절 수와 팔 길이, 손 모양이 다르면 같은 명령도 다른 결과를 낸다. 모델 회사가 모델 하나로 어떤 몸에서도 돌아간다고 강조하면 이 격차를 넘었다는 주장이다.',
+        '모델이 흔해져 차별화가 안 된다는 주장의 핵심이다. 모델이 여러 로봇 몸으로 정말 옮겨 가면 특정 하드웨어 제조사에 묶이지 않는다. 가치는 데이터를 가진 쪽으로 옮겨 간다.'
       ],
       analogy: 'Learning to drive a sedan, then being handed the keys to a forklift and a motorcycle.',
       analogy_ko: '세단으로 운전을 배운 뒤 지게차와 오토바이 열쇠를 건네받는 셈이다.'
@@ -672,7 +672,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'zero-shot',
       term: 'Zero-shot Generalization',
-      term_ko: '제로샷 일반화',
+      term_ko: 'Zero-shot (처음 보는 것도 바로 하기)',
       aliases: ['zero-shot'],
       aliases_ko: ['zero-shot'],
       category: 'Data',
@@ -686,8 +686,8 @@ window.F00T_GLOSSARY = {
         'In this piece it appears as evidence that model capability is improving and standardizing fast, which is precisely what makes the model layer a commodity.'
       ],
       body_ko: [
-        'Zero-shot은 학습 데이터에 없던 상황을 추가 훈련 없이 처리하는 능력이다. 모델이 정말 범용적인지 보여 주는 핵심 지표다. Physical Intelligence는 π0.5가 처음 보는 집을 청소하고 π0.7이 거의 본 적 없는 에어프라이어를 조작하는 모습을 zero-shot으로 시연했다.',
-        '이 글에서는 모델 성능이 빠르게 좋아지고 표준화된다는 증거로 쓴다. 모델 층이 commodity가 되는 이유도 거기에 있다.'
+        'Zero-shot은 학습 데이터에 없던 상황을 추가 훈련 없이 처리하는 능력이다. 모델이 처음 보는 일도 해내는지 보여 주는 핵심 지표다. Physical Intelligence는 π0.5가 처음 보는 집을 청소하고 π0.7이 거의 본 적 없는 에어프라이어를 조작하는 모습을 zero-shot으로 시연했다.',
+        '이 글에서는 모델 성능이 빠르게 좋아지고 서로 비슷해진다는 증거로 쓴다. 모델만으로는 차별화가 안 되는 이유도 거기에 있다.'
       ],
       analogy: 'A chef who nails a dish they have never cooked, just from knowing how cooking works.',
       analogy_ko: '요리 원리를 알아 한 번도 만들어 본 적 없는 요리도 바로 성공시키는 셰프와 같다.'
@@ -695,13 +695,13 @@ window.F00T_GLOSSARY = {
     {
       slug: 'fine-tuning-robot',
       term: 'Fine-tuning',
-      term_ko: '파인튜닝 (Fine-tuning)',
+      term_ko: 'Fine-tuning (파인튜닝)',
       aliases: ['fine-tuning', 'fine-tune'],
       aliases_ko: ['fine-tuning', '파인튜닝'],
       category: 'Data',
       difficulty: 2,
       hover: 'Taking an already-trained general model and training it a bit more on your own data to fit your task.',
-      hover_ko: '이미 학습한 범용 모델을 내 현장 데이터로 조금 더 훈련해 작업에 맞게 다듬는 일이다.',
+      hover_ko: '이미 학습한 모델을 내 현장 데이터로 조금 더 훈련해 작업에 맞게 다듬는 일이다.',
       infographic:
         'general RFM  +  our factory data  ->  a model tuned to our line',
       body: [
@@ -709,8 +709,8 @@ window.F00T_GLOSSARY = {
         'For the thesis of this piece, fine-tuning on proprietary industrial data is the practical mechanism by which a data moat gets built on top of a rented model.'
       ],
       body_ko: [
-        '파인튜닝은 큰돈을 들여 미리 학습한 범용 모델을 특정 도메인의 적은 데이터로 더 훈련한다. 현장에 맞게 다듬는 작업이다. 모델을 처음부터 만들지 않고 자기 데이터로 차별화할 수 있다. Carbon Robotics는 새 잡초를 며칠이 아니라 몇 분 만에 파인튜닝해 강점으로 만들었다.',
-        '이 글의 논점에서 파인튜닝은 빌려 온 모델 위에 독자 산업 데이터로 데이터 해자를 쌓는 실질적인 방법이다.'
+        '파인튜닝은 큰돈을 들여 미리 학습한 모델을 내 분야의 적은 데이터로 더 훈련한다. 현장에 맞게 다듬는 작업이다. 모델을 처음부터 만들지 않고 자기 데이터로 차별화할 수 있다. Carbon Robotics는 새 잡초를 며칠이 아니라 몇 분 만에 파인튜닝해 강점으로 만들었다.',
+        '이 글에서 파인튜닝은 빌려 온 모델에 내 산업 데이터를 얹어 해자를 만드는 현실적인 방법이다.'
       ],
       analogy: 'Hiring a skilled generalist, then training them for a week on how your specific shop runs.',
       analogy_ko: '실력 있는 제너럴리스트를 뽑아 우리 가게 돌아가는 법을 일주일 동안 가르치는 셈이다.'
@@ -718,7 +718,7 @@ window.F00T_GLOSSARY = {
     {
       slug: 'proprioception',
       term: 'Proprioception / End-effector',
-      term_ko: '고유수용감각 / 엔드이펙터',
+      term_ko: 'Proprioception / End-effector',
       aliases: ['proprioception', 'end-effector'],
       aliases_ko: ['proprioception', 'end-effector'],
       category: 'Hardware',
@@ -755,7 +755,7 @@ window.F00T_GLOSSARY = {
         'The subscription matters more than the technology. It turned software revenue into something that repeats every year, which made companies predictable, financeable, and valuable in a way one-time license sales never were.'
       ],
       body_ko: [
-        'SaaS는 서비스형 소프트웨어라는 뜻이다. 프로그램을 사서 내 컴퓨터에 설치하지 않는다. 정기 구독료를 내고 브라우저로 쓰며 실행은 벤더 서버에서 맡는다.',
+        'SaaS는 소프트웨어를 구독으로 파는 방식이다. 프로그램을 사서 내 컴퓨터에 설치하지 않는다. 정기 구독료를 내고 브라우저로 쓰며 실행은 벤더 서버에서 맡는다.',
         '기술보다 구독이 중요하다. 매출이 매년 반복되니 기업 실적을 예측하기 쉬워지고 자금도 조달하기 쉬워지며 가치도 커졌다. 일회성 라이선스 판매 시절에는 없던 일이다.'
       ],
       analogy: 'Renting an apartment with utilities included instead of buying a house and maintaining it yourself.',
@@ -777,7 +777,7 @@ window.F00T_GLOSSARY = {
         'Classic software had gross margins of 80 to 90 percent because serving one more customer cost almost nothing. AI products pay for compute on every request, so their margins land far lower. That gap is the subject of this piece.'
       ],
       body_ko: [
-        '매출총이익률은 매출에서 제품 제공에 드는 직접 비용을 빼고 매출로 나눈 값이다. 영업과 마케팅, 새 기능 개발 인건비는 넣지 않는다. 이미 있는 고객을 상대하는 데 얼마 드는지만 본다.',
+        '매출총이익률은 매출에서 제품 제공에 드는 직접 비용을 빼고 매출로 나눈 값이다. 영업과 마케팅, 새 기능 개발 인건비는 넣지 않는다. 이미 있는 고객에게 제품을 주는 데 얼마 드는지만 본다.',
         '고전적인 소프트웨어는 고객이 한 명 늘어도 비용이 거의 들지 않아 매출총이익률이 80~90%였다. AI 제품은 요청마다 컴퓨트 비용을 내니 훨씬 낮다. 이 글은 그 간격을 다룬다.'
       ],
       analogy: 'A bakery that keeps 90 cents of every dollar after flour and ovens, versus one that keeps 50.',
@@ -814,15 +814,15 @@ window.F00T_GLOSSARY = {
       category: 'Business',
       difficulty: 2,
       hover: 'One shared copy of the software serves every customer at once, instead of a separate copy each.',
-      hover_ko: '고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 동시에 상대하는 구조다.',
+      hover_ko: '고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다.',
       infographic: 'before: [copy][copy][copy]  one per customer\nSaaS:   [ one shared system ] -> every customer',
       body: [
         'Multi-tenancy means a single codebase and a single infrastructure serve all customers simultaneously, with their data kept separate inside it. It is the technical essence of SaaS.',
         'Earlier hosted software gave each customer their own copy, so costs never fell with scale. Sharing one system is what made serving the next customer nearly free.'
       ],
       body_ko: [
-        '멀티테넌시에서는 코드베이스 하나와 인프라 하나가 모든 고객을 동시에 상대한다. 데이터만 안에서 나눠 둔다. SaaS의 기술적 본질이다.',
-        '예전 호스팅 소프트웨어는 고객마다 사본을 줘서 규모가 커져도 비용이 줄지 않았다. 시스템을 하나로 공유하자 다음 고객을 상대하는 비용이 거의 공짜가 됐다.'
+        '멀티테넌시에서는 코드베이스 하나와 인프라 하나가 모든 고객을 한꺼번에 받는다. 데이터만 안에서 나눠 둔다. SaaS가 기술적으로 돌아가는 핵심 방식이다.',
+        '예전 호스팅 소프트웨어는 고객마다 사본을 줘서 규모가 커져도 비용이 줄지 않았다. 시스템을 하나로 공유하자 고객 한 명이 더 늘어도 비용이 거의 들지 않게 됐다.'
       ],
       analogy: 'An apartment building with shared plumbing and elevators, instead of a separate house built for every tenant.',
       analogy_ko: '세입자마다 집을 따로 짓지 않고 배관과 엘리베이터를 공유하는 아파트와 같다.'
@@ -852,9 +852,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'seat-pricing',
       term: 'Seat Pricing',
-      term_ko: '시트 가격',
+      term_ko: '사용자 수 기준 과금',
       aliases: ['seat pricing'],
-      aliases_ko: ['시트 가격'],
+      aliases_ko: ['사용자 수 기준 과금'],
       category: 'Business',
       difficulty: 1,
       hover: 'Charging a flat fee per person who uses the software, per month.',
@@ -865,7 +865,7 @@ window.F00T_GLOSSARY = {
         'AI agents invert that assumption: if software does the work, fewer people need seats, and the vendor earns less precisely when the product works best.'
       ],
       body_ko: [
-        '시트 가격은 사용자 한 명당 돈을 받는다. 도구를 쓰는 사람 수가 전달하는 가치를 따라간다고 본다. 고객이 사람을 더 뽑으면 매출도 는다.',
+        '사용자 수 기준 과금은 쓰는 사람 한 명당 돈을 받는다. 시트 수만큼 가치가 생긴다고 본다. 고객이 사람을 더 뽑으면 매출도 는다.',
         'AI 에이전트는 이 가정을 뒤집는다. 소프트웨어가 일을 맡으면 시트가 필요한 사람이 줄고 제품이 가장 잘 작동할 때 벤더 매출이 오히려 준다.'
       ],
       analogy: 'Charging per chair in a restaurant that just learned to serve takeout to the whole city.',
@@ -874,9 +874,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'outcome-pricing',
       term: 'Outcome Pricing',
-      term_ko: '성과 기반 가격',
+      term_ko: '성과 기반 과금',
       aliases: ['outcome pricing'],
-      aliases_ko: ['성과 기반 가격'],
+      aliases_ko: ['성과 기반 과금'],
       category: 'Business',
       difficulty: 2,
       hover: 'Charging per finished result, like a resolved ticket, instead of per user or per use.',
@@ -887,7 +887,7 @@ window.F00T_GLOSSARY = {
         'It aligns price with value, but both sides must agree on what counts as success, and the vendor still pays the compute cost of failed attempts.'
       ],
       body_ko: [
-        '성과 기반 가격은 완료된 결과에 돈을 받는다. 해결된 고객 지원 티켓, 잡힌 미팅, 처리된 청구가 그렇다. 결과가 나오지 않으면 고객은 내지 않는다.',
+        '성과 기반 과금은 끝난 결과에 돈을 받는다. 해결된 고객 지원 티켓, 잡힌 미팅, 처리된 청구가 그렇다. 결과가 나오지 않으면 고객은 내지 않는다.',
         '가격과 가치가 맞아떨어진다. 다만 무엇을 성공으로 볼지 양쪽이 합의해야 하고 실패한 시도에 든 컴퓨트 비용은 벤더가 낸다.'
       ],
       analogy: 'Paying a locksmith only when the door opens, not by the hour spent trying.',
@@ -909,8 +909,8 @@ window.F00T_GLOSSARY = {
         'AI companies often claim payroll-sized TAMs because they replace work rather than tools. The catch is that budgets do not open on size alone; accountability for wrong outputs has to be settled first.'
       ],
       body_ko: [
-        'TAM은 전체 시장 규모다. 회사가 전부 이겼을 때 잡을 수 있는 매출 풀이다. 예측이 아니라 천장이다.',
-        'AI 기업은 도구가 아니라 일을 교체한다며 급여 규모의 TAM을 내세우곤 한다. 예산은 시장이 크다고 바로 열리지 않는다. 틀린 결과물에 누가 책임지는지 먼저 정해야 한다.'
+        'TAM은 전체 시장 규모다. 회사가 전부 이겼을 때 잡을 수 있는 매출이다. 예측이 아니라 상한이다.',
+        'AI 기업은 도구가 아니라 일을 대신한다며 인건비만큼 큰 TAM을 내세우곤 한다. 예산은 시장이 크다고 바로 열리지 않는다. 틀린 결과물에 누가 책임지는지 먼저 정해야 한다.'
       ],
       analogy: 'The size of the whole ocean, quoted by someone who still needs a boat, a crew, and permission to fish.',
       analogy_ko: '배와 선원, 낚시 허가가 아직 필요한 사람이 바다 전체 크기를 말하는 셈이다.'
@@ -918,21 +918,21 @@ window.F00T_GLOSSARY = {
     {
       slug: 'services-as-software',
       term: 'Services-as-Software',
-      term_ko: '서비스형 소프트웨어',
+      term_ko: 'Services-as-Software',
       aliases: ['services-as-software'],
-      aliases_ko: ['서비스형 소프트웨어'],
+      aliases_ko: ['Services-as-Software'],
       category: 'Business',
       difficulty: 2,
       hover: 'Selling the finished work itself, priced against labor, instead of selling a tool humans operate.',
-      hover_ko: '사람이 조작하는 도구를 팔지 않고 끝난 일 자체를 노동 가격과 견줘 파는 방식이다.',
+      hover_ko: '소프트웨어를 빌려주는 게 아니라 끝난 일을 파는 방식이다.',
       infographic: 'SaaS:                rent the tool, your team does the work\nservices-as-software: buy the work, their agent does it',
       body: [
         'Services-as-software flips SaaS: instead of renting software for your team to operate, you buy the completed work, priced against the human labor or outsourcing it replaces.',
         'The market is far larger, but the vendor inherits service-like costs: human review, exception handling, and accountability when the output is wrong.'
       ],
       body_ko: [
-        '서비스형 소프트웨어는 SaaS를 뒤집는다. 팀이 조작할 소프트웨어를 빌리지 않고 완료된 일을 산다. 가격은 교체되는 인간 노동이나 외주 비용과 견준다.',
-        '시장은 훨씬 크지만 벤더가 서비스 같은 비용까지 떠안는다. 사람 검토와 예외 처리, 결과물이 틀렸을 때의 책임이다.'
+        'Services-as-Software는 소프트웨어를 빌려주는 게 아니라 끝난 일을 파는 방식이다. 팀이 쓸 도구를 사는 게 아니라 완료된 일을 산다. 가격은 대신하는 인건비나 외주 비용과 견준다.',
+        '시장은 훨씬 크지만 벤더가 서비스 비용까지 떠안는다. 사람 검토와 예외 처리, 결과물이 틀렸을 때의 책임이다.'
       ],
       analogy: 'Buying clean laundry by the bag instead of renting a washing machine.',
       analogy_ko: '세탁기를 빌리지 않고 깨끗한 빨래를 봉지 단위로 사는 셈이다.'
@@ -940,9 +940,9 @@ window.F00T_GLOSSARY = {
     {
       slug: 'forward-deployed-engineer',
       term: 'Forward Deployed Engineer (FDE)',
-      term_ko: '전진 배치 엔지니어 (FDE)',
+      term_ko: 'FDE (고객사에 직접 들어가 일하는 엔지니어)',
       aliases: ['forward deployed engineers'],
-      aliases_ko: ['전진 배치 엔지니어'],
+      aliases_ko: ['FDE'],
       category: 'Business',
       difficulty: 2,
       hover: 'An engineer embedded inside the customer to integrate and customize the product on site.',
@@ -953,8 +953,8 @@ window.F00T_GLOSSARY = {
         'FDEs break adoption friction that pure software cannot, but they are expensive humans, so a company leaning on them starts to carry a services cost structure.'
       ],
       body_ko: [
-        '전진 배치 엔지니어는 고객사에 들어가 일한다. 지저분한 실제 시스템에 제품을 연결하고 워크플로에 맞게 다듬는다. Palantir가 이 모델을 널리 알렸고 AI 스타트업이 널리 받아들였다.',
-        'FDE는 순수 소프트웨어만으로 넘기 어려운 도입 마찰을 깬다. 다만 비싼 사람이라 여기에 기대는 회사는 서비스 비용 구조를 지게 된다.'
+        'FDE는 고객사에 직접 들어가 일하는 엔지니어다. 지저분한 실제 시스템에 제품을 연결하고 워크플로에 맞게 다듬는다. Palantir가 이 방식을 널리 알렸고 AI 스타트업이 많이 받아들였다.',
+        'FDE는 소프트웨어만으로는 넘기 어려운 도입의 걸림돌을 없앤다. 다만 비싼 사람이라 여기에 기대는 회사는 서비스 비용까지 떠안는다.'
       ],
       analogy: 'A chef who moves into your kitchen for a month instead of just selling you a cookbook.',
       analogy_ko: '요리책만 팔지 않고 한 달 동안 고객 주방에 들어와 사는 셰프와 같다.'
@@ -962,20 +962,20 @@ window.F00T_GLOSSARY = {
     {
       slug: 'system-of-record',
       term: 'System of Record',
-      term_ko: '기록 시스템',
+      term_ko: '시스템 오브 레코드',
       aliases: ['system of record'],
-      aliases_ko: ['기록 시스템'],
+      aliases_ko: ['시스템 오브 레코드'],
       category: 'Business',
       difficulty: 2,
       hover: 'The authoritative database where a company\u2019s core data lives, like its CRM or ledger.',
-      hover_ko: 'CRM이나 원장처럼 기업 핵심 데이터가 모이는 공식 데이터베이스다.',
+      hover_ko: 'CRM이나 원장처럼 원본 데이터가 모이는 시스템이다.',
       infographic: 'tools come and go -> the system of record stays\nwhoever holds the data can attach the AI',
       body: [
         'A system of record is the source of truth for a kind of data: the CRM for customers, the ledger for money, the medical record for patients. Other tools read from it and write back to it.',
         'In the AI era it is a powerful position, because whoever already holds the data can attach AI features better than any newcomer who must first beg for access.'
       ],
       body_ko: [
-        '기록 시스템은 특정 데이터의 기준이 되는 원본이다. 고객 데이터는 CRM, 돈은 원장, 환자는 의료 기록이 맡는다. 다른 도구는 여기서 읽고 여기로 쓴다.',
+        '시스템 오브 레코드는 원본 데이터가 모이는 시스템이다. 고객 데이터는 CRM, 돈은 원장, 환자는 의료 기록이 맡는다. 다른 도구는 여기서 읽고 여기로 쓴다.',
         'AI 시대에는 강한 자리다. 데이터를 이미 가진 쪽이 접근 권한부터 구해야 하는 신규 진입자보다 AI 기능을 더 잘 붙일 수 있다.'
       ],
       analogy: 'The land registry office: everyone can build, but only its records say who owns what.',
