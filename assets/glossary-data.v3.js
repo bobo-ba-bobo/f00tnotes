@@ -1076,6 +1076,720 @@ window.F00T_GLOSSARY = {
         "arr",
         "tam"
       ]
+    },
+    {
+      "slug": "context-compaction",
+      "term": "Context compaction",
+      "term_ko": "컨텍스트 압축",
+      "category": "Context",
+      "aliases": [
+        "context compression",
+        "context compaction"
+      ],
+      "aliases_ko": [
+        "컨텍스트 압축",
+        "컨텍스트를 압축"
+      ],
+      "difficulty": 2,
+      "hover": "Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it.",
+      "hover_ko": "긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Replace a long handoff transcript with the decisions, open questions, and constraints. The agent saves space but may lose the exact wording of an exception."
+          ],
+          "paragraphs_ko": [
+            "긴 인수인계 녹취 대신 결정·남은 질문·제약만 한 장에 넘기는 셈이다. 자리는 덜 차지만 예외 조건의 정확한 표현이 사라질 수 있다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "OpenAI documents compaction for long-running work in its Responses API. It is not durable memory or a guarantee of perfect recall."
+          ],
+          "paragraphs_ko": [
+            "OpenAI Responses API에는 긴 작업을 위한 압축 기능이 있다. 압축은 영구 기억이 아니며, 앞서 나온 모든 사실을 보존한다는 뜻도 아니다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "After compaction, rerun tasks that depend on old decisions, exceptions, and exact quotes."
+          ],
+          "paragraphs_ko": [
+            "압축 전후로 초반 결정, 예외, 원문 인용을 다시 쓰는 작업의 성공률을 비교하자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API",
+          "label_ko": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/guides/compaction"
+        }
+      ],
+      "research": {
+        "url": "/research/the-forgetting-problem",
+        "label": "The Forgetting Problem",
+        "label_ko": "망각의 문제"
+      },
+      "related": [
+        "context-window",
+        "prompt-caching"
+      ]
+    },
+    {
+      "slug": "field-operation-logs",
+      "term": "Field-operation logs",
+      "term_ko": "현장 운영 로그",
+      "category": "Data",
+      "aliases": [
+        "field-operation logs",
+        "field operation logs"
+      ],
+      "aliases_ko": [
+        "현장 운영 로그"
+      ],
+      "difficulty": 2,
+      "hover": "Data collected while a deployed system does real work, including the situations it encounters and what happened.",
+      "hover_ko": "로봇이 실제 현장에서 일을 하며 만난 상황과 그 결과를 기록한 데이터.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "A staged lesson records the right move. A shift log also shows jams, failed grips and human interventions."
+          ],
+          "paragraphs_ko": [
+            "시범 수업은 올바른 동작을 보여준다. 실제 교대일지엔 걸림, 물건 놓침, 사람 개입도 남는다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Waymo describes using real driving footage as a starting point for simulations. Field logs are different from deliberately recorded demonstrations or synthetic data."
+          ],
+          "paragraphs_ko": [
+            "Waymo는 실도로 영상에서 출발해 시뮬레이션을 만든다고 설명한다. 현장 로그는 의도적으로 녹화한 시연이나 합성 데이터와 출처가 다르다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "How many rare failures are captured, labeled, and turned into repeatable tests? Log volume alone is not coverage."
+          ],
+          "paragraphs_ko": [
+            "희귀한 실패를 얼마나 남기고 분류해서 재현 가능한 테스트로 옮기는지 보자. 로그가 많다고 예외를 많이 본 건 아니다."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Waymo",
+          "label_ko": "Waymo",
+          "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/"
+        }
+      ],
+      "research": {
+        "url": "/research/robots-cant-read-the-internet",
+        "label": "Robots Can’t Read the Internet",
+        "label_ko": "로봇은 인터넷을 읽을 수 없다"
+      },
+      "related": [
+        "teleoperation",
+        "sim2real"
+      ]
+    },
+    {
+      "slug": "batch-inference",
+      "term": "Batch inference",
+      "term_ko": "배치 추론",
+      "category": "Plumbing",
+      "aliases": [
+        "batching",
+        "batch inference"
+      ],
+      "aliases_ko": [
+        "배칭",
+        "배치 추론"
+      ],
+      "difficulty": 2,
+      "hover": "Process requests together, often by queuing work that does not need an immediate answer.",
+      "hover_ko": "즉답이 필요 없는 여러 요청을 모아 한꺼번에 처리하는 방식.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Send tomorrow’s thousand invoices in one pickup. A live support chat cannot wait for that pickup."
+          ],
+          "paragraphs_ko": [
+            "내일 아침까지 필요한 청구서 천 장은 모아 보낼 수 있다. 지금 답을 기다리는 고객 상담은 그럴 수 없다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "OpenAI’s Batch API accepts asynchronous groups of requests. It illustrates queued batch work; it is not identical to the internal batching a serving system may also do."
+          ],
+          "paragraphs_ko": [
+            "OpenAI Batch API는 여러 요청을 비동기로 받는다. 대기열에 모으는 방식의 예이고, 모델 서버 내부에서 묶어 계산하는 방식과는 구분해야 한다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Compare cost per completed job and the share that misses its deadline, retry costs included."
+          ],
+          "paragraphs_ko": [
+            "재시도까지 포함한 완료 건당 비용과 마감 시간을 넘긴 비율을 같이 보자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI Batch API",
+          "label_ko": "OpenAI Batch API",
+          "url": "https://developers.openai.com/api/docs/guides/batch"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "marginal-cost",
+        "prompt-caching"
+      ]
+    },
+    {
+      "slug": "model-routing",
+      "term": "Model routing",
+      "term_ko": "모델 라우팅",
+      "category": "Plumbing",
+      "aliases": [
+        "routing to smaller models",
+        "model routing"
+      ],
+      "aliases_ko": [
+        "작은 모델로 돌리기",
+        "모델 라우팅"
+      ],
+      "difficulty": 2,
+      "hover": "Choose a model for each request instead of running every request through the same model.",
+      "hover_ko": "모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "A desk sends routine forms to the quick queue and messy exceptions to a specialist. A bad triage decision sends the hard work to the wrong person."
+          ],
+          "paragraphs_ko": [
+            "접수대가 단순 서류는 빠른 창구로, 복잡한 예외는 전문가에게 보낸다. 분류가 틀리면 어려운 일이 잘못 배정된다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Microsoft Foundry documents routing requests to different models. A cheaper model is not a saving if weak results require costly retries or human correction."
+          ],
+          "paragraphs_ko": [
+            "Microsoft Foundry는 요청별로 모델을 선택하는 방식을 문서화했다. 싼 모델을 써도 재시도나 사람 수정이 늘면 절감이 아닐 수 있다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Measure cost and latency per accepted result, including escalations, not just the first model call."
+          ],
+          "paragraphs_ko": [
+            "첫 호출 단가가 아니라 상향 라우팅까지 포함한 최종 성공 건당 비용과 지연을 보자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Foundry",
+          "label_ko": "Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router-how-it-works"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "marginal-cost",
+        "eval-set"
+      ]
+    },
+    {
+      "slug": "quantization",
+      "term": "Quantization",
+      "term_ko": "양자화",
+      "category": "Plumbing",
+      "aliases": [
+        "quantization"
+      ],
+      "aliases_ko": [
+        "양자화"
+      ],
+      "difficulty": 2,
+      "hover": "Store model numbers at lower precision so they can use less memory.",
+      "hover_ko": "모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Rounding a price table saves space but can erase small distinctions. Model quality may change when precision drops."
+          ],
+          "paragraphs_ko": [
+            "가격표를 반올림하면 기록이 가벼워지지만 작은 차이가 사라진다. 모델도 정밀도를 낮추면 품질이 달라질 수 있다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Hugging Face documents lower-bit model formats. Lower memory is the direct goal; speed and quality depend on the method and hardware."
+          ],
+          "paragraphs_ko": [
+            "Hugging Face는 적은 비트로 모델을 담는 방식을 문서화했다. 직접적인 효과는 메모리 절감이고, 속도와 품질은 방식과 장비에 따라 다르다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Check memory, speed and task-level accuracy on the same hardware and representative inputs."
+          ],
+          "paragraphs_ko": [
+            "같은 장비와 실제 입력에서 메모리·속도·작업 정확도를 함께 비교하자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hugging Face Transformers",
+          "label_ko": "Hugging Face Transformers",
+          "url": "https://huggingface.co/docs/transformers/quantization/overview"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "marginal-cost",
+        "eval-set"
+      ]
+    },
+    {
+      "slug": "eval-set",
+      "term": "Evaluation set (eval set)",
+      "term_ko": "평가 세트 (eval set)",
+      "category": "Reasoning",
+      "aliases": [
+        "eval set",
+        "evaluation set"
+      ],
+      "aliases_ko": [
+        "eval 세트",
+        "평가 세트"
+      ],
+      "difficulty": 2,
+      "hover": "A repeatable set of cases and scoring criteria used to check how well a system does real work.",
+      "hover_ko": "시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "A practice test with real edge cases is more useful than one handpicked demo. A good score can still hide a failed rare case."
+          ],
+          "paragraphs_ko": [
+            "잘된 데모 하나보다 실제 예외가 들어간 모의고사가 유용하다. 점수가 좋아도 드문 실패는 가려질 수 있다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "OpenAI’s example for document Q&A separates retrieval from final-answer quality. Test cases should reflect real usage rather than only easy, familiar inputs."
+          ],
+          "paragraphs_ko": [
+            "OpenAI의 문서 질의응답 예시는 자료 검색과 최종 답변의 품질을 나눠 본다. 쉽고 익숙한 문제만으로 실제 사용을 대표할 수 없다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Track held-out examples and the failure categories customers actually care about; watch for regressions after a model switch."
+          ],
+          "paragraphs_ko": [
+            "학습에 쓰지 않은 예시와 고객이 중요하게 보는 실패 유형을 따로 두고, 모델을 바꾼 뒤 성능이 퇴보하는지 보자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI evaluation guidance",
+          "label_ko": "OpenAI evaluation guidance",
+          "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "rag",
+        "model-routing"
+      ]
+    },
+    {
+      "slug": "cac-payback",
+      "term": "CAC payback",
+      "term_ko": "CAC 회수 기간",
+      "category": "Business",
+      "aliases": [
+        "CAC payback"
+      ],
+      "aliases_ko": [
+        "CAC 회수 기간",
+        "고객획득비용 회수 기간"
+      ],
+      "difficulty": 2,
+      "hover": "How long it takes for gross profit from a new customer to pay back what it cost to acquire them.",
+      "hover_ko": "새 고객을 데려오는 데 쓴 돈을 그 고객의 매출총이익으로 회수하는 데 걸리는 시간.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Spend 120 to win a customer. At 20 in monthly gross profit, payback is six months; at 10, it doubles to twelve even if sales stay flat."
+          ],
+          "paragraphs_ko": [
+            "고객 확보에 120을 쓴 경우 월 매출총이익이 20이면 6개월, 10이면 매출이 그대로여도 12개월이다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Bessemer describes payback on a gross-margin-adjusted basis. Do not simply divide acquisition cost by subscription revenue."
+          ],
+          "paragraphs_ko": [
+            "Bessemer는 매출총이익 기준 회수를 설명한다. 고객획득비용을 구독 매출로만 나누면 직접비가 빠진다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Compare new-customer cohorts by channel and include delivery costs such as inference and servicing where appropriate."
+          ],
+          "paragraphs_ko": [
+            "유입 채널별 신규 고객군을 나누고, 추론·서비스 제공 등 직접비를 반영한 회수 기간을 보자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer cloud metrics",
+          "label_ko": "Bessemer cloud metrics",
+          "url": "https://www.bvp.com/atlas/10-laws-of-cloud"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "gross-margin",
+        "ndr"
+      ]
+    },
+    {
+      "slug": "rule-of-40",
+      "term": "Rule of 40",
+      "term_ko": "40의 법칙 (Rule of 40)",
+      "category": "Business",
+      "aliases": [
+        "Rule of 40"
+      ],
+      "aliases_ko": [
+        "Rule of 40",
+        "40의 법칙"
+      ],
+      "difficulty": 2,
+      "hover": "A software-company heuristic that adds revenue growth and a profitability margin, using 40 as a reference point.",
+      "hover_ko": "매출 성장률과 이익률을 더해 40을 참고 기준으로 삼는 소프트웨어 기업 평가법.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Thirty percent growth plus a 10% margin reaches 40, as does 50% growth with a negative 10% margin. Those businesses do not have the same cash profile."
+          ],
+          "paragraphs_ko": [
+            "성장률 30%와 이익률 10%도, 성장률 50%와 이익률 −10%도 합계는 40이다. 현금 사정은 같지 않다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Bessemer uses free-cash-flow margin in one formulation. Other analyses use a different margin, so the figure is not comparable without the definition."
+          ],
+          "paragraphs_ko": [
+            "Bessemer의 한 방식은 잉여현금흐름 마진을 쓴다. 다른 분석은 다른 이익률을 쓸 수 있으니 정의가 같아야 비교할 수 있다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Check which margin and time window were used, then read the two components separately. Forty is a heuristic, not a pass mark."
+          ],
+          "paragraphs_ko": [
+            "어떤 이익률과 기간을 사용했는지 확인하고, 합계보다 두 항목을 따로 보자. 40은 합격선이 아니다."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer vertical software research",
+          "label_ko": "Bessemer vertical software research",
+          "url": "https://www.bvp.com/atlas/ten-lessons-from-a-decade-of-vertical-software-investing"
+        }
+      ],
+      "research": {
+        "url": "/research/the-90-percent-margin-is-dead",
+        "label": "The 90% Margin Is Dead",
+        "label_ko": "90% 마진의 시대는 끝났다"
+      },
+      "related": [
+        "gross-margin",
+        "cac-payback"
+      ]
+    },
+    {
+      "slug": "post-money-valuation",
+      "term": "Post-money valuation",
+      "term_ko": "투자 후 기업가치 (포스트머니)",
+      "category": "Business",
+      "aliases": [
+        "post-money valuation",
+        "post-money"
+      ],
+      "aliases_ko": [
+        "투자 후 기업가치",
+        "포스트머니",
+        "post-money"
+      ],
+      "difficulty": 2,
+      "hover": "The implied value of a company after a funding round, based on the share price and applicable share count.",
+      "hover_ko": "투자 라운드가 끝난 뒤, 거래 주당 가격과 기준 주식 수로 환산한 회사 전체 가치.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "If a company valued at 80 raises 20 of new equity, the simple post-money value is 100. It does not mean anyone paid 100 for the company."
+          ],
+          "paragraphs_ko": [
+            "투자 전 가치 80인 회사가 신주로 20을 받으면 단순 예시의 투자 후 가치는 100이다. 누가 회사 전체에 100을 냈다는 뜻은 아니다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Anthropic’s Series H announcement separately reported capital raised and post-money valuation. Real financings may include other securities, secondaries or dilution assumptions."
+          ],
+          "paragraphs_ko": [
+            "Anthropic의 시리즈 H 발표는 조달 금액과 투자 후 가치를 따로 적었다. 실제 거래는 다른 증권이나 구주, 희석 기준이 함께 들어갈 수 있다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Check how much was new capital, what share count was used, and whether the number refers to before or after the round."
+          ],
+          "paragraphs_ko": [
+            "어느 금액이 신규 자본인지, 어떤 주식 수로 환산했는지, 투자 전·후 중 어느 값인지 확인하자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic Series H announcement",
+          "label_ko": "Anthropic Series H announcement",
+          "url": "https://www.anthropic.com/news/series-h"
+        }
+      ],
+      "research": {
+        "url": "/research/top-30-unicorns",
+        "label": "The World’s Top 30 Unicorns",
+        "label_ko": "세계에서 가장 비싼 비상장 기업 30곳"
+      },
+      "related": [
+        "secondary-sale",
+        "revenue-multiple"
+      ]
+    },
+    {
+      "slug": "secondary-sale",
+      "term": "Secondary share sale",
+      "term_ko": "구주 거래 (세컨더리)",
+      "category": "Business",
+      "aliases": [
+        "secondary sale",
+        "secondary trade",
+        "tender offer"
+      ],
+      "aliases_ko": [
+        "구주 거래",
+        "구주 매각",
+        "세컨더리"
+      ],
+      "difficulty": 2,
+      "hover": "An existing shareholder sells shares. In a pure secondary, the money goes to the seller rather than into the company.",
+      "hover_ko": "기존 주주가 보유 주식을 파는 거래. 순수 구주 거래라면 대금은 회사가 아니라 파는 사람에게 간다.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "Buying a used ticket pays the previous holder. Buying a newly issued ticket pays the organizer. A financing can include both types."
+          ],
+          "paragraphs_ko": [
+            "중고 티켓을 사면 전 주인에게 돈이 가고, 새 티켓을 사면 발행자에게 간다. 한 투자 라운드에 둘 다 있을 수 있다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Stripe announced a tender offer to provide liquidity to current and former employees. Its implied valuation is tied to that transaction, not a live public-market price."
+          ],
+          "paragraphs_ko": [
+            "Stripe는 전·현직 직원에게 현금화 기회를 주는 공개매수를 발표했다. 그때 환산한 가치는 해당 거래 가격의 결과이지 실시간 시장가는 아니다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Ask who received the proceeds, how much stock could trade, and which class of shares set the headline price."
+          ],
+          "paragraphs_ko": [
+            "돈을 누가 받았는지, 주식이 얼마나 거래될 수 있었는지, 어떤 종류의 주식이 가격을 정했는지 보자."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stripe tender offer announcement",
+          "label_ko": "Stripe tender offer announcement",
+          "url": "https://stripe.com/newsroom/news/stripe-2025-update"
+        }
+      ],
+      "research": {
+        "url": "/research/top-30-unicorns",
+        "label": "The World’s Top 30 Unicorns",
+        "label_ko": "세계에서 가장 비싼 비상장 기업 30곳"
+      },
+      "related": [
+        "post-money-valuation",
+        "revenue-multiple"
+      ]
+    },
+    {
+      "slug": "revenue-multiple",
+      "term": "Revenue multiple",
+      "term_ko": "매출 배수",
+      "category": "Business",
+      "aliases": [
+        "revenue multiple",
+        "revenue multiples",
+        "times revenue"
+      ],
+      "aliases_ko": [
+        "매출 배수",
+        "매출의 몇 배"
+      ],
+      "difficulty": 2,
+      "hover": "A valuation expressed as a multiple of revenue. Equity value over sales and enterprise value over sales are different measures.",
+      "hover_ko": "가치를 매출로 나눈 수치. 지분가치/매출과 기업가치(EV)/매출은 서로 다른 지표다.",
+      "sections": [
+        {
+          "heading": "An example",
+          "heading_ko": "쉽게 말하면",
+          "paragraphs": [
+            "A business valued at 100 on sales of 10 trades at ten times sales. That does not tell you how much of each sale it keeps."
+          ],
+          "paragraphs_ko": [
+            "매출 10인 회사 가치를 100으로 보면 매출 10배다. 매출에서 얼마가 남는지는 이 숫자로 알 수 없다."
+          ]
+        },
+        {
+          "heading": "In practice",
+          "heading_ko": "실제로는",
+          "paragraphs": [
+            "Damodaran’s sector tables report different types of sales multiples alongside margins. Trailing sales, forward sales and annualized run rates are not interchangeable."
+          ],
+          "paragraphs_ko": [
+            "Damodaran의 업종별 표는 매출 배수의 종류와 마진을 함께 보여준다. 과거 매출, 예상 매출, 연환산 매출은 바꿔 쓸 수 없다."
+          ]
+        },
+        {
+          "heading": "What to check",
+          "heading_ko": "다음에 볼 것",
+          "paragraphs": [
+            "Before comparing, align the numerator, denominator, date, margins, and growth. A high multiple can also come from a small denominator."
+          ],
+          "paragraphs_ko": [
+            "분자·분모·기준일과 마진·성장률부터 맞추자. 분모가 작아 배수가 커지는 경우도 있다."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Damodaran revenue multiples",
+          "label_ko": "Damodaran revenue multiples",
+          "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/datafile/psdata.html"
+        }
+      ],
+      "research": {
+        "url": "/research/top-30-unicorns",
+        "label": "The World’s Top 30 Unicorns",
+        "label_ko": "세계에서 가장 비싼 비상장 기업 30곳"
+      },
+      "related": [
+        "gross-margin",
+        "post-money-valuation"
+      ]
     }
   ]
 };

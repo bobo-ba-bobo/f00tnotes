@@ -3,12 +3,20 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/assets/glossary.v2.js",
+      "destination": "/assets/glossary.v3.js"
+    },
+    {
+      "source": "/assets/glossary-data.v2.js",
+      "destination": "/assets/glossary-data.v3.js"
+    },
+    {
       "source": "/assets/glossary-data.js",
-      "destination": "/assets/glossary-data.v2.js"
+      "destination": "/assets/glossary-data.v3.js"
     },
     {
       "source": "/assets/glossary.js",
-      "destination": "/assets/glossary.v2.js"
+      "destination": "/assets/glossary.v3.js"
     },
     {
       "source": "/notes/:slug",
@@ -64,7 +72,7 @@
       ]
     },
     {
-      "source": "/assets/glossary-data.v2.js",
+      "source": "/assets/glossary-data.v3.js",
       "headers": [
         {
           "key": "Cache-Control",
@@ -73,7 +81,7 @@
       ]
     },
     {
-      "source": "/assets/glossary.v2.js",
+      "source": "/assets/glossary.v3.js",
       "headers": [
         {
           "key": "Cache-Control",

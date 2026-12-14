@@ -118,6 +118,7 @@
   @media(max-width:1120px){ .art-layout{grid-template-columns:minmax(0,1fr);} .art-toc{display:none;} }
   @media(max-width:900px){ :root{--pad:24px;} .art-title{font-size:34px;} }
   @media(max-width:600px){ :root{--pad:20px;} .art-title{font-size:27px;} .art-lede{font-size:16px;} .art-body p{font-size:15.5px;} .co dl{grid-template-columns:1fr;} .co dt{border-top:1px solid var(--border-s);padding-bottom:0;} .co dd{border-top:0;padding-top:2px;} footer{flex-direction:column;gap:16px;} }
+.note-ref{color:inherit;text-decoration:underline;text-underline-offset:3px;}
 </style>
   <link rel="stylesheet" href="/assets/editorial.css" />
 </head>
@@ -217,12 +218,12 @@ const UI = {
   tableNote:"* Checkout.com의 $40B는 2022년 고점이며, 2025년 내부 평가액은 약 $12B예요. SHEIN, JUUL, Epic Games도 고점보다 낮아진 수치예요.",
   howH1:'비상장 기업가치는 "시장가"가 아니에요',
   howP1:"먼저 짚어둘게요. 이 숫자는 주식시장에서 실시간으로 매겨지는 시가총액이 아니에요. 비상장 기업의 밸류에이션은 대개 세 가지 중 하나예요.",
-  howUl1:["<b>신규 투자 라운드(post-money).</b> 새 투자자가 지분 일부를 사면서 정한 가격을 전체 지분으로 환산한 값이에요. 예: Anthropic $965B, Anduril $61B.",
-    "<b>구주 거래(secondary / tender offer).</b> 기존 주주나 직원이 지분을 팔 때 거래된 가격 기준이에요. 예: Stripe $159B, Revolut $75B, Canva $42B.",
+  howUl1:["<b><a class='note-ref' href='/notes/post-money-valuation'>신규 투자 라운드(post-money)</a>.</b> 새 투자자가 지분 일부를 사면서 정한 가격을 전체 지분으로 환산한 값이에요. 예: Anthropic $965B, Anduril $61B.",
+    "<b><a class='note-ref' href='/notes/secondary-sale'>구주 거래(secondary / tender offer)</a>.</b> 기존 주주나 직원이 지분을 팔 때 거래된 가격 기준이에요. 예: Stripe $159B, Revolut $75B, Canva $42B.",
     "<b>데이터 업체 추정.</b> 후룬이나 크런치베이스 같은 업체가 여러 정보를 모아 추정한 값이에요. 최근 라운드가 없을 때 주로 써요. 예: FNZ, JUUL."],
   howP1b:'즉, 지분 일부가 특정 시점에 거래된 가격을 전체로 환산한 값이에요. 회사 전체를 실제로 그 가격에 팔 수 있다는 뜻은 아니죠.',
   howH2:"그런데 왜 이렇게 커졌을까요",
-  howUl2:["<b>AI 슈퍼사이클.</b> 상위 30곳 가치의 약 60%가 AI에서 나와요. 투자자들은 AI를 승자독식 시장으로 봐요. 아직 매출이 작아도 런레이트의 수십 배를 밸류에이션으로 쳐줘요.",
+  howUl2:["<b>AI 슈퍼사이클.</b> 상위 30곳 가치의 약 60%가 AI에서 나와요. 투자자들은 AI를 승자독식 시장으로 봐요. 아직 매출이 작아도 <a class='note-ref' href='/notes/revenue-multiple'>런레이트의 수십 배</a>를 밸류에이션으로 쳐줘요.",
     "<b>옵션 가치.</b> SSI($32B)와 Project Prometheus($38B)는 제품도 매출도 없이 창업자 명성만으로 수십조 원대 밸류에이션을 인정받았어요. 성공하면 얼마나 커질지에 베팅하는 셈이라, 사실상 콜옵션에 가까워요.",
     "<b>전략 투자자와 국부펀드.</b> 빅테크(Microsoft, NVIDIA, Amazon, Alphabet, Meta)와 국부펀드(사우디 PIF, Mubadala, GIC, ADIA)가 라운드에 들어와 가격을 떠받쳐요.",
     "<b>IPO 지연과 사모 유동성.</b> IPO는 미루고, 세컨더리와 tender offer로 직원과 초기 투자자에게 현금화 기회를 주면서 밸류에이션을 새로 매겨요.",
@@ -249,12 +250,12 @@ const UI = {
   tableNote:"* Checkout.com's $40B was a 2022 peak; its 2025 internal valuation is about $12B. SHEIN, JUUL, and Epic Games are likewise down from their peaks.",
   howH1:'Private valuations are not "market prices"',
   howP1:"The first thing to note is that these numbers are not market capitalizations set in real time on the stock exchange. A private company's valuation usually comes from one of three sources.",
-  howUl1:["<b>New funding round (post-money).</b> The price a new investor sets when buying a stake, multiplied across the entire equity base. Examples: Anthropic $965B, Anduril $61B.",
-    "<b>Secondary trade (secondary sale / tender offer).</b> Based on the price at which existing shareholders or employees sell their stakes. Examples: Stripe $159B, Revolut $75B, Canva $42B.",
+  howUl1:["<b><a class='note-ref' href='/notes/post-money-valuation'>New funding round (post-money)</a>.</b> The price a new investor sets when buying a stake, multiplied across the entire equity base. Examples: Anthropic $965B, Anduril $61B.",
+    "<b><a class='note-ref' href='/notes/secondary-sale'>Secondary trade (secondary sale / tender offer)</a>.</b> Based on the price at which existing shareholders or employees sell their stakes. Examples: Stripe $159B, Revolut $75B, Canva $42B.",
     "<b>Data-provider estimate.</b> A figure that firms such as Hurun and Crunchbase synthesize from multiple sources. Used when there is no recent round. Examples: FNZ, JUUL."],
   howP1b:"In other words, it takes \"the price at which some percentage of the equity traded at a given moment\" and scales it to the whole. That does not mean the entire stake could actually be sold at that price.",
   howH2:"So why have they grown this large?",
-  howUl2:["<b>The AI supercycle.</b> About 60% of the top 30's value comes from AI. Investors see AI as a winner-take-all market and apply run-rate multiples of tens of times even to still-small revenue.",
+  howUl2:["<b>The AI supercycle.</b> About 60% of the top 30's value comes from AI. Investors see AI as a winner-take-all market and apply <a class='note-ref' href='/notes/revenue-multiple'>run-rate multiples</a> of tens of times even to still-small revenue.",
     "<b>Option value.</b> SSI ($32B) and Project Prometheus ($38B) command enormous valuations with no product and no revenue, on founder reputation alone. It is a bet on the potential upside if they succeed, closer to a call option.",
     "<b>Strategic capital and sovereign wealth funds.</b> Big Tech (Microsoft, NVIDIA, Amazon, Alphabet, Meta) and sovereign wealth funds (Saudi Arabia's PIF, Mubadala, GIC, ADIA) lead rounds and support prices.",
     "<b>Delayed IPOs and private liquidity.</b> Instead of going public, companies refresh their valuations by giving employees and early investors liquidity through secondaries and tender offers.",

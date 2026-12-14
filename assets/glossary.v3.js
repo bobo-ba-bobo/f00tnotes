@@ -258,13 +258,17 @@
       return;
     }
 
-    document.title = pick(t, 'term') + ' - f00tnotes¹';
-    if (titleEl) titleEl.textContent = pick(t, 'term');
-    var alternate = (isKo() ? t.term : t.term_ko);
+    var englishFirst = new Set(['rag','vla','sim2real','world-model','prompt-caching','ndr','forward-deployed-engineer',
+      'context-compaction','batch-inference','model-routing','eval-set','cac-payback','rule-of-40']).has(t.slug);
+    var leadLang = englishFirst ? 'en' : L();
+    var lead = leadLang === 'ko' && t.term_ko ? t.term_ko : t.term;
+    var alternate = leadLang === 'ko' ? t.term : t.term_ko;
+    document.title = lead + ' - f00tnotes¹';
+    if (titleEl) { titleEl.textContent = lead; titleEl.lang = leadLang; }
     var alternateEl = document.getElementById('g-alternate');
-    if (alternateEl && alternate && alternate !== pick(t, 'term')) {
+    if (alternateEl && alternate && alternate !== lead) {
       alternateEl.textContent = alternate;
-      alternateEl.lang = isKo() ? 'en' : 'ko';
+      alternateEl.lang = leadLang === 'ko' ? 'en' : 'ko';
       alternateEl.hidden = false;
     }
     var catEl = document.getElementById('g-cat');
@@ -297,7 +301,9 @@
               escHtml(pick(t, 'analogy')) + '</blockquote>';
     }
     var robotics = ['Robotics','Data','Hardware'].indexOf(t.category) !== -1 || ['raas','business-models'].indexOf(t.slug) !== -1;
-    if (!t.sections) html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
+    if (t.research) html += '<div class="g-appears">' + (isKo() ? '이 말이 나온 글: ' : 'In the research: ') +
+      '<a href="' + escHtml(t.research.url) + '">' + escHtml(pick(t.research, 'label')) + ' ↗</a></div>';
+    else if (!t.sections) html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
       '<a href="/research/' + (robotics ? 'robots-cant-read-the-internet' : 'the-forgetting-problem') + '">' +
       escHtml(robotics ? (isKo() ? '로봇은 인터넷을 읽을 수 없다' : "Robots Can't Read the Internet") : S('articleTitle')) + '</a></div>';
     html += relatedList(t.slug);
@@ -318,10 +324,11 @@
     DATA.forEach(function (t) { if (!order.includes(t.category)) order.push(t.category); counts[t.category] = (counts[t.category] || 0) + 1; });
     var topics = order.filter(function(cat){return counts[cat];});
     var placeholder = S('searchPlaceholder');
-    var start = ['gmv','llm','context-window','embedding'].filter(function(s){return BY_SLUG[s];});
+    var basics = new Set(['saas','llm','token','inference']);
+    var start = ['model-routing','secondary-sale','context-compaction','gmv'].filter(function(s){return BY_SLUG[s];});
     bodyWrap.innerHTML = '<p class="g-lede">' + escHtml(S('indexLede')) + '</p>' +
       '<div class="g-search-wrap"><input id="g-search" type="search" placeholder="' + escHtml(placeholder) + '" aria-label="' + escHtml(placeholder) + '" autocomplete="off" spellcheck="false"><span class="g-search-count" id="g-search-count" role="status"></span></div>' +
-      '<div class="g-dictionary-controls"><span class="g-sort-label" id="g-sort-label">' + (isKo() ? '보기' : 'Browse') + '</span><select id="g-sort" aria-labelledby="g-sort-label"><option value="alpha">' + (isKo() ? '가나다 · A–Z' : 'A–Z · 가나다') + '</option><option value="topic">' + (isKo() ? '주제별' : 'By topic') + '</option></select></div>' +
+      '<div class="g-dictionary-controls"><span class="g-sort-label" id="g-sort-label">' + (isKo() ? '보기' : 'Browse') + '</span><select id="g-sort" aria-labelledby="g-sort-label"><option value="alpha">' + (isKo() ? '가나다 · A–Z' : 'A–Z · 가나다') + '</option><option value="topic">' + (isKo() ? '주제별' : 'By topic') + '</option></select><label class="g-basics"><input type="checkbox" id="g-basics"> ' + (isKo() ? '기초 용어 포함' : 'Include foundational terms') + '</label></div>' +
       '<div class="g-topics" aria-label="' + (isKo() ? '주제 선택' : 'Filter by topic') + '"><button class="g-topic" data-topic="" aria-pressed="true">' + (isKo() ? '전체' : 'All topics') + '</button>' + topics.map(function(cat) {
         return '<button class="g-topic" data-topic="' + escHtml(cat) + '" aria-pressed="false">' + escHtml(catLabel(cat)) + '</button>';
       }).join('') + '</div><div class="g-start" id="g-start"><div class="g-start-label">' + (isKo() ? '먼저 읽을 만한 각주' : 'Start here') + '</div><div class="g-start-links">' +
@@ -329,6 +336,7 @@
       '</div></div><div class="g-index" id="g-index"></div><p class="g-noresult" id="g-noresult" hidden>' + escHtml(S('noResult')) + '</p>';
     var input = document.getElementById('g-search'), sort = document.getElementById('g-sort');
     var results = document.getElementById('g-index'), count = document.getElementById('g-search-count');
+    var basicToggle = document.getElementById('g-basics');
     var featured = document.getElementById('g-start'), empty = document.getElementById('g-noresult');
     var active = '';
     var urlSearch = new URLSearchParams(location.search);
@@ -351,7 +359,7 @@
     function render() {
       var query = normalize(input.value);
       var hits = list.filter(function(row){
-        return (!active || row.term.category === active) && (!query || compact(row.hay).indexOf(compact(query)) !== -1 || query.split(' ').every(function(w){return row.hay.indexOf(w) !== -1;}));
+        return (query || basicToggle.checked || !basics.has(row.term.slug)) && (!active || row.term.category === active) && (!query || compact(row.hay).indexOf(compact(query)) !== -1 || query.split(' ').every(function(w){return row.hay.indexOf(w) !== -1;}));
       });
       hits.sort(function(a,b){
         if (query) {
@@ -371,7 +379,7 @@
       }
       featured.hidden = !!query || !!active;
       empty.hidden = !!hits.length;
-      count.textContent = (query || active) ? hits.length + ' / ' + DATA.length : S('notes')(DATA.length);
+      count.textContent = hits.length === DATA.length ? S('notes')(hits.length) : hits.length + ' / ' + DATA.length;
     }
     function update() {
       var url = new URL(location.href);
@@ -382,6 +390,7 @@
     }
     input.addEventListener('input',update);
     sort.addEventListener('change',update);
+    basicToggle.addEventListener('change',render);
     bodyWrap.querySelectorAll('.g-topic').forEach(function(button){
       button.addEventListener('click',function(){
         active=button.getAttribute('data-topic');
