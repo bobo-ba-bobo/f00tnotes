@@ -1,0 +1,47 @@
+.home-hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:end;gap:36px;border-bottom:1px solid var(--border-s)}
+.page .home-hero{padding-top:clamp(50px,7vw,100px);padding-bottom:clamp(34px,5vw,62px)}
+.home-hero .hero-title{margin:0}
+.home-hero .hero-desc{margin:0 0 5px;max-width:365px;color:var(--text-2);font-size:clamp(15px,1.6vw,18px)}
+.home-entry{padding:24px 0 64px}
+.home-dir{display:flex;flex-wrap:wrap;gap:9px 24px;margin-bottom:24px;font:12px/1.35 IBMPlexMono,monospace;color:var(--text-2)}
+.home-dir a{padding:5px 0;text-decoration:none}
+.home-dir a:hover{color:var(--accent)}
+.home-dir small{font:10px IBMPlexMono,monospace;color:var(--text-3);margin-right:5px}
+.home-editions{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr) minmax(0,1fr);gap:14px}
+.home-pane{border:1px solid var(--border-s);min-width:0;padding:clamp(17px,2vw,27px);display:flex;flex-direction:column;background:transparent;scroll-margin-top:95px}
+.home-pane--research{background:var(--bg-raised)}
+.home-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:17px}
+.home-kicker,.home-pane .home-meta{font:10px/1.45 IBMPlexMono,monospace;color:var(--text-3);letter-spacing:.11em;text-transform:uppercase}
+.home-kicker{display:block;margin-bottom:6px}
+.home-head h2{margin:0;font-size:clamp(22px,2.5vw,34px);font-weight:600;line-height:1.06;letter-spacing:-.055em}
+.home-head>a{font-size:19px;color:var(--accent);line-height:1}
+.home-intro{margin:0 0 14px;color:var(--text-2);font-size:14px;line-height:1.55;word-break:keep-all}
+.home-research{min-width:0}
+.home-lead{display:block;text-decoration:none}
+.home-cover{width:100%;height:clamp(115px,14vw,190px);display:block;object-fit:contain;background:var(--bg);margin:0 0 12px}
+.home-title{display:block;font-size:clamp(20px,2.4vw,31px);font-weight:600;line-height:1.16;letter-spacing:-.042em;margin:5px 0}
+.home-subtitle{display:block;font-size:14px;line-height:1.48;color:var(--text-2);overflow-wrap:anywhere}
+.home-second,.home-note{display:block;border-top:1px solid var(--border-s);text-decoration:none}
+.home-second{margin-top:15px;padding:11px 0 0;font-size:14px;font-weight:500}
+.home-note{padding:10px 0}
+.home-note strong{display:block;overflow-wrap:anywhere;font-weight:600;line-height:1.25}
+.home-note small{display:block;font-size:12.5px;line-height:1.44;color:var(--text-2);margin-top:4px;overflow-wrap:anywhere}
+.home-lead:hover .home-title,.home-second:hover,.home-note:hover strong,.home-data-row:is(a):hover{color:var(--accent)}
+.home-note-list,.home-data-list{display:flex;flex-direction:column}
+.home-total{display:flex;align-items:baseline;gap:8px;padding:2px 0 10px;flex-wrap:wrap}
+.home-total strong{font:32px/1 IBMPlexMono,monospace;color:var(--accent)}
+.home-total span{color:var(--text-2);font-size:12px}
+.home-mini-stat{font:10px/1.45 IBMPlexMono,monospace;color:var(--text-3);margin:0 0 9px}
+.home-data-row{padding:10px 0;border-top:1px solid var(--border-s);display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:14px;line-height:1.3}
+.home-data-row strong{font-weight:600;overflow-wrap:anywhere}
+.home-data-row span{font-size:11px;color:var(--text-2);text-align:right}
+.home-pane-footer{margin-top:auto;padding-top:14px}
+.home-pane-footer a{font-size:13px;color:var(--accent);text-underline-offset:3px}
+.home-pane-footer a:hover{text-decoration:underline}
+.home-pane a:focus-visible,.home-dir a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:950px){.home-editions{grid-template-columns:1fr 1fr}.home-pane--research{grid-column:1/-1}.home-cover{height:150px}.home-hero{gap:20px}}
+@media(max-width:600px){.home-hero{display:block}.page .home-hero{padding:43px 0 29px}.home-hero .hero-title{font-size:clamp(32px,10vw,52px)}.home-hero .hero-desc{margin-top:15px}.home-editions{grid-template-columns:minmax(0,1fr);gap:12px}.home-pane--research{grid-column:auto}.home-entry{padding-top:17px}.home-dir{gap:9px 14px;margin-bottom:14px}.home-pane{scroll-margin-top:136px}}
+
+.home-entry .home-dir{position:static;height:auto;padding:0;background:transparent;border:0}
+
+[data-lang="ko"] .home-hero .hero-desc,[data-lang="ko"] .home-note small{word-break:keep-all}

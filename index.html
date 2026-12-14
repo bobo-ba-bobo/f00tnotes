@@ -441,6 +441,7 @@
   </style>
   <script src="/assets/i18n.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
+  <link rel="stylesheet" href="/assets/home-editions.css" />
 </head>
 <body>
 
@@ -460,29 +461,54 @@
   <div class="page">
 
     <!-- ─── HERO ───────────────────────────────────────────── -->
-    <section class="hero">
+    <section class="hero home-hero">
       <h1 class="hero-title"><span data-en>The footnotes<br><em>everyone skips.</em></span><span data-ko>모두가 건너뛰는<br><em>각주.</em></span></h1>
       <p class="hero-desc">
-        <span data-en>Headlines and the body only get you halfway. Real understanding begins when you read the explanation behind every concept everyone else skips. f00tnotes footnotes every one of them and digs to the bottom, independent research with a depth you will not find elsewhere in Korea.</span>
-        <span data-ko>헤드라인과 본문만으로는 절반밖에 알 수 없습니다. 모두가 그냥 넘기는 개념을 하나하나 짚어봐야 비로소 제대로 이해할 수 있습니다. f00tnotes는 그 개념마다 각주를 달아 끝까지 파고듭니다. 한국에서 찾아보기 힘든 깊이의 독립 리서치입니다.</span>
+        <span data-en>Independent research on technology, business, and the context that gets left out. Read the argument, look up the concepts, or explore the companies behind the numbers.</span>
+        <span data-ko>기술과 비즈니스에서 헤드라인이 놓친 맥락을 파고듭니다. 리서치를 읽고, 낯선 개념을 찾아보고, 숫자 뒤의 기업을 살펴보세요.</span>
       </p>
     </section>
 
-    <!-- ─── GRID (어드민 발행글 동적 로드) ──────────────────── -->
-    <section class="grid-section">
-      <div class="grid" id="grid">
-        <div class="card empty"><span class="card-coming">Loading</span></div>
+    <main class="home-entry" id="main-content">
+      <nav class="home-dir" aria-label="Homepage sections">
+        <a href="#research-preview"><small>01</small>Research</a>
+        <a href="#notes-preview"><small>02</small>Notes</a>
+        <a href="#startup-preview"><small>03</small>Startup DB</a>
+      </nav>
+      <div class="home-editions">
+        <section class="home-pane home-pane--research" id="research-preview" aria-labelledby="home-research-title">
+          <div class="home-head"><div><span class="home-kicker"><span data-en>01 / Latest issue</span><span data-ko>01 / 최신호</span></span><h2 id="home-research-title">Research</h2></div><a href="/research" aria-label="Research">↗</a></div>
+          <div class="home-research" id="home-research">
+            <a class="home-lead" href="/research/the-90-percent-margin-is-dead">
+              <strong class="home-title"><span data-en>The 90% Margin Is Dead</span><span data-ko>90% 마진의 시대는 끝났다</span></strong>
+              <span class="home-subtitle"><span data-en>Why AI rewrites the economics of SaaS.</span><span data-ko>AI는 SaaS의 수익 구조를 어떻게 바꾸나.</span></span>
+            </a>
+          </div>
+          <div class="home-pane-footer"><a href="/research"><span data-en>All research</span><span data-ko>리서치 전체 보기</span> ↗</a></div>
+        </section>
+        <section class="home-pane" id="notes-preview" aria-labelledby="home-notes-title">
+          <div class="home-head"><div><span class="home-kicker"><span data-en>02 / Concept dictionary</span><span data-ko>02 / 개념 사전</span></span><h2 id="home-notes-title">Notes</h2></div><a href="/notes" aria-label="Notes dictionary">↗</a></div>
+          <p class="home-intro"><span data-en>Look up the term you just read.</span><span data-ko>방금 읽던 글에서 걸린 용어를 찾아보세요.</span></p>
+          <div class="home-note-list" id="home-notes">
+            <a class="home-note" href="/notes/gmv"><strong>GMV</strong><small><span data-en>Why transaction value is not revenue.</span><span data-ko>총거래액과 매출은 왜 다를까?</span></small></a>
+            <a class="home-note" href="/notes/rag"><strong>RAG</strong><small><span data-en>How an AI model looks things up.</span><span data-ko>AI가 답하기 전에 자료를 찾는 방식.</span></small></a>
+          </div>
+          <div class="home-pane-footer"><a href="/notes"><span data-en>Open the dictionary</span><span data-ko>각주 사전 열기</span> ↗</a></div>
+        </section>
+        <section class="home-pane" id="startup-preview" aria-labelledby="home-db-title">
+          <div class="home-head"><div><span class="home-kicker"><span data-en>03 / Company tracker</span><span data-ko>03 / 기업 데이터</span></span><h2 id="home-db-title">Startup DB</h2></div><a href="/startupdb" aria-label="Startup database">↗</a></div>
+          <p class="home-intro"><span data-en>Companies that crossed $1B, and what happened next.</span><span data-ko>기업가치 10억 달러를 넘긴 회사들과 그다음 이야기.</span></p>
+          <div id="home-db">
+            <div class="home-data-list">
+              <a class="home-data-row" href="/startupdb/databricks"><strong>Databricks ↗</strong><span data-en>Private</span><span data-ko>비상장</span></a>
+              <div class="home-data-row"><strong>Coupang</strong><span data-en>IPO</span><span data-ko>상장</span></div>
+              <div class="home-data-row"><strong>LinkedIn</strong><span data-en>Acquired</span><span data-ko>인수</span></div>
+            </div>
+          </div>
+          <div class="home-pane-footer"><a href="/startupdb"><span data-en>Explore the database</span><span data-ko>Startup DB 둘러보기</span> ↗</a></div>
+        </section>
       </div>
-    </section>
-
-    <!-- ─── GLOSSARY PROMO ──────────────────────────────────── -->
-    <section class="newsletter">
-      <div class="newsletter-left">
-        <p class="newsletter-label">Notes</p>
-        <h2 class="newsletter-title"><span data-en>Every hard concept,<br>footnoted.</span><span data-ko>어려운 개념마다<br>각주를 달아둡니다.</span></h2>
-      </div>
-      <a class="newsletter-btn" href="/notes" style="align-self:flex-end;text-decoration:none;display:inline-block"><span data-en>Browse the notes →</span><span data-ko>각주 둘러보기 →</span></a>
-    </section>
+    </main>
 
   </div><!-- /page -->
 
@@ -498,8 +524,9 @@
     </footer>
   </div>
 
-  <script src="/assets/site.js"></script>
-  <script>renderPostGrid('grid');</script>
+  <script src="/assets/glossary-data.js"></script>
+  <script src="/assets/startupdb-data.js"></script>
+  <script src="/assets/home-editions.js"></script>
 
   <script src="/assets/editorial.js"></script>
 </body>

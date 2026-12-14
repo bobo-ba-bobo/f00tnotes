@@ -106,9 +106,23 @@
 
     @media (max-width:900px){:root{--pad:24px;}.g-title{font-size:32px;}}
     @media (max-width:600px){:root{--pad:20px;}.g-title{font-size:27px;}.g-content .g-lede{font-size:17px;}}
+    [hidden]{display:none!important}
+    .g-dictionary-controls{display:flex;gap:14px;align-items:center;margin:0 0 12px}
+    .g-sort-label,.g-alternate{color:var(--text-2)}
+    .g-sort-label{font:12px "IBMPlexMono",monospace}
+    .g-alternate{margin-top:13px;font-size:20px}
+    #g-sort{border:1px solid var(--border);background:var(--bg-raised);color:var(--text-1);padding:8px;min-height:36px}
+    .g-alternate-entry{display:block;font-size:12px;font-weight:400;color:var(--text-3);margin-top:5px}
+    .g-article-section{max-width:740px;margin:32px 0 0;border-top:1px solid var(--border-s);padding-top:23px}
+    .g-article-section h2{font-size:22px;line-height:1.25;margin:0 0 11px;color:var(--text-1)}
+    .g-sources ul{padding-left:20px}
+    .g-sources a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+    #g-search:focus-visible,#g-sort:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    @media(max-width:640px){.g-search-wrap{gap:8px;margin-bottom:18px}#g-search{width:100%;min-width:0;font-size:16px}.g-alternate{font-size:16px}}
   </style>
   <script src="/assets/i18n.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
+  <link rel="stylesheet" href="/assets/glossary-figures.css" />
 </head>
 <body>
 
@@ -125,13 +139,14 @@
   </nav>
 
   <div class="wrap">
-    <a href="javascript:history.length>1?history.back():location.assign('/research')" class="back">← <span data-en>Back</span><span data-ko>뒤로</span></a>
+    <a href="/notes" class="back" id="g-back" hidden>← <span data-en>Notes dictionary</span><span data-ko>각주 사전으로</span></a>
     <header class="g-header">
       <div class="g-eyebrow-row">
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Loading</h1>
+      <h1 class="g-title" id="g-title">Notes</h1>
+      <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
     <main class="g-content" id="g-content"><p>Loading…</p></main>
   </div>
@@ -146,6 +161,7 @@
   </footer>
 
   <script src="/assets/glossary-data.js"></script>
+  <script src="/assets/glossary-figures.js"></script>
   <script src="/assets/glossary.js"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 

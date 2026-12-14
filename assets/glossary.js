@@ -30,15 +30,15 @@
           appearsIn: 'Appears in: ', thinkLike: 'Think of it like', contents: 'Contents',
           glossaryAll: 'ALL NOTES', glossary: 'NOTES', notFound: 'Note not found',
           notExist: 'That note does not exist (yet).',
-          indexLede: 'Plain-language notes for every term that shows up in the writing. Hover an underlined term in an article for the quick version, or read the full note here.',
-          searchPlaceholder: 'Search terms...', noResult: 'No terms match that search.',
+          indexLede: 'A bilingual dictionary for the ideas behind tech and business. Look up a term in either language, then follow the footnote to see where it matters.',
+          searchPlaceholder: 'Search in English or Korean (e.g. GMV, 총거래액)', noResult: 'No terms match that search.',
           notes: function (n) { return n + ' notes'; }, articleTitle: 'The Forgetting Problem' },
     ko: { openNote: '전체 각주 열기 &rarr;', related: '관련 각주', more: '다른 각주',
           appearsIn: '나온 글: ', thinkLike: '비유하자면', contents: '목차',
           glossaryAll: '각주 전체', glossary: '각주', notFound: '각주를 찾을 수 없다',
           notExist: '아직 없는 각주다.',
-          indexLede: '글에 나오는 용어를 쉬운 말로 풀어 둔 각주다. 밑줄 친 용어에 커서를 올리면 짧은 설명이 뜨고, 누르면 전체 설명이 열린다.',
-          searchPlaceholder: '용어 검색...', noResult: '검색 결과가 없다.',
+          indexLede: '테크와 비즈니스 글에서 그냥 지나치기 쉬운 개념을 모았다. 영어든 한국어든 익숙한 이름으로 찾아보고, 실제 기업에서 그 개념이 왜 중요한지까지 읽어보자.',
+          searchPlaceholder: '한·영 용어 검색 (예: 총거래액, GMV)', noResult: '검색 결과가 없다.',
           notes: function (n) { return n + '개'; }, articleTitle: '망각의 문제' }
   };
   function S(k) { return (STR[L()] || STR.en)[k]; }
@@ -241,6 +241,9 @@
     var titleEl = document.getElementById('g-title');
     var bodyWrap = document.getElementById('g-content');
     if (!bodyWrap) return;
+    document.documentElement.lang = L();
+    var backLink = document.getElementById('g-back');
+    if (backLink) backLink.hidden = !slug;
 
     // no slug -> the glossary index (navigator)
     if (!slug) { renderIndex(titleEl, bodyWrap); return; }
@@ -257,6 +260,13 @@
 
     document.title = pick(t, 'term') + ' - f00tnotes¹';
     if (titleEl) titleEl.textContent = pick(t, 'term');
+    var alternate = (isKo() ? t.term : t.term_ko);
+    var alternateEl = document.getElementById('g-alternate');
+    if (alternateEl && alternate && alternate !== pick(t, 'term')) {
+      alternateEl.textContent = alternate;
+      alternateEl.lang = isKo() ? 'en' : 'ko';
+      alternateEl.hidden = false;
+    }
     var catEl = document.getElementById('g-cat');
     if (catEl) catEl.textContent = S('glossary') + ' / ' + catLabel(t.category).toUpperCase();
     var diffEl = document.getElementById('g-diff');
@@ -264,93 +274,122 @@
 
     var html = '';
     html += '<p class="g-lede">' + escHtml(pick(t, 'hover')) + '</p>';
-    if (t.infographic) {
+    var visual = window.F00TFigures && window.F00TFigures.render(t.slug, L());
+    if (visual) html += visual;
+    else if (t.infographic) {
       html += '<pre class="g-fig">' + escHtml(pick(t, 'infographic')) + '</pre>';
     }
     (pick(t, 'body') || []).forEach(function (p) { html += '<p>' + escHtml(p) + '</p>'; });
+    (t.sections || []).forEach(function (s) {
+      html += '<section class="g-article-section"><h2>' + escHtml(pick(s, 'heading')) + '</h2>';
+      (pick(s, 'paragraphs') || []).forEach(function (p) { html += '<p>' + escHtml(p) + '</p>'; });
+      html += '</section>';
+    });
+    if (t.sources && t.sources.length) {
+      html += '<section class="g-article-section g-sources"><h2>' + (isKo() ? '출처' : 'Sources') + '</h2><ul>';
+      t.sources.forEach(function (s) {
+        if (/^https:\/\//.test(s.url)) html += '<li><a href="' + escHtml(s.url) + '">' + escHtml(pick(s, 'label')) + ' ↗</a></li>';
+      });
+      html += '</ul></section>';
+    }
     if (pick(t, 'analogy')) {
       html += '<blockquote class="g-analogy"><span class="g-analogy-label">' + escHtml(S('thinkLike')) + '</span>' +
               escHtml(pick(t, 'analogy')) + '</blockquote>';
     }
     var robotics = ['Robotics','Data','Hardware'].indexOf(t.category) !== -1 || ['raas','business-models'].indexOf(t.slug) !== -1;
-    html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
+    if (!t.sections) html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
       '<a href="/research/' + (robotics ? 'robots-cant-read-the-internet' : 'the-forgetting-problem') + '">' +
       escHtml(robotics ? (isKo() ? '로봇은 인터넷을 읽을 수 없다' : "Robots Can't Read the Internet") : S('articleTitle')) + '</a></div>';
     html += relatedList(t.slug);
     bodyWrap.innerHTML = html;
   }
 
+
   function renderIndex(titleEl, bodyWrap) {
-    document.title = S('glossary').charAt(0) + S('glossary').slice(1).toLowerCase() + ' - f00tnotes¹';
-    if (titleEl) titleEl.textContent = isKo() ? '각주' : 'Notes';
+    var title = isKo() ? '각주 사전' : 'Notes Dictionary';
+    document.title = title + ' - f00tnotes¹';
+    if (titleEl) titleEl.textContent = title;
     var catEl = document.getElementById('g-cat');
-    if (catEl) catEl.textContent = S('glossaryAll');
+    if (catEl) catEl.textContent = 'NOTES / INDEX';
     var diffEl = document.getElementById('g-diff');
     if (diffEl) diffEl.textContent = S('notes')(DATA.length);
-
-    // group by category, preserving first-seen order
-    var order = [], groups = {};
-    var preferred = ['Foundations','Context','Memory','Reasoning','Action','Plumbing','Data','Robotics','Hardware','Business'];
-    DATA.forEach(function (t) {
-      if (!groups[t.category]) { groups[t.category] = []; order.push(t.category); }
-      groups[t.category].push(t);
+    var order = ['Foundations','Context','Memory','Reasoning','Action','Plumbing','Data','Robotics','Hardware','Business'];
+    var counts = Object.create(null);
+    DATA.forEach(function (t) { if (!order.includes(t.category)) order.push(t.category); counts[t.category] = (counts[t.category] || 0) + 1; });
+    var topics = order.filter(function(cat){return counts[cat];});
+    var placeholder = S('searchPlaceholder');
+    var start = ['gmv','llm','context-window','embedding'].filter(function(s){return BY_SLUG[s];});
+    bodyWrap.innerHTML = '<p class="g-lede">' + escHtml(S('indexLede')) + '</p>' +
+      '<div class="g-search-wrap"><input id="g-search" type="search" placeholder="' + escHtml(placeholder) + '" aria-label="' + escHtml(placeholder) + '" autocomplete="off" spellcheck="false"><span class="g-search-count" id="g-search-count" role="status"></span></div>' +
+      '<div class="g-dictionary-controls"><span class="g-sort-label" id="g-sort-label">' + (isKo() ? '보기' : 'Browse') + '</span><select id="g-sort" aria-labelledby="g-sort-label"><option value="alpha">' + (isKo() ? '가나다 · A–Z' : 'A–Z · 가나다') + '</option><option value="topic">' + (isKo() ? '주제별' : 'By topic') + '</option></select></div>' +
+      '<div class="g-topics" aria-label="' + (isKo() ? '주제 선택' : 'Filter by topic') + '"><button class="g-topic" data-topic="" aria-pressed="true">' + (isKo() ? '전체' : 'All topics') + '</button>' + topics.map(function(cat) {
+        return '<button class="g-topic" data-topic="' + escHtml(cat) + '" aria-pressed="false">' + escHtml(catLabel(cat)) + '</button>';
+      }).join('') + '</div><div class="g-start" id="g-start"><div class="g-start-label">' + (isKo() ? '먼저 읽을 만한 각주' : 'Start here') + '</div><div class="g-start-links">' +
+      start.map(function(slug){return '<a href="/notes/' + slug + '">' + escHtml(pick(BY_SLUG[slug], 'term')) + ' ↗</a>';}).join('') +
+      '</div></div><div class="g-index" id="g-index"></div><p class="g-noresult" id="g-noresult" hidden>' + escHtml(S('noResult')) + '</p>';
+    var input = document.getElementById('g-search'), sort = document.getElementById('g-sort');
+    var results = document.getElementById('g-index'), count = document.getElementById('g-search-count');
+    var featured = document.getElementById('g-start'), empty = document.getElementById('g-noresult');
+    var active = '';
+    var urlSearch = new URLSearchParams(location.search);
+    input.value = urlSearch.get('q') || '';
+    sort.value = urlSearch.get('view') === 'topic' ? 'topic' : 'alpha';
+    var collator = new Intl.Collator(L(), {sensitivity:'base', numeric:true});
+    function normalize(x) { return (x || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); }
+    function compact(x) { return x.replace(/\s+/g, ''); }
+    var list = DATA.map(function(t) {
+      var all = [t.slug,t.term,t.term_ko,t.hover,t.hover_ko,t.category,CAT_KO[t.category]].concat(t.aliases || [],t.aliases_ko || [],t.search || []);
+      return {term:t,hay:normalize(all.filter(Boolean).join(' ')),names:[t.term,t.term_ko].concat(t.aliases || [],t.aliases_ko || [],t.search || []).map(normalize)};
     });
-
-    order.sort(function(a,b){return preferred.indexOf(a)-preferred.indexOf(b);});
-    order.forEach(function(cat){groups[cat].sort(function(a,b){return pick(a,'term').localeCompare(pick(b,'term'), L());});});
-    var html = '<p class="g-lede">' + escHtml(S('indexLede')) + '</p>' +
-               '<div class="g-start"><div class="g-start-label">' + (isKo() ? '처음이라면 여기부터' : 'START HERE') + '</div><div class="g-start-links">' + ['llm','context-window','embedding','memory-types'].filter(function(slug){return BY_SLUG[slug];}).map(function(slug){return '<a href="/notes/' + slug + '">' + escHtml(pick(BY_SLUG[slug],'term')) + ' ↗</a>';}).join('') + '</div></div>' +
-               '<div class="g-search-wrap">' +
-                 '<input id="g-search" type="search" placeholder="' + escHtml(S('searchPlaceholder')) + '" ' +
-                 'aria-label="' + escHtml(S('searchPlaceholder')) + '" autocomplete="off" spellcheck="false" />' +
-                 '<span class="g-search-count" id="g-search-count"></span>' +
-               '</div>' +
-               '<div class="g-topics" aria-label="' + (isKo() ? '주제 선택' : 'Filter by topic') + '"><button class="g-topic" data-topic="" aria-pressed="true">' + (isKo() ? '전체' : 'All topics') + '</button>' + order.map(function(cat){return '<button class="g-topic" data-topic="' + escHtml(cat) + '" aria-pressed="false">' + escHtml(catLabel(cat)) + ' · ' + groups[cat].length + '</button>';}).join('') + '</div><div class="g-index">';
-    order.forEach(function (cat) {
-      html += '<section class="g-group" data-cat="' + escHtml(cat) + '"><div class="g-group-label">' + escHtml(catLabel(cat)) + '</div>';
-      groups[cat].forEach(function (t) {
-        var hay = (pick(t, 'term') + ' ' + pick(t, 'hover') + ' ' + catLabel(cat) + ' ' +
-                   aliasesOf(t).join(' ') + ' ' + (t.aliases || []).join(' ')).toLowerCase();
-        html += '<a class="g-entry" data-search="' + escHtml(hay) + '" href="/notes/' + t.slug + '">' +
-                  '<span class="g-entry-term">' + escHtml(pick(t, 'term')) + '</span>' +
-                  '<span class="g-entry-hover">' + escHtml(pick(t, 'hover')) + '</span>' +
-                '</a>';
+    function escapeEntry(t) {
+      var primary=pick(t,'term'), alt=isKo()?t.term:t.term_ko;
+      return '<a class="g-entry" href="/notes/' + encodeURIComponent(t.slug) + '"><span class="g-entry-term">' + escHtml(primary) +
+        (window.F00TFigures && window.F00TFigures.slugs.includes(t.slug) ? '<span class="nfig-badge">' + (isKo() ? '그림' : 'DIAGRAM') + '</span>' : '') +
+        (alt && alt !== primary ? '<span class="g-alternate-entry" lang="' + (isKo()?'en':'ko') + '">' + escHtml(alt) + '</span>' : '') +
+        '</span><span class="g-entry-hover">' + escHtml(pick(t,'hover')) + '</span></a>';
+    }
+    function render() {
+      var query = normalize(input.value);
+      var hits = list.filter(function(row){
+        return (!active || row.term.category === active) && (!query || compact(row.hay).indexOf(compact(query)) !== -1 || query.split(' ').every(function(w){return row.hay.indexOf(w) !== -1;}));
       });
-      html += '</section>';
+      hits.sort(function(a,b){
+        if (query) {
+          var aExact=a.names.some(function(n){return compact(n)===compact(query);});
+          var bExact=b.names.some(function(n){return compact(n)===compact(query);});
+          if(aExact!==bExact) return bExact-aExact;
+        }
+        return collator.compare(pick(a.term,'term'),pick(b.term,'term'));
+      });
+      if(sort.value === 'topic' && !query) {
+        results.innerHTML = topics.map(function(cat) {
+          var rows=hits.filter(function(row){return row.term.category===cat;});
+          return rows.length ? '<section class="g-group"><h2 class="g-group-label">' + escHtml(catLabel(cat)) + '</h2>' + rows.map(function(row){return escapeEntry(row.term);}).join('') + '</section>' : '';
+        }).join('');
+      } else {
+        results.innerHTML = '<div class="g-group">' + hits.map(function(row){return escapeEntry(row.term);}).join('') + '</div>';
+      }
+      featured.hidden = !!query || !!active;
+      empty.hidden = !!hits.length;
+      count.textContent = (query || active) ? hits.length + ' / ' + DATA.length : S('notes')(DATA.length);
+    }
+    function update() {
+      var url = new URL(location.href);
+      if(input.value.trim()) url.searchParams.set('q',input.value.trim()); else url.searchParams.delete('q');
+      if(sort.value==='topic') url.searchParams.set('view','topic'); else url.searchParams.delete('view');
+      history.replaceState(null,'',url);
+      render();
+    }
+    input.addEventListener('input',update);
+    sort.addEventListener('change',update);
+    bodyWrap.querySelectorAll('.g-topic').forEach(function(button){
+      button.addEventListener('click',function(){
+        active=button.getAttribute('data-topic');
+        bodyWrap.querySelectorAll('.g-topic').forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});
+        render();
+      });
     });
-    html += '</div><p class="g-noresult" id="g-noresult" hidden>' + escHtml(S('noResult')) + '</p>';
-    bodyWrap.innerHTML = html;
-
-    // live search
-    var input = document.getElementById('g-search');
-    var countEl = document.getElementById('g-search-count');
-    var noRes = document.getElementById('g-noresult');
-    var entries = Array.prototype.slice.call(bodyWrap.querySelectorAll('.g-entry'));
-    var groupEls = Array.prototype.slice.call(bodyWrap.querySelectorAll('.g-group'));
-
-    var activeTopic = '';
-    bodyWrap.querySelectorAll('.g-topic').forEach(function(button){button.addEventListener('click',function(){activeTopic=button.getAttribute('data-topic');bodyWrap.querySelectorAll('.g-topic').forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});applyFilter();});});
-    countEl.setAttribute('aria-live','polite');
-    function applyFilter() {
-      var q = (input.value || '').trim().toLowerCase();
-      var shown = 0;
-      entries.forEach(function (el) {
-        var match = (!q || el.getAttribute('data-search').indexOf(q) !== -1) && (!activeTopic || el.closest('.g-group').getAttribute('data-cat') === activeTopic);
-        el.hidden = !match;
-        if (match) shown++;
-      });
-      // hide groups with no visible entries
-      groupEls.forEach(function (g) {
-        var any = g.querySelector('.g-entry:not([hidden])');
-        g.hidden = !any;
-      });
-      if (noRes) noRes.hidden = shown !== 0;
-      if (countEl) countEl.textContent = (q || activeTopic) ? (shown + ' / ' + entries.length) : S('notes')(entries.length);
-    }
-    if (input) {
-      input.addEventListener('input', applyFilter);
-      applyFilter();
-    }
+    render();
   }
 
   function renderMarginNotes(root) {
@@ -414,7 +453,7 @@
 
   function relatedList(currentSlug) {
     var cur = BY_SLUG[currentSlug];
-    var list = cur ? relatedTerms(cur, 10)
+    var list = cur ? (cur.related ? cur.related.map(function(slug){return BY_SLUG[slug];}).filter(Boolean) : relatedTerms(cur, 10))
                    : DATA.filter(function (t) { return t.slug !== currentSlug; }).slice(0, 10);
     var label = cur ? S('related') : S('more');
     var items = list.map(function (t) {

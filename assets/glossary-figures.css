@@ -1,0 +1,46 @@
+/* Figures are readable text, not image-only embeds. Uses the Notes editorial palette. */
+.g-content .nfig{
+ margin:12px 0 34px; padding:26px clamp(17px,3.5vw,32px) 23px;
+ background:var(--bg-raised); border:1px solid var(--border-s); max-width:900px;
+}
+.nfig .nfig-kicker,.nfig-total,.nfig-step{
+ color:var(--accent);font:11px/1.5 "IBMPlexMono",monospace;letter-spacing:.105em;text-transform:uppercase;
+}
+.g-content .nfig h2{font-size:clamp(21px,3.8vw,29px);letter-spacing:-.041em;line-height:1.2;margin:6px 0 20px;color:var(--text-1)}
+.nfig .nfig-total{font-size:13px;letter-spacing:.035em;margin-bottom:9px}
+.nfig .nfig-bar{display:flex;gap:3px;height:18px;margin:0 0 14px;border:1px solid var(--border);padding:2px}
+.nfig .nfig-bar span{flex:var(--n) 0 0;background:var(--border-h);min-width:2px}
+.nfig .nfig-bar .nfig-positive{background:var(--accent)}
+.nfig .nfig-items{margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:10px;list-style:none}
+.nfig .nfig-items li{display:flex;flex-direction:column;min-width:0;gap:8px;padding:12px 14px;background:var(--bg);border:1px solid var(--border-s)}
+.nfig .nfig-items strong{font-size:15px;display:block;color:var(--text-1);line-height:1.4;overflow-wrap:anywhere}
+.nfig .nfig-detail{display:block;color:var(--text-2);font-size:13px;line-height:1.5;margin-top:4px;overflow-wrap:anywhere}
+.nfig .nfig-number{color:var(--text-1);font:18px/1.24 "IBMPlexMono","Pretendard",monospace;letter-spacing:-.025em}
+.nfig .nfig-selected .nfig-number{color:var(--accent)}
+.nfig--split .nfig-items li{flex-direction:row;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.nfig--ledger .nfig-items{display:grid;grid-template-columns:1fr;gap:0}
+.nfig--ledger .nfig-items li{background:transparent;flex-direction:row;align-items:baseline;justify-content:space-between;border:0;border-top:1px solid var(--border);padding:8px 5px}
+.nfig--ledger .nfig-items li:last-child{border-top:1px solid var(--border-h)}
+.nfig--compare .nfig-items{grid-template-columns:1fr 1fr}
+.nfig--steps .nfig-items{grid-template-columns:repeat(auto-fit,minmax(min(152px,100%),1fr))}
+.nfig--steps .nfig-items li{border-top:2px solid var(--border-h)}
+.nfig--steps .nfig-items li:last-child{border-top-color:var(--accent)}
+.nfig--steps .nfig-step{font-size:12px}
+.g-content .nfig figcaption{color:var(--text-2);font-size:13px;line-height:1.6;margin-top:12px}
+.g-entry .nfig-badge{display:inline-block;vertical-align:1px;color:var(--accent);border:1px solid var(--border);font:9px/1.2 "IBMPlexMono","Pretendard",monospace;padding:2px 4px;margin-left:6px;white-space:nowrap}
+@media(max-width:580px){
+ .nfig--steps .nfig-items{grid-template-columns:1fr}
+ .nfig--steps .nfig-items li{flex-direction:row;gap:10px;border-top:1px solid var(--border-s);border-left:2px solid var(--border-h)}
+ .nfig--steps .nfig-items li:last-child{border-top-color:var(--border-s);border-left-color:var(--accent)}
+ .nfig--split .nfig-items,.nfig--compare .nfig-items{grid-template-columns:1fr}
+}
+.nfig--steps .nfig-items li{position:relative}
+.nfig--steps .nfig-items li:not(:last-child)::after{content:"›";position:absolute;z-index:1;right:-9px;top:12px;color:var(--accent);font-size:17px;line-height:1}
+.nfig--ledger .nfig-items li{display:grid;grid-template-columns:minmax(0,1fr) minmax(55px,25%) 45px;gap:10px}
+.nfig--ledger .nfig-number{grid-column:3;text-align:right}
+.nfig-delta{position:relative;grid-column:2;align-self:center;display:block;height:11px}
+.nfig-delta::before{position:absolute;content:"";left:50%;height:100%;border-left:1px solid var(--border-h)}
+.nfig-delta i{position:absolute;height:7px;top:2px;width:calc(var(--delta) * 2.4%);background:var(--border-h)}
+.nfig-delta--up i{left:50%;background:var(--accent)}
+.nfig-delta--down i{right:50%}
+@media(max-width:580px){.nfig--steps .nfig-items li:not(:last-child)::after{content:"↓";left:8px;right:auto;top:auto;bottom:-11px;font-size:12px}.nfig--ledger .nfig-items li{grid-template-columns:minmax(0,1fr) minmax(35px,21%) 37px;gap:7px}}

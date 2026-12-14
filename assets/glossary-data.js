@@ -1002,6 +1002,80 @@ window.F00T_GLOSSARY = {
       ],
       analogy: 'A gym whose existing members keep upgrading, versus one that must constantly recruit replacements.',
       analogy_ko: '기존 회원이 계속 업그레이드하는 헬스장과 대체 회원을 끊임없이 모집해야 하는 헬스장의 차이다.'
+    },
+    {
+      slug: "gmv",
+      term: "Gross Merchandise Volume (GMV)",
+      term_ko: "총거래액 (GMV)",
+      aliases: [
+        "gross merchandise volume",
+        "GMV"
+      ],
+      aliases_ko: [
+        "총거래액",
+        "GMV"
+      ],
+      search: [
+        "gross merchandise value",
+        "gross transaction value",
+        "marketplace sales",
+        "platform transaction volume",
+        "거래액",
+        "총 거래액",
+        "거래금액",
+        "거래대금",
+        "지엠브이",
+        "쇼피파이",
+        "Shopify"
+      ],
+      category: "Business",
+      difficulty: 1,
+      hover: "The total value of orders a platform facilitates over a period. It is not the platform’s own revenue.",
+      hover_ko: "일정 기간 플랫폼을 통해 이뤄진 주문 금액의 합계. 플랫폼 회사가 번 매출과는 다른 숫자다.",
+      sections: [
+        {
+          heading: "An analogy",
+          heading_ko: "장터의 장부를 떠올려보자",
+          paragraphs: [
+            "Say stores at a market sell ₩1,000,000 and the market operator collects a ₩50,000 commission. The market’s GMV is ₩1,000,000. The operator’s commission revenue is ₩50,000."
+          ],
+          paragraphs_ko: [
+            "장터에서 가게들이 100만 원어치를 팔고 운영자가 수수료로 5만 원을 받았다고 하자. 이 장터의 GMV는 100만 원이고, 운영자가 수수료로 번 매출은 5만 원이다."
+          ]
+        },
+        {
+          heading: "In practice: Shopify",
+          heading_ko: "실제 사례: Shopify",
+          paragraphs: [
+            "For Q2 2026, Shopify reported US$115.6 billion in GMV and US$3.58 billion in revenue. One measures orders across its platform; the other measures revenue from Shopify’s own business, including subscriptions and merchant services."
+          ],
+          paragraphs_ko: [
+            "Shopify는 2026년 2분기 총거래액 1,155.7억 달러와 매출 35.83억 달러를 따로 발표했다. 앞 숫자는 플랫폼을 통해 이뤄진 주문 규모다. 뒤 숫자는 Shopify가 구독과 판매자 서비스 등으로 벌어들인 매출이다."
+          ]
+        },
+        {
+          heading: "What to check next",
+          heading_ko: "다음 실적에서 볼 것",
+          paragraphs: [
+            "Read the company’s definition before comparing GMV across businesses. Shopify deducts refunds but includes shipping and handling, duties, and value-added taxes. Then compare changes in GMV and revenue: is the platform only handling more orders, or is it also earning more per unit of activity? The ratio of total revenue to GMV is not necessarily a transaction fee rate; revenue can include subscriptions."
+          ],
+          paragraphs_ko: [
+            "회사끼리 비교하기 전에 GMV 정의부터 확인하자. Shopify는 환불을 빼고 배송·취급비, 관세, 부가가치세는 넣는다. 그다음 거래액과 매출의 움직임을 함께 보자. 주문만 늘었는지, 거래 규모 대비 회사가 버는 돈도 늘었는지가 다르다. 전체 매출에는 구독료도 들어가므로 매출을 GMV로 나눈 값을 곧바로 거래 수수료율로 읽으면 안 된다."
+          ]
+        }
+      ],
+      sources: [
+        {
+          label: "Shopify Q2 2026 results and GMV definition",
+          label_ko: "Shopify 2026년 2분기 실적 및 GMV 정의",
+          url: "https://www.shopify.com/investors/press-releases/shopify-delivers-big-30-growth-across-gmv-revenue-gross-profit"
+        }
+      ],
+      related: [
+        "gross-margin",
+        "arr",
+        "tam"
+      ]
     }
   ]
 };
