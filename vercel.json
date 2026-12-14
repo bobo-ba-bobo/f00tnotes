@@ -2,14 +2,84 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/notes/:slug", "destination": "/notes" },
-    { "source": "/research/top-30-unicorns", "destination": "/top-30-unicorns" },
-    { "source": "/startupdb/databricks", "destination": "/startupdb-databricks" },
-    { "source": "/research/:slug", "destination": "/article" }
+    {
+      "source": "/assets/glossary-data.js",
+      "destination": "/assets/glossary-data.v2.js"
+    },
+    {
+      "source": "/assets/glossary.js",
+      "destination": "/assets/glossary.v2.js"
+    },
+    {
+      "source": "/notes/:slug",
+      "destination": "/notes"
+    },
+    {
+      "source": "/research/top-30-unicorns",
+      "destination": "/top-30-unicorns"
+    },
+    {
+      "source": "/startupdb/databricks",
+      "destination": "/startupdb-databricks"
+    },
+    {
+      "source": "/research/:slug",
+      "destination": "/article"
+    }
   ],
   "redirects": [
-    { "source": "/glossary", "destination": "/notes", "permanent": true },
-    { "source": "/glossary/:slug", "destination": "/notes/:slug", "permanent": true },
-    { "source": "/research/the-data-problem", "destination": "/research/robots-cant-read-the-internet", "permanent": true }
+    {
+      "source": "/glossary",
+      "destination": "/notes",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/:slug",
+      "destination": "/notes/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/research/the-data-problem",
+      "destination": "/research/robots-cant-read-the-internet",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/notes",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/notes/:slug",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/glossary-data.v2.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/glossary.v2.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
   ]
 }
