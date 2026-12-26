@@ -21,6 +21,7 @@
     fetch('/api/read',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,
       headers:{'Content-Type':'application/json'},body:JSON.stringify({event,path,source})}).catch(()=>{});
   }
+  document.addEventListener('reader-action',e=>record(e.detail));
   const view=()=>{if(!document.hidden) record('view');};
   document.addEventListener('visibilitychange',view);
   view();

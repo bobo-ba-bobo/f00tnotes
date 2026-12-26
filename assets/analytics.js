@@ -20,6 +20,9 @@
     try { window.va('event', { name: name, data: data || {} }); } catch (e) {}
   }
 
+  document.addEventListener('reader-action',e=>{
+    if (['instagram_click','copy_link','share_return','next_essay','calculator_used'].includes(e.detail)) track(e.detail,{path:location.pathname});
+  });
   // reading depth: fire once per threshold per page
   var marks = [25, 50, 75, 100], fired = {};
   function onScroll() {

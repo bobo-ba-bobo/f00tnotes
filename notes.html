@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The f00tnotes glossary: plain-language explainers for hard AI terms." />
+  <meta name="description" content="Explore AI agents, robotics, SaaS metrics and startup valuations through definitions, worked examples and company research." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Notes - f00tnotes¹" />
-  <meta property="og:description" content="The f00tnotes glossary: plain-language explainers for hard AI terms." />
+  <meta property="og:title" content="AI, SaaS and startup valuation glossary | f00tnotes¹" />
+  <meta property="og:description" content="Explore AI agents, robotics, SaaS metrics and startup valuations through definitions, worked examples and company research." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
-  <meta name="twitter:title" content="Notes - f00tnotes¹" />
-  <meta name="twitter:description" content="The f00tnotes glossary: plain-language explainers for hard AI terms." />
-  <title>Notes - f00tnotes¹</title>
+  <meta name="twitter:title" content="AI, SaaS and startup valuation glossary | f00tnotes¹" />
+  <meta name="twitter:description" content="Explore AI agents, robotics, SaaS metrics and startup valuations through definitions, worked examples and company research." />
+  <title>AI, SaaS and startup valuation glossary | f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -154,6 +154,12 @@
       <h1 class="g-title" id="g-title">Notes</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
+    <details class="fn-topics" id="topics"><summary>Explore by question</summary><details><summary>How much is a private company worth?</summary><p>A funding round sets a price on a date. Use the Databricks timeline to see why two valuations can both be accurate.</p><a href="/startupdb/databricks#funding">Databricks funding history ↗</a><div><a href="/notes/post-money-valuation">Post-money valuation</a><a href="/notes/secondary-sale">Secondary share sale</a><a href="/notes/revenue-multiple">Revenue multiple</a><a href="/notes/gmv">Gross Merchandise Volume (GMV)</a><a href="/notes/tam">TAM</a></div></details>
+<details><summary>Can an AI subscription lose money?</summary><p>On a $100 plan, adding $30 of inference to $10 of other costs takes gross margin from 90% to 60%. Change the assumptions yourself.</p><a href="/research/the-90-percent-margin-is-dead#margin-lab">Try the margin calculator ↗</a><div><a href="/notes/saas">SaaS</a><a href="/notes/gross-margin">Gross Margin</a><a href="/notes/marginal-cost">Marginal Cost</a><a href="/notes/multi-tenancy">Multi-tenancy</a><a href="/notes/arr">ARR</a><a href="/notes/seat-pricing">Seat Pricing</a><a href="/notes/outcome-pricing">Outcome Pricing</a><a href="/notes/services-as-software">Services-as-Software</a><a href="/notes/forward-deployed-engineer">Forward Deployed Engineer (FDE)</a><a href="/notes/system-of-record">System of Record</a><a href="/notes/ndr">NDR (Net Revenue Retention)</a><a href="/notes/cac-payback">CAC payback</a><a href="/notes/rule-of-40">Rule of 40</a></div></details>
+<details><summary>What drives the cost of a model call?</summary><p>Token volume, repeated prompts and model selection all affect the bill. Start with the cost of one successful task.</p><a href="/research/the-90-percent-margin-is-dead">Read the software economics essay ↗</a><div><a href="/notes/llm">Large Language Model (LLM)</a><a href="/notes/token">Token / Tokenization</a><a href="/notes/inference">Inference (a &quot;call&quot;)</a><a href="/notes/batch-inference">Batch inference</a><a href="/notes/model-routing">Model routing</a><a href="/notes/quantization">Quantization</a><a href="/notes/eval-set">Evaluation set (eval set)</a><a href="/notes/prompt-caching">Prompt Caching</a></div></details>
+<details><summary>Why does an AI agent forget?</summary><p>A longer context window holds more of the current conversation. An agent still needs a way to retrieve a decision from last month.</p><a href="/research/the-forgetting-problem">Explore agent memory ↗</a><div><a href="/notes/context-window">Context Window</a><a href="/notes/context-engineering">Context Engineering</a><a href="/notes/vector-database">Vector Database</a><a href="/notes/embedding">Embedding</a><a href="/notes/rag">RAG (Retrieval-Augmented Generation)</a><a href="/notes/knowledge-graph">Knowledge Graph (and Temporal Knowledge Graph)</a><a href="/notes/memory-types">The Four Types of AI Memory</a><a href="/notes/chain-of-thought">Chain-of-Thought</a><a href="/notes/self-consistency">Self-Consistency</a><a href="/notes/tree-of-thought">Tree-of-Thought</a><a href="/notes/extended-thinking">Extended Thinking</a><a href="/notes/reasoning-loop">Reasoning Loop / Agent Loop (ReAct)</a><a href="/notes/tool-use">Tool Use / Tool Calling</a><a href="/notes/codebase-indexing">Codebase Indexing</a><a href="/notes/context-compaction">Context compaction</a></div></details>
+<details><summary>How do robots learn from a failed task?</summary><p>A camera can show a dropped part. Force readings and operator corrections can help explain what went wrong.</p><a href="/research/robots-cant-read-the-internet">Explore robot training data ↗</a><div><a href="/notes/rfm">Robot Foundation Model (RFM)</a><a href="/notes/vla">Vision-Language-Action (VLA)</a><a href="/notes/diffusion-policy">Diffusion Policy</a><a href="/notes/hierarchical">Hierarchical Architecture (System 1 / 2)</a><a href="/notes/world-model">World Model</a><a href="/notes/teleoperation">Teleoperation Demonstration</a><a href="/notes/trajectory">Trajectory / RT-X</a><a href="/notes/sim2real">Sim2Real Gap</a><a href="/notes/embodiment-gap">Embodiment Gap</a><a href="/notes/zero-shot">Zero-shot Generalization</a><a href="/notes/fine-tuning-robot">Fine-tuning</a><a href="/notes/proprioception">Proprioception / End-effector</a><a href="/notes/field-operation-logs">Field-operation logs</a></div></details>
+</details>
     <main class="g-content" id="g-content"><p>Loading…</p></main>
   </div>
 
