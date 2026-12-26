@@ -49,7 +49,7 @@
         var href = p.url ? p.url : ('/post?id=' + encodeURIComponent(p.id));
         return '' +
           '<a class="card" href="' + href + '">' +
-            (p.cover ? '<div class="card-cover"><img src="' + esc(p.cover) + '" alt="" loading="lazy"></div>' : '') +
+            (p.cover ? '<div class="card-cover"><img src="' + esc(p.preview || p.cover) + '" alt="" loading="lazy"></div>' : '') +
             '<div class="card-meta">' +
               '<span class="card-issue">No. ' + p.no + '</span>' +
               '<span class="card-dot"></span>' +
