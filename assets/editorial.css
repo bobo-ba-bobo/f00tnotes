@@ -28,3 +28,5 @@ body .nav-links a:is(:hover,.active){color:var(--accent)}
  body>nav .nav-links li:has(>.lang-toggle){position:absolute;right:5%;top:12px}
  body>nav .nav-links{justify-content:space-between;gap:8px}
 }
+
+.card-readmeta{font-family:"IBMPlexMono",monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.6;margin-top:8px;}

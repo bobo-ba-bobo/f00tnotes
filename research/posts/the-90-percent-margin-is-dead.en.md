@@ -4,7 +4,7 @@ Every SaaS company was built on a quiet miracle: serving one more customer cost 
 
 > AI / Business
 > Reading Time: ~12 min
-> Draft: 2026-12-10
+> Published: 2026-12-10
 
 ---
 
@@ -160,3 +160,13 @@ And the metric language, translated:
 | Gross margin | A near-fixed constant | The key variable to press on |
 | Rule of 40 | Composite health metric | Not comparable across cost structures; a reference figure |
 | CAC payback | Payback on gross profit | Variable, because gross profit is variable |
+
+---
+
+## References
+
+- [Intercom Fin outcome pricing ($0.99 per outcome, checked 2026-12-15)](https://www.usebaseflow.com/blog/intercom-fin-pricing)
+- [Sierra outcome-based pricing (checked 2026-11-29)](https://www.open.cx/blog/sierra-ai-pricing)
+- [Zendesk AI per-resolution pricing (checked 2026-12-20)](https://asknumbat.com/blog/zendesk-ai-pricing/)
+- [SaaS gross-margin benchmarks (Bessemer / KeyBanc surveys)](https://blog.nonoisemetrics.com/saas-gross-margin/)
+- [LLM inference price curves: fixed-capability vs frontier](https://www.llms.blog/posts/the-two-price-curves-of-llm-api-pricing-why-fixed-capability-tokens-collapsed-while-the-frontier-held)

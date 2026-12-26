@@ -4,7 +4,7 @@ SaaS 사업은 조용한 기적 위에 서 있다. 고객을 한 명 더 받아�
 
 > AI / Business
 > Reading Time: ~12 min
-> Draft: 2026-12-10
+> Published: 2026-12-10
 
 ---
 
@@ -160,3 +160,13 @@ AI는 SaaS를 죽이지 않는다. 소프트웨어를 내보내는 데 돈이 �
 | 매출총이익률 | 거의 고정된 상수 | 눌러봐야 할 핵심 변수 |
 | Rule of 40 | 복합 건강 지표 | 비용 구조가 다르면 비교 불가; 참고 수치 |
 | CAC 회수 기간 | 매출총이익 기준 회수 | 매출총이익이 변동하니 같이 변동한다 |
+
+---
+
+## References
+
+- [Intercom Fin outcome pricing ($0.99 per outcome, checked 2026-12-15)](https://www.usebaseflow.com/blog/intercom-fin-pricing)
+- [Sierra outcome-based pricing (checked 2026-11-29)](https://www.open.cx/blog/sierra-ai-pricing)
+- [Zendesk AI per-resolution pricing (checked 2026-12-20)](https://asknumbat.com/blog/zendesk-ai-pricing/)
+- [SaaS gross-margin benchmarks (Bessemer / KeyBanc surveys)](https://blog.nonoisemetrics.com/saas-gross-margin/)
+- [LLM inference price curves: fixed-capability vs frontier](https://www.llms.blog/posts/the-two-price-curves-of-llm-api-pricing-why-fixed-capability-tokens-collapsed-while-the-frontier-held)

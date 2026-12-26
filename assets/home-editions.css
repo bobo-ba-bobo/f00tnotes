@@ -45,3 +45,5 @@
 .home-entry .home-dir{position:static;height:auto;padding:0;background:transparent;border:0}
 
 [data-lang="ko"] .home-hero .hero-desc,[data-lang="ko"] .home-note small{word-break:keep-all}
+
+.home-readmeta{display:block;margin-top:10px;font-family:"IBMPlexMono",monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.65;}
