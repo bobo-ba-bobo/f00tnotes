@@ -303,9 +303,14 @@
     var robotics = ['Robotics','Data','Hardware'].indexOf(t.category) !== -1 || ['raas','business-models'].indexOf(t.slug) !== -1;
     if (t.research) html += '<div class="g-appears">' + (isKo() ? '이 말이 나온 글: ' : 'In the research: ') +
       '<a href="' + escHtml(t.research.url) + '">' + escHtml(pick(t.research, 'label')) + ' ↗</a></div>';
-    else if (!t.sections) html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
-      '<a href="/research/' + (robotics ? 'robots-cant-read-the-internet' : 'the-forgetting-problem') + '">' +
-      escHtml(robotics ? (isKo() ? '로봇은 인터넷을 읽을 수 없다' : "Robots Can't Read the Internet") : S('articleTitle')) + '</a></div>';
+    else if (!t.sections) {
+      var business = t.category === 'Business';
+      var fbUrl = robotics ? 'robots-cant-read-the-internet' : business ? 'the-90-percent-margin-is-dead' : 'the-forgetting-problem';
+      var fbLabel = robotics ? (isKo() ? '로봇은 인터넷을 읽을 수 없다' : "Robots Can't Read the Internet")
+        : business ? (isKo() ? '90% 마진의 시대는 끝났다' : 'The 90% Margin Is Dead') : S('articleTitle');
+      html += '<div class="g-appears">' + (isKo() ? '관련 리서치: ' : 'Explore the research: ') +
+        '<a href="/research/' + fbUrl + '">' + escHtml(fbLabel) + '</a></div>';
+    }
     html += relatedList(t.slug);
     bodyWrap.innerHTML = html;
   }

@@ -4,7 +4,7 @@ The industry is pouring its best capital and talent into humanoid hardware and e
 
 > Robotics / Physical AI
 > Reading Time: ~13 min
-> Draft: 2026-06-29
+> Published: 2026-06-29
 
 ---
 
@@ -108,4 +108,12 @@ The model layer is where the magic appears to happen, and that is exactly why it
 
 ---
 
-*Draft for f00tnotes. Company figures, funding details, and valuations to be verified before publication. Research basis: internal research 'RFM Global Key Players' (2026-05-19); TechCrunch 'Korea's biggest manufacturers back Config' (2026-05-11); The Robot Report 'Physical Intelligence raises $400M'; public reporting on Carbon Robotics, Skild AI, Figure AI, and 1X.*
+## References
+
+- [Open X-Embodiment Collaboration, "Open X-Embodiment: Robotic Learning Datasets and RT-X Models" (2023)](https://arxiv.org/html/2310.08864v1)
+- [Physical Intelligence, pi0 paper summary (Oct 2024)](https://ai.noblerworks.com/papers/robotics/124-pi0/summary/)
+- [Figure AI valuation history: Series B Feb 2024, Series C Sep 2025](https://humanoid.observer/companies/figure-ai/)
+- [Skild AI Series C, Jan 2026](https://thecitingcompany.com/funding/skild-ai)
+- [Physical Intelligence funding history](https://preipodata.com/physical-intelligence/)
+- [Carbon Robotics, Carbon AI / Large Plant Model](https://carbonrobotics.com/carbon-ai)
+- [TechCrunch, "Korea's biggest manufacturers back Config, the TSMC of robot data" (2026-05-11)](https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/)

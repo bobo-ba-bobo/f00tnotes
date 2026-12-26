@@ -4,7 +4,7 @@ The industry is pouring its best talent into making agents think better. This is
 
 > AI / Infra
 > Reading Time: ~12 min
-> Draft: 2026-06-11
+> Published: 2026-06-11
 
 ---
 
@@ -116,4 +116,10 @@ The reasoning layer is where the magic appears to happen, and it is exactly the 
 
 ---
 
-*Draft for f00tnotes. Company facts, funding details, and figures to be verified before publication. Research basis: internal agent-architecture notes (2026-04-23); MemGPT paper (Packer et al.); Anthropic extended thinking and prompt caching documentation; public reporting on Mem0, Letta, Zep, Sierra, Decagon, Harvey, and Cursor.*
+## References
+
+- [Packer et al., "MemGPT: Towards LLMs as Operating Systems" (arXiv, 2023)](https://arxiv.org/abs/2310.08560v1)
+- [Anthropic, "Claude 3.7 Sonnet and Claude Code" - extended thinking (2025)](https://www.anthropic.com/news/claude-3-7-sonnet)
+- [SiliconANGLE, "Anthropic speeds up its AI model access times with prompt caching" (2024-08-14)](https://siliconangle.com/2024/08/14/anthropic-speeds-ai-model-access-times-prompt-caching/)
+- [Rework, "Mem0 vs Zep vs Letta: Memory Layer or Agent Runtime?" (updated 2026-12-07)](https://resources.rework.com/tools/ai-data-infra/mem0-vs-zep-vs-letta)
+- [LLM context window history: 512 tokens to 1M+ (checked Oct 2026)](https://aiagentmemory.org/articles/llm-context-window-arxiv/)

@@ -17,6 +17,7 @@ window.F00T_GLOSSARY = {
   terms: [
     {
       slug: 'llm',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Large Language Model (LLM)',
       term_ko: 'LLM (다음 단어를 맞히는 모델)',
       aliases: ['the model', 'a language model'],
@@ -40,6 +41,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'token',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Token / Tokenization',
       term_ko: '토큰 / 토큰화',
       aliases: ['tokenizing', 'tokens', 'tokenization'],
@@ -65,6 +67,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'context-window',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Context Window',
       term_ko: '컨텍스트 윈도우',
       aliases: ['context windows', 'context window'],
@@ -90,6 +93,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'inference',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Inference (a "call")',
       term_ko: 'Inference (모델을 한 번 돌리는 일)',
       aliases: ['a single call', 'a single forward pass'],
@@ -114,6 +118,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'context-engineering',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Context Engineering',
       term_ko: '컨텍스트 엔지니어링',
       aliases: ['context engineering', 'context assembly', 'context-assembly'],
@@ -138,6 +143,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'prompt-caching',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Prompt Caching',
       term_ko: '프롬프트 캐싱',
       aliases: ['Prompt caching', 'prompt caching'],
@@ -162,6 +168,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'vector-database',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Vector Database',
       term_ko: '벡터 데이터베이스',
       aliases: ['vector database', 'vector store'],
@@ -187,6 +194,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'embedding',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Embedding',
       term_ko: '임베딩',
       aliases: ['embeddings', 'embedding'],
@@ -212,6 +220,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'rag',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'RAG (Retrieval-Augmented Generation)',
       term_ko: 'RAG (찾아보고 답하기)',
       aliases: ['RAG', 'retrieval'],
@@ -235,6 +244,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'knowledge-graph',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Knowledge Graph (and Temporal Knowledge Graph)',
       term_ko: 'Knowledge Graph / Temporal Knowledge Graph',
       aliases: ['temporal knowledge graph', 'knowledge graph'],
@@ -260,6 +270,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'memory-types',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'The Four Types of AI Memory',
       term_ko: 'AI 메모리 네 가지',
       aliases: ['Episodic memory', 'episodic memory'],
@@ -286,6 +297,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'chain-of-thought',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Chain-of-Thought',
       term_ko: 'Chain-of-Thought',
       aliases: ['chain-of-thought'],
@@ -310,6 +322,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'self-consistency',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Self-Consistency',
       term_ko: 'Self-Consistency',
       aliases: ['self-consistency'],
@@ -335,6 +348,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'tree-of-thought',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Tree-of-Thought',
       term_ko: 'Tree-of-Thought',
       aliases: ['tree-of-thought'],
@@ -361,6 +375,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'extended-thinking',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Extended Thinking',
       term_ko: 'Extended Thinking',
       aliases: ['extended thinking'],
@@ -386,6 +401,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'reasoning-loop',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Reasoning Loop / Agent Loop (ReAct)',
       term_ko: 'Reasoning Loop / Agent Loop (ReAct)',
       aliases: ['reasoning loops', 'clever agent loop', 'reasoning loop', 'agent loop'],
@@ -409,6 +425,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'tool-use',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Tool Use / Tool Calling',
       term_ko: 'Tool Use / Tool Calling',
       aliases: ['calling tools', 'tool calling', 'tool use'],
@@ -433,6 +450,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'codebase-indexing',
+      research: { url: '/research/the-forgetting-problem', label: 'The Forgetting Problem', label_ko: '망각의 문제' },
       term: 'Codebase Indexing',
       term_ko: '코드베이스 인덱싱',
       aliases: ['indexed your entire codebase'],
@@ -458,6 +476,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'rfm',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Robot Foundation Model (RFM)',
       term_ko: 'Robot Foundation Model (RFM)',
       aliases: ['Robot Foundation Model', 'RFM'],
@@ -481,6 +500,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'vla',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Vision-Language-Action (VLA)',
       term_ko: 'Vision-Language-Action (VLA)',
       aliases: ['Vision-Language-Action', 'VLA'],
@@ -504,6 +524,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'diffusion-policy',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Diffusion Policy',
       term_ko: 'Diffusion Policy',
       aliases: ['Diffusion Policy'],
@@ -527,6 +548,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'hierarchical',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Hierarchical Architecture (System 1 / 2)',
       term_ko: 'Hierarchical Architecture (System 1 / 2)',
       aliases: ['hierarchical architecture', 'System 1', 'System 2'],
@@ -552,6 +574,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'world-model',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'World Model',
       term_ko: 'World Model',
       aliases: ['world model'],
@@ -575,6 +598,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'teleoperation',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Teleoperation Demonstration',
       term_ko: 'Teleoperation (원격 조종으로 보여 주기)',
       aliases: ['teleoperated demonstration', 'teleoperation'],
@@ -598,6 +622,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'trajectory',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Trajectory / RT-X',
       term_ko: 'Trajectory / RT-X',
       aliases: ['trajectories', 'trajectory', 'RT-X'],
@@ -622,6 +647,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'sim2real',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Sim2Real Gap',
       term_ko: 'Sim2Real Gap',
       aliases: ['Sim2Real gap', 'Sim2Real'],
@@ -647,6 +673,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'embodiment-gap',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Embodiment Gap',
       term_ko: 'Embodiment Gap (로봇 몸이 달라서 생기는 문제)',
       aliases: ['embodiment gap'],
@@ -671,6 +698,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'zero-shot',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Zero-shot Generalization',
       term_ko: 'Zero-shot (처음 보는 것도 바로 하기)',
       aliases: ['zero-shot'],
@@ -694,6 +722,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'fine-tuning-robot',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Fine-tuning',
       term_ko: 'Fine-tuning (파인튜닝)',
       aliases: ['fine-tuning', 'fine-tune'],
@@ -717,6 +746,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'proprioception',
+      research: { url: '/research/robots-cant-read-the-internet', label: 'Robots Can\'t Read the Internet', label_ko: '로봇은 인터넷을 읽을 수 없다' },
       term: 'Proprioception / End-effector',
       term_ko: 'Proprioception / End-effector',
       aliases: ['proprioception', 'end-effector'],
@@ -741,6 +771,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'saas',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'SaaS',
       term_ko: 'SaaS',
       aliases: ['SaaS'],
@@ -763,6 +794,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'gross-margin',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Gross Margin',
       term_ko: '매출총이익률',
       aliases: ['gross margins', 'gross margin'],
@@ -785,6 +817,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'marginal-cost',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Marginal Cost',
       term_ko: '한계비용',
       aliases: ['marginal cost'],
@@ -807,6 +840,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'multi-tenancy',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Multi-tenancy',
       term_ko: '멀티테넌시',
       aliases: ['multi-tenancy'],
@@ -829,6 +863,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'arr',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'ARR',
       term_ko: 'ARR (연간 반복 매출)',
       aliases: ['ARR'],
@@ -851,6 +886,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'seat-pricing',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Seat Pricing',
       term_ko: '사용자 수 기준 과금',
       aliases: ['seat pricing'],
@@ -873,6 +909,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'outcome-pricing',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Outcome Pricing',
       term_ko: '성과 기반 과금',
       aliases: ['outcome pricing'],
@@ -895,6 +932,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'tam',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'TAM',
       term_ko: 'TAM (전체 시장 규모)',
       aliases: ['TAM'],
@@ -917,6 +955,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'services-as-software',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Services-as-Software',
       term_ko: 'Services-as-Software',
       aliases: ['services-as-software'],
@@ -939,6 +978,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'forward-deployed-engineer',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'Forward Deployed Engineer (FDE)',
       term_ko: 'FDE (고객사에 직접 들어가 일하는 엔지니어)',
       aliases: ['forward deployed engineers'],
@@ -961,6 +1001,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'system-of-record',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'System of Record',
       term_ko: '시스템 오브 레코드',
       aliases: ['system of record'],
@@ -983,6 +1024,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: 'ndr',
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: 'NDR (Net Revenue Retention)',
       term_ko: 'NDR (순매출 유지율)',
       aliases: ['NDR'],
@@ -1005,6 +1047,7 @@ window.F00T_GLOSSARY = {
     },
     {
       slug: "gmv",
+      research: { url: '/research/the-90-percent-margin-is-dead', label: 'The 90% Margin Is Dead', label_ko: '90% 마진의 시대는 끝났다' },
       term: "Gross Merchandise Volume (GMV)",
       term_ko: "총거래액 (GMV)",
       aliases: [

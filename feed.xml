@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>f00tnotes¹ Research</title>
+    <link>https://www.f00tnotes1.com/research</link>
+    <atom:link href="https://www.f00tnotes1.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Independent research on technology, business, and the economics behind the headlines. Written by an anonymous VC. Published whenever a piece is finished.</description>
+    <language>en</language>
+    <item>
+      <title>The 90% Margin Is Dead</title>
+      <link>https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead</link>
+      <guid isPermaLink="true">https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Why AI doesn&#x27;t kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read.</description>
+    </item>
+    <item>
+      <title>The World&#x27;s Top 30 Unicorns</title>
+      <link>https://www.f00tnotes1.com/research/top-30-unicorns</link>
+      <guid isPermaLink="true">https://www.f00tnotes1.com/research/top-30-unicorns</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+      <description>The world&#x27;s 30 most valuable private companies, footnoted: valuations, investors, business models, and how private-market numbers get set.</description>
+    </item>
+    <item>
+      <title>Robots Can&#x27;t Read the Internet</title>
+      <link>https://www.f00tnotes1.com/research/robots-cant-read-the-internet</link>
+      <guid isPermaLink="true">https://www.f00tnotes1.com/research/robots-cant-read-the-internet</guid>
+      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners.</description>
+    </item>
+    <item>
+      <title>The Forgetting Problem</title>
+      <link>https://www.f00tnotes1.com/research/the-forgetting-problem</link>
+      <guid isPermaLink="true">https://www.f00tnotes1.com/research/the-forgetting-problem</guid>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Reasoning is becoming a commodity. Memory is the layer that compounds. Why the agent wars will be won on what agents refuse to forget.</description>
+    </item>
+  </channel>
+</rss>

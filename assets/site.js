@@ -56,7 +56,12 @@
               '<span class="card-issue">' + fmtDate(p.createdAt) + '</span>' +
             '</div>' +
             '<div class="card-title">' + esc(p.title) + '</div>' +
-            (p.subtitle ? '<p class="card-summary">' + esc(p.subtitle) + '</p>' : '') +
+            (p.hook ? '<p class="card-summary">' + esc(p.hook) + '</p>'
+                    : p.subtitle ? '<p class="card-summary">' + esc(p.subtitle) + '</p>' : '') +
+            ((p.readingTime || (p.takeaways && p.takeaways.length))
+              ? '<p class="card-readmeta">' + esc([p.readingTime,
+                  (p.takeaways && p.takeaways.length) ? p.takeaways.length + ' key takeaways' : '']
+                  .filter(Boolean).join(' · ')) + '</p>' : '') +
             '<div class="card-footer">' +
               '<div class="card-tags">' +
                 (p.createdBy ? '<span class="tag">' + esc(p.category || p.createdBy) + '</span>' : '') +

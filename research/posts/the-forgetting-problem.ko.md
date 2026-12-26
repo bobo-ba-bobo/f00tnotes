@@ -4,7 +4,7 @@
 
 > AI / Infra
 > Reading Time: ~12분
-> Draft: 2026-06-11
+> Published: 2026-06-11
 
 ---
 
@@ -116,4 +116,10 @@ Sierra, Decagon, Harvey, Cursor가 이기는 이유를 보통 워크플로에서
 
 ---
 
-*f00tnotes 초안. 회사 정보, 투자 내역, 수치는 발행 전 검증 필요. 참고: 내부 에이전트 아키텍처 노트(2026-04-23), MemGPT 논문(Packer et al.), Anthropic extended thinking 및 prompt caching 문서, Mem0, Letta, Zep, Sierra, Decagon, Harvey, Cursor 관련 공개 보도.*
+## References
+
+- [Packer et al., "MemGPT: Towards LLMs as Operating Systems" (arXiv, 2023)](https://arxiv.org/abs/2310.08560v1)
+- [Anthropic, "Claude 3.7 Sonnet and Claude Code" - extended thinking (2025)](https://www.anthropic.com/news/claude-3-7-sonnet)
+- [SiliconANGLE, "Anthropic speeds up its AI model access times with prompt caching" (2024-08-14)](https://siliconangle.com/2024/08/14/anthropic-speeds-ai-model-access-times-prompt-caching/)
+- [Rework, "Mem0 vs Zep vs Letta: Memory Layer or Agent Runtime?" (updated 2026-12-07)](https://resources.rework.com/tools/ai-data-infra/mem0-vs-zep-vs-letta)
+- [LLM context window history: 512 tokens to 1M+ (checked Oct 2026)](https://aiagentmemory.org/articles/llm-context-window-arxiv/)

@@ -91,6 +91,11 @@
     .author-sub{font-family:'IBMPlexMono',monospace;font-size:11px;color:var(--text-3);margin-top:4px;letter-spacing:0.04em;}
     .author-bio{font-size:12.5px;line-height:1.6;color:var(--text-2);margin-top:12px;}
 
+    .art-takeaways{border:1px solid var(--border-s);border-radius:8px;background:var(--bg-raised);padding:20px 22px;margin-bottom:30px;}
+    .art-takeaways h2{font-family:'IBMPlexMono',monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--text-3);margin-bottom:12px;}
+    .art-takeaways ul{margin:0 0 0 18px;color:var(--text-2);font-size:15px;line-height:1.75;}
+    .art-takeaways li{margin-bottom:6px;}
+    .art-takeaways li::marker{color:var(--accent);}
     /* glossary reader hint */
     .gloss-hint{display:flex;align-items:center;gap:10px;margin-bottom:30px;padding:11px 15px;border:1px solid var(--border-s);border-radius:8px;background:var(--bg-raised);font-size:13px;color:var(--text-2);}
     .gloss-hint b{color:var(--text-1);font-weight:600;}
@@ -154,6 +159,9 @@
   <link rel="stylesheet" href="/assets/glossary.css" />
   <script src="/assets/i18n.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
+  <link rel="canonical" href="https://www.f00tnotes1.com/research" />
+  <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
+  <script defer src="/assets/analytics.js"></script>
 </head>
 <body>
 
@@ -195,6 +203,7 @@
       </aside>
 
       <main class="art-main">
+        <section class="art-takeaways" id="art-takeaways" hidden></section>
         <div class="gloss-hint">
           <span class="gloss-hint-mark">term¹</span>
           <span data-en>Underlined terms are <b>f00tnotes</b>. Hover for a quick note, or click to open the full explainer.</span>
@@ -295,7 +304,7 @@
       var meta = [
         { label: lbl.date, val: date || '-' },
         { label: lbl.read, val: read || '-' },
-        { label: lbl.author, val: meta0.createdBy || 'Bobo' }
+        { label: lbl.author, val: meta0.createdBy || 'f00tnotes¹' }
       ];
 
       // cover from post meta (else keep the default placeholder)
@@ -307,6 +316,18 @@
         return '<div class="meta-item"><div class="meta-label">' + escHtml(m.label) +
                '</div><div class="meta-val">' + escHtml(m.val) + '</div></div>';
       }).join('');
+
+      // key takeaways (English-first; from the posts index)
+      var tk = document.getElementById('art-takeaways');
+      if (tk && meta0.takeaways && meta0.takeaways.length) {
+        tk.innerHTML = '<h2>Key takeaways</h2><ul>' +
+          meta0.takeaways.map(function (t) { return '<li>' + escHtml(t) + '</li>'; }).join('') + '</ul>';
+        tk.hidden = false;
+      }
+      if (meta0.hook && lang === 'en') {
+        var ledeEl = document.getElementById('art-lede');
+        if (ledeEl) ledeEl.textContent = meta0.hook;
+      }
 
       // body
       var bodyEl = document.getElementById('art-body');

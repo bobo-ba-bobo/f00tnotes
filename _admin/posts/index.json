@@ -5,12 +5,22 @@
     "subtitle": "Why the Agent Wars Will Be Won on Memory",
     "category": "AI / Infra",
     "status": "published",
-    "createdBy": "Bobo",
+    "createdBy": "f00tnotes¹",
     "preview": "/assets/plate-the-forgetting-problem.svg",
     "cover": "/assets/cover-forgetting-problem.svg",
     "createdAt": "2026-06-11T00:00:00.000Z",
     "updatedAt": "2026-06-19T00:00:00.000Z",
-    "url": "/research/the-forgetting-problem"
+    "url": "/research/the-forgetting-problem",
+    "hook": "Every agent wakes up with amnesia. Memory, not reasoning, is the layer that compounds.",
+    "description": "Reasoning is becoming a commodity. Memory is the layer that compounds. Why the agent wars will be won on what agents refuse to forget.",
+    "readingTime": "12 min read",
+    "takeaways": [
+      "Reasoning is already a commodity the foundation labs own; anyone can rent it.",
+      "Context engineering is a depreciating craft as windows grow and labs absorb it.",
+      "Memory compounds: accumulated, proprietary state is what makes leaving painful.",
+      "The hard problem is deciding what to remember, forget, and retrieve - not storage.",
+      "Vertical agents' workflow moat is, underneath, a memory moat."
+    ]
   },
   {
     "id": "robots-cant-read-the-internet",
@@ -18,12 +28,22 @@
     "subtitle": "Why the Robot Foundation Model Wars Will Be Won on Data",
     "category": "AI / Robotics",
     "status": "published",
-    "createdBy": "Bobo",
+    "createdBy": "f00tnotes¹",
     "preview": "/assets/plate-robots-cant-read-the-internet.svg",
     "cover": "/assets/cover-robots-cant-read-the-internet.svg",
     "createdAt": "2026-06-29T00:00:00.000Z",
     "updatedAt": "2026-07-05T00:00:00.000Z",
-    "url": "/research/robots-cant-read-the-internet"
+    "url": "/research/robots-cant-read-the-internet",
+    "hook": "Robots cannot train on the internet. Physical interaction data is the layer that compounds.",
+    "description": "Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners.",
+    "readingTime": "13 min read",
+    "takeaways": [
+      "RFMs start six to seven orders of magnitude short of LLMs on training data.",
+      "The model layer commoditizes fast, exactly as it did in LLMs.",
+      "Hardware burns capital; demos are not deployments.",
+      "Physical interaction data compounds and cannot be copied.",
+      "The winners will be whoever accumulated the most real-world data."
+    ]
   },
   {
     "id": "top-30-unicorns",
@@ -31,12 +51,21 @@
     "subtitle": "The 30 most valuable private companies, and how the numbers get set",
     "category": "Markets",
     "status": "published",
-    "createdBy": "Bobo",
+    "createdBy": "f00tnotes¹",
     "preview": "/assets/plate-top-30-unicorns.svg",
     "cover": "/assets/unicorns/top-30-unicorns.png",
     "createdAt": "2026-07-06T00:00:00.000Z",
     "updatedAt": "2026-07-06T00:00:00.000Z",
-    "url": "/research/top-30-unicorns"
+    "url": "/research/top-30-unicorns",
+    "hook": "The 30 most valuable private companies, and how their numbers actually get set.",
+    "description": "The world's 30 most valuable private companies, footnoted: valuations, investors, business models, and how private-market numbers get set.",
+    "readingTime": "10 min read",
+    "takeaways": [
+      "Private valuations are set by the last round, not by a market.",
+      "A secondary price is not the same number as a primary round price.",
+      "Revenue run-rate and valuation have to be read together.",
+      "The list changes faster than the companies do."
+    ]
   },
   {
     "id": "the-90-percent-margin-is-dead",
@@ -44,11 +73,21 @@
     "subtitle": "Why AI Doesn't Kill SaaS, It Rewrites Its Economics",
     "category": "AI / Business",
     "status": "published",
-    "createdBy": "Bobo",
+    "createdBy": "f00tnotes¹",
     "preview": "/assets/plate-the-90-percent-margin-is-dead.svg",
     "cover": "/assets/cover-90-percent-margin.svg",
     "createdAt": "2026-12-10T00:00:00.000Z",
     "updatedAt": "2026-12-10T00:00:00.000Z",
-    "url": "/research/the-90-percent-margin-is-dead"
+    "url": "/research/the-90-percent-margin-is-dead",
+    "hook": "What if your best customer, the one who uses your AI most, is the one losing you money?",
+    "description": "Why AI doesn't kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read.",
+    "readingTime": "12 min read",
+    "takeaways": [
+      "AI ends near-zero marginal cost; every request now burns inference.",
+      "Heavy users and free tiers flip from profit to cost.",
+      "Seat pricing inverts: the better the agent works, the fewer seats you sell.",
+      "TAM moves to the payroll budget, but accountability decides if it opens.",
+      "The moat moves outside the product: data, integration, distribution, trust."
+    ]
   }
 ]
