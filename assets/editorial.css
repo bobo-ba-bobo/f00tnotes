@@ -30,3 +30,10 @@ body .nav-links a:is(:hover,.active){color:var(--accent)}
 }
 
 .card-readmeta{font-family:"IBMPlexMono",monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.6;margin-top:8px;}
+
+@media(max-width:700px){
+  .page:has(#grid) .hero{padding-block:32px 20px}
+  .page:has(#grid) .grid-section{padding-top:12px}
+  .art-metarow{gap:16px 24px}
+}
+.art-body a[href^="https://"]{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}

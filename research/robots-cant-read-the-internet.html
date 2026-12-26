@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners." />
+  <meta name="description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -12,15 +12,15 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
   <meta property="og:title" content="Robots Can&#x27;t Read the Internet - f00tnotes¹" />
-  <meta property="og:description" content="Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners." />
+  <meta property="og:description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
   <meta property="og:url" content="https://www.f00tnotes1.com/research/robots-cant-read-the-internet" />
-  <meta property="og:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
+  <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
+  <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png" />
   <meta name="twitter:title" content="Robots Can&#x27;t Read the Internet - f00tnotes¹" />
-  <meta name="twitter:description" content="Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners." />
+  <meta name="twitter:description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
   <title>Robots Can&#x27;t Read the Internet - f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
@@ -162,6 +162,7 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/research/robots-cant-read-the-internet" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data","description":"What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures.","url":"https://www.f00tnotes1.com/research/robots-cant-read-the-internet","image":"https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png","inLanguage":"en","headline":"Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data","datePublished":"2026-06-29T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
 </head>
 <body>
 
@@ -183,7 +184,7 @@
     <header class="art-header">
       <div class="art-head-text">
         <div class="art-eyebrow" id="art-cat">RESEARCH</div>
-        <h1 class="art-title" id="art-title">&nbsp;</h1>
+        <h1 class="art-title" id="art-title">Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data</h1>
         <p class="art-lede" id="art-lede"></p>
         <div class="art-tags" id="art-tags"></div>
       </div>
@@ -209,7 +210,80 @@
           <span data-en>Underlined terms are <b>f00tnotes</b>. Hover for a quick note, or click to open the full explainer.</span>
           <span data-ko>밑줄 친 용어에는 <b>f00tnotes</b> 각주가 달려 있습니다. 마우스를 올리면 짧은 설명이 뜨고, 클릭하면 자세한 설명이 열립니다.</span>
         </div>
-        <div class="art-body" id="art-body"><p>Loading…</p></div>
+        <div class="art-body" id="art-body"><!-- prerender --><h2>Rundown</h2>
+<ul>
+<li>Every Robot Wakes Up Data-Starved</li>
+<li>The Three Camps, and Where the Money Is Flowing</li>
+<li>The Model Is Already Commoditizing</li>
+<li>Hardware Burns, It Does Not Own</li>
+<li>The Data Problem</li>
+<li>Can robot data have a foundry?</li>
+<li>Where Korea Should Bet</li>
+</ul>
+<hr>
+<h2>Every Robot Wakes Up Data-Starved</h2>
+<p>LLMs were born on top of a vast pre-existing training set: the internet. Text had been accumulating in digital form for decades, and the model simply ate it. Robots have no such luck. The action data for a robot picking up an object, seating a cable, or cleaning an unfamiliar kitchen barely exists online. Someone has to create it, one teleoperated demonstration at a time.</p>
+<p>Open X-Embodiment brought together data from 22 robots. A token and a robot trajectory have different units. Comparing their raw counts tells us little about what a model learns. A useful measure is how many distinct failures the dataset covers on the target hardware.</p>
+<p>The industry&#39;s standard answer is that as models get better, data efficiency improves and the problem resolves itself. This piece argues the reverse. The model is the commodity. The data is the moat. And the ratio of attention flowing to each of them right now is the single most mispriced thing in the RFM stack.</p>
+<hr>
+<h2>The Three Camps, and Where the Money Is Flowing</h2>
+<p>I divide the market by what a buyer pays for. A policy developer sells a capability, an integrated manufacturer delivers a working machine, and a data supplier records demonstrations and failures. One company can operate in several layers.</p>
+<pre><code>Raw demo data -&gt; [data infra] -&gt; [model] -&gt; [hardware] -&gt; real-world action
+                   Data          PI/Skild   Figure/1X
+                 (mid capital eff) (compute-bound) (CapEx explodes)
+</code></pre>
+<p>Figure announced more than $1 billion in Series C commitments at a $39 billion post-money valuation. That price captures investor expectations. How much of that value depends on hardware, and how much depends on learning from machines already at work?</p>
+<p>These are precisely the two layers most exposed to commoditization. The model layer is becoming something everyone can buy at the same quality, and the hardware layer only burns capital without preventing copying. The industry is sprinting toward the parts of the stack that are about to stop being defensible.</p>
+<hr>
+<h2>The Model Is Already Commoditizing</h2>
+<p>The model layer is the one people point to when they say &quot;the robot AI.&quot; It is also the layer standardizing fastest.</p>
+<p>Physical Intelligence reports that π0.5 completed tasks in homes outside its training set. That shows transfer under the conditions of the study. It leaves open how often a deployment needs human intervention.</p>
+<p>Shared datasets such as Open X-Embodiment give more teams a starting point. I expect that to make a generic demonstration less valuable over time.</p>
+<p>This is the textbook shape of commoditization: a capability that was scarce and bespoke becomes abundant and standardized. Just as reasoning did in LLMs, the generalization ability of a robot policy is becoming table stakes. A startup whose only edge is model capability is building on a layer that the next foundation model release will partly absorb, for free, for everyone. Worse, model-only companies are compute-bound and capital-inefficient. Expensive to run, impossible to own. The worst combination in the stack.</p>
+<hr>
+<h2>Hardware Burns, It Does Not Own</h2>
+<p>Vertical integration is dangerous in a different way. Software at least has low marginal cost; hardware burns the capital itself.</p>
+<p>Figure reports more than 1,250 hours of runtime and over 90,000 parts loaded at BMW. Those are production figures from the supplier. They say little about the cost per part without downtime, staffing and maintenance costs.</p>
+<p>The next question is whether each shift makes the next deployment cheaper. A manufacturer that cannot reuse the data may have to pay for the same lesson at every new plant.</p>
+<p>If the model is commoditizing and the hardware just burns capital, a question remains. What is the one thing the model, however good it gets, structurally cannot absorb?</p>
+<hr>
+<h2>The Data Problem</h2>
+<p>It cannot absorb your data. More precisely, it cannot absorb the record of what your specific robot learned handling your specific parts on your specific factory floor over months. That is data, and it has a property no other layer has: it compounds.</p>
+<p>Every other layer is roughly as good on day one as on day five hundred. A model&#39;s generalization does not get smarter for having run a year. Hardware only wears down with use. But a data asset is unconditionally more valuable on day five hundred than on day one, because it now holds five hundred days of demonstrations, failures and corrections, edge cases, and domain specifics that no competitor can copy. Data is the only layer where time is an asset instead of a liability.</p>
+<p>The kinds of physical data matter, too. Teleoperated demonstrations are the most expensive and accurate, made by hand. Simulation data is cheap and mass-produced but has to cross the Sim2Real gap before it is usable. Field-operation logs are the data a deployed robot generates by itself every day, owned by that company alone. The genuinely hard, still-unsolved problem is how to collect, clean, and fuse these three inside one model. Dumping demonstration video into a vector store does not solve it. You have to decide what to keep as a demonstration and what to discard, how to bridge the distribution gap between simulation and reality, and how to retrain a new task in minutes rather than days. This is real infrastructure, and it is badly under-built relative to its importance, precisely because the field&#39;s attention is pointed at the layers that demo well.</p>
+<p>Consider a gripper that drops a wet part. A video shows the drop. A synchronized record of force, angle and the operator’s correction can show what to change.</p>
+<p>That distinction is the starting point for a data supplier.</p>
+<hr>
+<h2>Can robot data have a foundry?</h2>
+<p>TechCrunch reported in May 2026 that Samsung Venture Investment led a $27 million seed round in Config. Its stated goal was to scale collection in Seoul and Vietnam to one million hours. That was a target, not a reported dataset size. The foundry analogy raises a question of trust. The factory has to trust the supplier with sensitive production details.</p>
+<p>Start with the contract. Who owns the raw logs? Can a correction learned on one line be used on another? Who pays to label an unusual failure?</p>
+<p>If each buyer requires complete isolation, the supplier sells hours of collection. If buyers permit reuse of anonymized patterns, the supplier could build an asset that gets more valuable with each shift.</p>
+<p>I would look for evidence that the next customer reaches production faster.</p>
+<hr>
+<h2>Where Korea Should Bet</h2>
+<p>If the thesis holds, a few things follow, and most of them cut against where attention is currently pointed.</p>
+<p>For builders: stop trying to win on the layers the foundation labs will own. A better-walking robot and a smarter general policy are depreciating assets. On that layer, the next model release is your competitor, and it ships for free. Put the engineering into the layer that compounds. An application layer built on data collected and labeled from Korean manufacturing floors (semiconductor back-end, displays, batteries), fine-tuning a model from RLWRLD or Physical Intelligence on top. Sim2real bridge tooling that connects simulation to real data. Teleoperation and data-collection SaaS for robot OEMs. This is where capital efficiency is good and the barrier to entry accrues as data.</p>
+<p>For investors: discount the model-layer and hardware-layer pitches and underwrite the compounding. The sharpest question to ask any RFM company is this: when the underlying model doubles in capability and halves in price next year, does that make you stronger or does it erase your edge? A company whose edge is model capability gets eroded by that release. A company accumulating proprietary data gets a free upgrade laid on top of a moat the upgrade cannot touch. The first kind rents its advantage from a lab. The second owns what the lab will never have: the compounding record of one specific floor.</p>
+<p>The model layer is where the magic appears to happen, and that is exactly why it is commoditizing. The hardware layer is where the demos dazzle, and that is exactly why it burns capital. The data layer is unglamorous, under-funded, and technically unfinished. And it is the only layer in the stack where time is on your side. Foundation models will keep getting smarter, cheaper, and more alike. The one thing they will never do is remember your factory for you. That is the layer left standing, and almost no one is building it as if the company&#39;s life depended on it. The ones who do are the ones still here after the model beneath them becomes a commodity.</p>
+<h2>Sources and scope</h2>
+<p>These sources document the technical examples and company disclosures. The investment conclusions are my own. Prices can change.</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2310.08864">Open X-Embodiment • Data across 22 robots</a></li>
+<li><a href="https://www.pi.website/blog/pi05">Physical Intelligence • π0.5 in unfamiliar homes</a></li>
+<li><a href="https://www.figure.ai/news/series-c">Figure • Series C terms</a></li>
+<li><a href="https://www.figure.ai/news/production-at-bmw">Figure • Production deployment at BMW</a></li>
+</ul>
+<h2>References</h2>
+<ul>
+<li><a href="https://arxiv.org/html/2310.08864v1">Open X-Embodiment Collaboration, &quot;Open X-Embodiment: Robotic Learning Datasets and RT-X Models&quot; (2023)</a></li>
+<li><a href="https://ai.noblerworks.com/papers/robotics/124-pi0/summary/">Physical Intelligence, pi0 paper summary (Oct 2024)</a></li>
+<li><a href="https://humanoid.observer/companies/figure-ai/">Figure AI valuation history: Series B Feb 2024, Series C Sep 2025</a></li>
+<li><a href="https://thecitingcompany.com/funding/skild-ai">Skild AI Series C, Jan 2026</a></li>
+<li><a href="https://preipodata.com/physical-intelligence/">Physical Intelligence funding history</a></li>
+<li><a href="https://carbonrobotics.com/carbon-ai">Carbon Robotics, Carbon AI / Large Plant Model</a></li>
+<li><a href="https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/">TechCrunch, &quot;Korea&#39;s biggest manufacturers back Config, the TSMC of robot data&quot; (2026-05-11)</a></li>
+</ul>
+<!-- /prerender --></div>
       </main>
 
     </div>
@@ -310,7 +384,7 @@
       // cover from post meta (else keep the default placeholder)
       var coverImg = document.getElementById('art-cover-img');
       var coverWrap = document.getElementById('art-cover');
-      if (coverImg && meta0.cover) { coverImg.src = meta0.cover; }
+      if (coverImg && meta0.cover) { coverImg.src = meta0.preview || meta0.cover; }
       else if (coverWrap && !meta0.cover) { coverWrap.classList.remove('has-photo'); coverImg && (coverImg.src = '/assets/f00tnotes1%20logo%20white.png'); }
       document.getElementById('art-meta').innerHTML = meta.map(function (m) {
         return '<div class="meta-item"><div class="meta-label">' + escHtml(m.label) +
@@ -336,8 +410,9 @@
       // do not gloss-link the Rundown list
       var heads = bodyEl.querySelectorAll('h1,h2,h3');
       heads.forEach(function (h) {
-        if (h.textContent.trim().toLowerCase() === 'rundown') {
+        if (/^(rundown|references|sources and scope|출처와 해석 범위)$/i.test(h.textContent.trim())) {
           var sib = h.nextElementSibling;
+          if (sib && sib.tagName === 'P') sib = sib.nextElementSibling;
           if (sib && (sib.tagName === 'UL' || sib.tagName === 'OL')) sib.classList.add('no-gloss');
         }
       });

@@ -98,7 +98,7 @@ Sierra, Decagon, Harvey, Cursor가 이기는 이유를 보통 워크플로에서
 
 나머지 절반이 고객을 실제로 묶어둔다. 코드베이스 전체를 인덱싱하고 팀 관행을 익힌 Cursor를 떠올려보자. 팀이 일하는 맥락까지 쌓였다면, 더 좋은 모델을 단 똑같은 에디터가 나와도 쉽게 갈아타지 않는다. 해자는 인덱스다. 바꿔 말하면 기억이다. Sierra와 Decagon도 마찬가지다. 회사 상담 이력, 예외 사례, 고객이 문제를 말하는 방식까지 쌓이면 달이 갈수록 그 회사 지원을 더 잘한다. 도전자는 처음부터 다시 쌓아야 한다. Harvey 가치도 로펌 문서와 선례를 받아들이고 그 집 문체를 익힐수록 커진다.
 
-어디를 봐도 워크플로 해자라고 부르는 실체는 메모리 해자다. 워크플로는 문을 열어줬을 뿐이다. 떠나기 어렵게 만드는 힘은 쌓인 기록이다. 우리만 갖고 있고, 쌓일수록 강해진다. 이 회사들이 수십억 달러 가치를 인정받는 이유는 추론이 특별해서가 아니다. 추론은 누구나 살 수 있다. 몇 달 동안 메모리 저장소를 채워왔고, 경쟁자에게는 그 저장소가 없다. 매일 더 깊어지기도 한다. 워크플로 회사처럼 보이지만 실체는 메모리 회사다.
+유용한 기록이 쌓일수록 교체 비용이 커진다는 가설이다. 기록을 내보낸 뒤 경쟁 제품이 같은 성능을 얼마나 빨리 회복하는지 보면 검증할 수 있다.
 
 방어 가능한 에이전트 사업의 모습도 여기서 다시 보인다. 프롬프트를 제일 영리하게 짠 회사가 아니다. 좋은 모델을 남보다 먼저 쓴 회사도 아니다. 특정 고객이 오래 쓸수록 눈에 띄게 좋아지는 제품이 답이다. 좋아진 부분이 저장되고, 우리만 갖고 있고, 쌓일수록 강해지기 때문이다. 12개월 써도 첫날과 똑같은 에이전트라면 메모리 해자가 없다. 결국 해자 자체가 없다.
 
@@ -114,7 +114,14 @@ Sierra, Decagon, Harvey, Cursor가 이기는 이유를 보통 워크플로에서
 
 추론에서는 마법이 일어나는 것처럼 보인다. 정작 누구나 살 수 있게 되는 자리도 거기다. 메모리는 화려하지 않다. 돈도 덜 몰렸고 기술도 완성되지 않았다. 그래도 시간이 내 편인 쪽은 메모리뿐이다. 파운데이션 모델은 앞으로 더 똑똑해지고 싸지고 갈아 끼우기 쉬워진다. 그래도 고객을 대신 기억해 주지는 않는다. 마지막까지 남는 쪽이 여기다. 그런데 사활을 걸고 만드는 회사는 거의 없다. 사활을 건 쪽이 남는다. 밑에 깔린 모델을 누구나 살 수 있게 돼도 살아남는 쪽이다.
 
----
+
+## 출처와 해석 범위
+
+아래 자료는 기술 및 기업 사례의 근거다. 투자 판단은 필자의 해석이다.
+
+- [MemGPT • Tiered memory and context management](https://arxiv.org/abs/2310.08560)
+- [Anthropic • Context engineering for AI agents](https://www.anthropic.com/news/effective-context-engineering-for-ai-agents)
+- [Anthropic • Prompt caching and reuse](https://www.anthropic.com/news/prompt-caching)
 
 ## References
 
@@ -122,4 +129,3 @@ Sierra, Decagon, Harvey, Cursor가 이기는 이유를 보통 워크플로에서
 - [Anthropic, "Claude 3.7 Sonnet and Claude Code" - extended thinking (2025)](https://www.anthropic.com/news/claude-3-7-sonnet)
 - [SiliconANGLE, "Anthropic speeds up its AI model access times with prompt caching" (2024-08-14)](https://siliconangle.com/2024/08/14/anthropic-speeds-ai-model-access-times-prompt-caching/)
 - [Rework, "Mem0 vs Zep vs Letta: Memory Layer or Agent Runtime?" (updated 2026-12-07)](https://resources.rework.com/tools/ai-data-infra/mem0-vs-zep-vs-letta)
-- [LLM context window history: 512 tokens to 1M+ (checked Oct 2026)](https://aiagentmemory.org/articles/llm-context-window-arxiv/)

@@ -31,3 +31,16 @@ on Hobby.
 Every research article ends with a `## References` section. Draft memos must
 never ship; verify figures against the linked sources before publishing and
 label valuations with their as-of date.
+
+Run python scripts/cards.py (Pillow) then node scripts/prerender.cjs after changes.
+This refreshes social PNGs and indexable English content in the existing shells.
+Top 30 Unicorns uses its own template. Recalculate the tagged share when the list changes.
+
+If the Vercel Analytics script fails to load, assets/readership.js sends
+allowlisted events to /api/read. Filter Vercel runtime logs for readership.
+view counts page loads, visible_30s counts visible tabs for 30 seconds,
+half and near_end require reaching 50% after 30s or 90% after 60s respectively.
+note_to_essay and rss_click count the first link click per page.
+These are estimates, not unique readers or subscriptions. Log retention depends
+on the plan. When native analytics loads, its scroll and outbound events replace
+the fallback. Use utm_source=instagram, threads, x or newsletter on shared links.

@@ -310,7 +310,7 @@
       // cover from post meta (else keep the default placeholder)
       var coverImg = document.getElementById('art-cover-img');
       var coverWrap = document.getElementById('art-cover');
-      if (coverImg && meta0.cover) { coverImg.src = meta0.cover; }
+      if (coverImg && meta0.cover) { coverImg.src = meta0.preview || meta0.cover; }
       else if (coverWrap && !meta0.cover) { coverWrap.classList.remove('has-photo'); coverImg && (coverImg.src = '/assets/f00tnotes1%20logo%20white.png'); }
       document.getElementById('art-meta').innerHTML = meta.map(function (m) {
         return '<div class="meta-item"><div class="meta-label">' + escHtml(m.label) +
@@ -336,8 +336,9 @@
       // do not gloss-link the Rundown list
       var heads = bodyEl.querySelectorAll('h1,h2,h3');
       heads.forEach(function (h) {
-        if (h.textContent.trim().toLowerCase() === 'rundown') {
+        if (/^(rundown|references|sources and scope|출처와 해석 범위)$/i.test(h.textContent.trim())) {
           var sib = h.nextElementSibling;
+          if (sib && sib.tagName === 'P') sib = sib.nextElementSibling;
           if (sib && (sib.tagName === 'UL' || sib.tagName === 'OL')) sib.classList.add('no-gloss');
         }
       });

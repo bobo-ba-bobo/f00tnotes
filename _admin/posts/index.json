@@ -35,14 +35,14 @@
     "updatedAt": "2026-07-05T00:00:00.000Z",
     "url": "/research/robots-cant-read-the-internet",
     "hook": "Robots cannot train on the internet. Physical interaction data is the layer that compounds.",
-    "description": "Robot foundation models start six to seven orders of magnitude short on training data. Why real-world interaction data, not hardware or models, decides the winners.",
-    "readingTime": "13 min read",
+    "description": "What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures.",
+    "readingTime": "8 min read",
     "takeaways": [
-      "RFMs start six to seven orders of magnitude short of LLMs on training data.",
+      "Tokens and robot trajectories measure different things. Look for coverage of real failures.",
       "The model layer commoditizes fast, exactly as it did in LLMs.",
       "Hardware burns capital; demos are not deployments.",
       "Physical interaction data compounds and cannot be copied.",
-      "The winners will be whoever accumulated the most real-world data."
+      "Ask who can reuse a correction across plants and who owns the logs."
     ]
   },
   {
@@ -59,9 +59,9 @@
     "url": "/research/top-30-unicorns",
     "hook": "The 30 most valuable private companies, and how their numbers actually get set.",
     "description": "The world's 30 most valuable private companies, footnoted: valuations, investors, business models, and how private-market numbers get set.",
-    "readingTime": "10 min read",
+    "readingTime": "32 min read",
     "takeaways": [
-      "Private valuations are set by the last round, not by a market.",
+      "Private valuations reflect transactions that can be months apart.",
       "A secondary price is not the same number as a primary round price.",
       "Revenue run-rate and valuation have to be read together.",
       "The list changes faster than the companies do."
@@ -81,10 +81,10 @@
     "url": "/research/the-90-percent-margin-is-dead",
     "hook": "What if your best customer, the one who uses your AI most, is the one losing you money?",
     "description": "Why AI doesn't kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read.",
-    "readingTime": "12 min read",
+    "readingTime": "13 min read",
     "takeaways": [
       "AI ends near-zero marginal cost; every request now burns inference.",
-      "Heavy users and free tiers flip from profit to cost.",
+      "In a $100 subscription example, $30 of inference cuts a 90% gross margin to 60%.",
       "Seat pricing inverts: the better the agent works, the fewer seats you sell.",
       "TAM moves to the payroll budget, but accountability decides if it opens.",
       "The moat moves outside the product: data, integration, distribution, trust."

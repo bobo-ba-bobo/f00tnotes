@@ -13,7 +13,7 @@
     try { return localStorage.getItem(KEY) === 'ko' ? 'ko' : 'en'; }
     catch (e) { return 'en'; }
   }
-  function apply(l) { document.documentElement.setAttribute('data-lang', l); }
+  function apply(l) { document.documentElement.lang = l; document.documentElement.setAttribute('data-lang', l); }
   function set(l) {
     l = (l === 'ko') ? 'ko' : 'en';
     try { localStorage.setItem(KEY, l); } catch (e) {}

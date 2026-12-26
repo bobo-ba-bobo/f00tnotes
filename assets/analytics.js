@@ -5,10 +5,15 @@
  * on Hobby they are ignored, pageviews still count. */
 (function () {
   'use strict';
+  if(navigator.globalPrivacyControl || navigator.doNotTrack==='1') return;
+  var fallback = document.createElement('script');
+  fallback.src='/assets/readership.js';
+
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   var s = document.createElement('script');
   s.defer = true;
   s.src = '/_vercel/insights/script.js';
+  s.onerror = function(){ document.head.appendChild(fallback); };
   document.head.appendChild(s);
 
   function track(name, data) {

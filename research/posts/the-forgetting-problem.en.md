@@ -98,7 +98,7 @@ The standard story about why Sierra, Decagon, Harvey, and Cursor are winning is 
 
 The half it misses is what actually locks the customer in. A Cursor that has indexed your entire codebase, learned your conventions, and accumulated the context of how your team works is not easily replaced by an identical editor that starts from zero, even if that competitor uses a better model. The moat is the index, which is to say the memory. A Sierra or Decagon agent that has absorbed a company's resolution history, its edge cases, and the specific way its customers phrase problems gets better at that company's support every month it runs, and a challenger has to start that accumulation from scratch. Harvey's value to a firm grows as it ingests that firm's documents and precedents and learns its house style.
 
-In every case, the part people call the workflow moat is, underneath, a memory moat. The workflow got them in the door. The accumulated, proprietary, compounding state is what makes leaving painful. These companies are valued at billions of dollars not because their reasoning is unique, it is the same reasoning anyone can buy, but because they have spent months filling a memory store that no competitor possesses and that gets deeper every day. They are memory companies wearing workflow clothing.
+My investment hypothesis is that switching costs rise with the useful history an agent holds. A clean test is to export that history and measure how quickly another product can recover the same performance.
 
 This reframes what a defensible agent business looks like. It is not the one with the cleverest prompt or the temporary advantage of an early model. It is the one whose product gets meaningfully better the longer a specific customer uses it, because that improvement is stored, proprietary, and compounding. If your agent is exactly as good for a customer on month twelve as on day one, you have no memory moat, and you have no moat.
 
@@ -114,7 +114,14 @@ For investors, discount the model-layer and context-layer pitches and underwrite
 
 The reasoning layer is where the magic appears to happen, and it is exactly the layer becoming a commodity. The memory layer is unglamorous, under-funded, and technically unfinished, and it is the only one in the stack where time works in your favor. The foundation models will keep getting smarter, cheaper, and more interchangeable. The thing they will never do is remember your customer for you. That is the layer left standing, and it is the one almost nobody is building as if their company depended on it. The ones who do are the ones who will still be here when the model underneath them is a commodity.
 
----
+
+## Sources and scope
+
+These sources document the technical examples and company disclosures. The investment conclusions are my own. Prices can change.
+
+- [MemGPT • Tiered memory and context management](https://arxiv.org/abs/2310.08560)
+- [Anthropic • Context engineering for AI agents](https://www.anthropic.com/news/effective-context-engineering-for-ai-agents)
+- [Anthropic • Prompt caching and reuse](https://www.anthropic.com/news/prompt-caching)
 
 ## References
 
@@ -122,4 +129,3 @@ The reasoning layer is where the magic appears to happen, and it is exactly the 
 - [Anthropic, "Claude 3.7 Sonnet and Claude Code" - extended thinking (2025)](https://www.anthropic.com/news/claude-3-7-sonnet)
 - [SiliconANGLE, "Anthropic speeds up its AI model access times with prompt caching" (2024-08-14)](https://siliconangle.com/2024/08/14/anthropic-speeds-ai-model-access-times-prompt-caching/)
 - [Rework, "Mem0 vs Zep vs Letta: Memory Layer or Agent Runtime?" (updated 2026-12-07)](https://resources.rework.com/tools/ai-data-infra/mem0-vs-zep-vs-letta)
-- [LLM context window history: 512 tokens to 1M+ (checked Oct 2026)](https://aiagentmemory.org/articles/llm-context-window-arxiv/)

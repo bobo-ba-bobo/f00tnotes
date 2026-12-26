@@ -1,9 +1,9 @@
 # The 90% Margin Is Dead: Why AI Doesn't Kill SaaS, It Rewrites Its Economics
 
-Every SaaS company was built on a quiet miracle: serving one more customer cost almost nothing. That miracle produced 90% gross margins, free tiers, seat pricing, and a valuation language the whole industry learned to speak. AI ends the miracle. Every request now burns inference, every heavy user costs real money, and every agent that does a person's work deletes a seat. SaaS is not dying. Its economics are being rewritten underneath it, and most people are still reading the old numbers.
+A customer pays $100 a month. Their usage doubles. Your revenue stays flat. What happens to gross profit when every extra task calls a model?
 
 > AI / Business
-> Reading Time: ~12 min
+> Reading Time: ~13 min
 > Published: 2026-12-10
 
 ---
@@ -36,9 +36,9 @@ Each stage looked like a product change. The third one is an economics change.
 
 ## Every Request Now Has a Cost
 
-Traditional SaaS gross margin ran 75 to 85 percent, with the best companies approaching 90. That was possible because the marginal cost of one more customer was close to zero: a little storage, a little bandwidth, and the same code everyone else was already running.
+Take an illustrative subscription with $100 in monthly revenue and $10 in direct costs. Gross profit is $90 and gross margin is 90%. The headline uses this example as a starting point.
 
-An AI product does not work like that. Every request a user sends triggers inference, and inference is metered compute. When usage rises, cost rises with it. Observed gross margins for AI-native products are far lower and far more variable, roughly 40 to 70 percent depending on the category and how well the system is engineered. Benchmarks through 2026 kept landing in the same place: AI products averaging around the low 50s, improving, but structurally below classic software.
+Now add $15 of inference at the same subscription price. Margin falls to 75%. Double the inference bill to $30 and it falls to 60%. These are hypothetical figures. Actual bills depend on model selection, token volume and cache hits.
 
 Three inversions follow.
 
@@ -112,7 +112,7 @@ So the seed question is simple to ask and hard to answer: what happens to this c
 
 A thesis is only useful if it separates what has been observed from what is still a story. As of late 2026, the honest split looks like this.
 
-Substantially supported by evidence: AI products carry lower gross margins than traditional SaaS. Inference cost per unit of capability keeps falling. Hybrid pricing, subscription plus usage, has become the default for AI startups. Coding and customer support are verified categories where real revenue materializes. Time from zero to initial scale is the fastest in history. Declining search traffic is doing real damage to content-dependent businesses.
+What we can check directly is the unit of pricing. Model providers publish per-token rates. Intercom lists Fin at $0.99 per outcome. Neither price tells us what a vendor earns after retries and human escalation.
 
 Still closer to narrative: outcome pricing becomes the standard, when most contracts remain fixed or hybrid. AI replaces SaaS, when evidence of actual revenue decline at major public SaaS companies remains weak; slowing growth and replacement are not the same thing. Payroll budgets shift to software at scale, when the direction is right but the pace is unproven and accountability is the bottleneck. The one-person unicorn, a high-salience story built on a tiny sample. AI ARR being equivalent in quality to traditional SaaS ARR, when churn data has not matured past the first renewal cycle. Agentic commerce reshaping distribution, when protocol competition is loud and transaction volume is still negligible.
 
@@ -161,7 +161,12 @@ And the metric language, translated:
 | Rule of 40 | Composite health metric | Not comparable across cost structures; a reference figure |
 | CAC payback | Payback on gross profit | Variable, because gross profit is variable |
 
----
+## Sources and scope
+
+These sources document the technical examples and company disclosures. The investment conclusions are my own. Prices can change.
+
+- [OpenAI • Inference rates by model and token type](https://openai.com/api/pricing/)
+- [Intercom • Fin pricing per outcome](https://www.intercom.com/pricing)
 
 ## References
 

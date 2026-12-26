@@ -33,8 +33,9 @@
     var date=String(p.createdAt||'').slice(0,10).replace(/-/g,'.');
     put(a,'span','home-meta','NO. '+String(list.length).padStart(3,'0')+(date?' / '+date:''));
     put(a,'strong','home-title',name(p));
-    var sub=ko&&(p.subtitle_ko||(label[p.id]||[])[1])||p.subtitle;
+    var sub=ko&&(p.subtitle_ko||(label[p.id]||[])[1])||p.hook||p.subtitle;
     if(sub)put(a,'span','home-subtitle',sub);
+    if(p.readingTime)put(a,'span','home-readmeta',[p.readingTime,p.takeaways&&p.takeaways.length+' key takeaways',l('Read research ↗','리서치 읽기 ↗')].filter(Boolean).join(' · '));
     if(x){var link=put(wrap,'a','home-second',l('Also read: ','함께 읽기: ')+name(x)+' ↗');link.href=url(x);}
     research.replaceChildren(wrap);
   }).catch(function(){ /* Static published issue remains a usable fallback. */ });

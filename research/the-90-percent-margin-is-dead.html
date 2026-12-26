@@ -14,11 +14,11 @@
   <meta property="og:title" content="The 90% Margin Is Dead - f00tnotes¹" />
   <meta property="og:description" content="Why AI doesn&#x27;t kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read." />
   <meta property="og:url" content="https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead" />
-  <meta property="og:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
+  <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/the-90-percent-margin-is-dead.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/og-image.png" />
+  <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/the-90-percent-margin-is-dead.png" />
   <meta name="twitter:title" content="The 90% Margin Is Dead - f00tnotes¹" />
   <meta name="twitter:description" content="Why AI doesn&#x27;t kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read." />
   <title>The 90% Margin Is Dead - f00tnotes¹</title>
@@ -162,6 +162,7 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"The 90% Margin Is Dead: Why AI Doesn't Kill SaaS, It Rewrites Its Economics","description":"Why AI doesn't kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read.","url":"https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead","image":"https://www.f00tnotes1.com/assets/share/the-90-percent-margin-is-dead.png","inLanguage":"en","headline":"The 90% Margin Is Dead: Why AI Doesn't Kill SaaS, It Rewrites Its Economics","datePublished":"2026-12-10T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
 </head>
 <body>
 
@@ -183,7 +184,7 @@
     <header class="art-header">
       <div class="art-head-text">
         <div class="art-eyebrow" id="art-cat">RESEARCH</div>
-        <h1 class="art-title" id="art-title">&nbsp;</h1>
+        <h1 class="art-title" id="art-title">The 90% Margin Is Dead: Why AI Doesn't Kill SaaS, It Rewrites Its Economics</h1>
         <p class="art-lede" id="art-lede"></p>
         <div class="art-tags" id="art-tags"></div>
       </div>
@@ -209,7 +210,139 @@
           <span data-en>Underlined terms are <b>f00tnotes</b>. Hover for a quick note, or click to open the full explainer.</span>
           <span data-ko>밑줄 친 용어에는 <b>f00tnotes</b> 각주가 달려 있습니다. 마우스를 올리면 짧은 설명이 뜨고, 클릭하면 자세한 설명이 열립니다.</span>
         </div>
-        <div class="art-body" id="art-body"><p>Loading…</p></div>
+        <div class="art-body" id="art-body"><!-- prerender --><h2>Rundown</h2>
+<ul>
+<li>The Original Form</li>
+<li>Every Request Now Has a Cost</li>
+<li>The Seat Inverts</li>
+<li>TAM Moves to the Payroll Budget</li>
+<li>The Moat Moves Outside the Product</li>
+<li>Fact vs. Narrative</li>
+<li>What Would Prove This Wrong</li>
+</ul>
+<hr>
+<h2>The Original Form</h2>
+<p>SaaS, software sold as a subscription instead of a product you install and own, sounds like a distribution detail. It is not. The subscription created a financial structure, and that structure is what investors actually fell in love with.</p>
+<p>It rested on three pillars. First, spend now and recover later: a company pays to acquire a customer today, then collects the money back over the next two or three years. A growing SaaS company therefore runs out of cash on purpose, and that loss is not a bad loss. Second, high marginal margin: once the software exists, serving one more customer costs almost nothing, so gross margin could reach 80 or 90 percent and profit exploded with scale. Third, revenue recurrence: this year&#39;s revenue became next year&#39;s floor. Predictability itself earned a valuation premium.</p>
+<p>AI is shaking the second pillar. Not the subscription. Not the recurrence. The near-zero cost of serving one more customer. Almost everything confusing about AI software right now follows from that one crack.</p>
+<p>The history can be told quickly. In the 1990s, companies tried hosting existing software for customers, but each customer needed a separate copy, so costs never fell. SaaS only worked once multi-tenancy arrived: one shared codebase and one shared infrastructure serving everyone at once. Salesforce turned that into a category in 1999. Amazon Web Services then collapsed the cost of starting a software company, product-led growth and usage-based pricing spread through the 2010s, and the 2022 correction punished growth-at-all-costs. Then AI arrived in three stages: a feature bolted on in 2023, a copilot assisting human work in 2024, and an agent doing the work itself from 2025.</p>
+<p>Each stage looked like a product change. The third one is an economics change.</p>
+<hr>
+<h2>Every Request Now Has a Cost</h2>
+<p>Take an illustrative subscription with $100 in monthly revenue and $10 in direct costs. Gross profit is $90 and gross margin is 90%. The headline uses this example as a starting point.</p>
+<p>Now add $15 of inference at the same subscription price. Margin falls to 75%. Double the inference bill to $30 and it falls to 60%. These are hypothetical figures. Actual bills depend on model selection, token volume and cache hits.</p>
+<p>Three inversions follow.</p>
+<p>Heavy users flip sides. Under a flat seat fee, your most active customer was your most profitable one. Under AI, that same customer may be your most expensive. The person who loves the product most can quietly become the person you lose money on.</p>
+<p>Free tiers flip sides. Freemium used to be a distribution expense: free users cost almost nothing and some converted. Now free users generate real inference bills. A free tier is no longer marketing. It is cash outflow with a signup form attached.</p>
+<p>Scale stops guaranteeing margin. Traditional SaaS got more profitable as it grew because fixed costs were spread over more revenue. AI products carry a variable cost on every unit of value delivered, so growth alone does not fix the margin. Engineering does, or model prices do.</p>
+<p>That distinction is the diligence question. Two forces pull in opposite directions: products spend more reasoning tokens and run longer agent loops, pushing cost per request up, while the price of a given level of model capability keeps falling, and caching, batching, routing to smaller models, and quantization all help. So a low margin today is not automatically a broken business. The question is where the improvement comes from. If margin expands because the company engineered its own cost down, that can compound. If it expands only because the model vendor cut prices, every competitor receives the same gift on the same day. That is not a moat. It is weather.</p>
+<p>This is also why ARR needs a second look. In classic SaaS, annual recurring revenue was close to locked-in revenue. When a large share of revenue is usage-based, ARR becomes closer to a forecast. The number did not get worse. Its meaning changed, and anyone reading it with the old meaning will misprice the company.</p>
+<hr>
+<h2>The Seat Inverts</h2>
+<p>Seat pricing, charging a flat fee per person who uses the software, rests on a simple assumption: the number of people using the tool is proportional to the value delivered. More employees, more seats, more revenue. For twenty years that assumption was good enough.</p>
+<p>An agent breaks it. If software performs the work instead of assisting the person, success means fewer people need seats. The better the product works, the less revenue it collects. The billing unit points in the opposite direction from the value.</p>
+<p>The industry has produced four main responses, and each one trades the problem for a different problem.</p>
+<p>Hybrid pricing pairs a base subscription with usage overage. It protects the vendor&#39;s margin, but customers cannot forecast the bill, so they hesitate to adopt the thing that might surprise them at month-end.</p>
+<p>Credits wrap usage in an abstract unit. They hide the underlying cost structure, which is useful, until credits run out mid-task or quietly buy less than they used to. Credits are a loan against trust, and repeated run-out experiences collect on that loan as churn.</p>
+<p>Outcome pricing charges per finished result: per resolved support ticket, per booked meeting, per processed claim. Intercom&#39;s Fin at $0.99 per outcome and Sierra&#39;s pay-for-resolution model are the cleanest examples. Alignment looks perfect until both sides have to agree on what counts as resolved, and until a failed attempt leaves the vendor holding the inference cost with no revenue to show for it.</p>
+<p>The agent SKU sells an &quot;AI employee&quot; for a flat monthly fee. It is seat pricing in a costume, and it invites the most dangerous comparison in software: not against competing software, but against a human salary.</p>
+<p>Here is the footnote most commentary skips. Seat pricing is logically broken and still alive, because procurement is not logic. Corporate buyers budget annually and want predictable fixed fees. An unpredictable usage invoice struggles to pass a purchasing department even when it is fairer. Microsoft still sells Copilot by the seat; Salesforce sells Agentforce through a mixture of user licenses, conversations, actions, and credits. The transition is real, and it is running far slower than the logic suggests.</p>
+<p>So when a founder says &quot;we price on outcomes, so alignment is perfect,&quot; the useful questions are boring ones. How many customers actually signed on those terms? How many measurement disputes have you had? Boring questions are where pricing models tell the truth.</p>
+<hr>
+<h2>TAM Moves to the Payroll Budget</h2>
+<p>Traditional SaaS sold into the IT budget. Its TAM, the total market it could plausibly capture, was the money companies already spent on software. Services-as-software aims somewhere else: the payroll and outsourcing budgets. Instead of replacing a tool, it replaces work. The comparison stops being competing software and becomes a human hourly rate, a BPO contract, a consultancy invoice. On paper the market grows by tens of times.</p>
+<p>Two traps wait inside that paper.</p>
+<p>The first is TAM self-deception. &quot;American legal payroll is trillions of dollars, and even one percent of that...&quot; is not an argument. The thing that has to open is not a budget. It is an accountability structure. When the agent&#39;s output is wrong, who is responsible: the vendor, the customer, the human who was supposed to check? Until that is answered in a contract someone will sign, the payroll budget stays shut no matter how large it looks in a pitch deck.</p>
+<p>The second trap is that you inherit the margin profile of a services business. Displacing labor does not eliminate humans; it moves them to the last twenty percent: review, exception handling, customer communication, the weird cases. That work persists as forward deployed engineers embedded with customers and operations teams behind the product. The financials start to resemble a services firm wearing SaaS clothing. Which is why revenue per employee now has to be read alongside gross margin. One number without the other is a costume check with the lights off.</p>
+<p>The organization changes with it. Small teams generating large revenue are real. So is the opposite pattern: revenue velocity at historic highs, durability completely unverified, because the first renewal cycle has not happened yet. Speed is not quality. In this cycle, mistaking one for the other is the most expensive reading error available.</p>
+<hr>
+<h2>The Moat Moves Outside the Product</h2>
+<p>AI commoditized some things and made others scarce, and the split is clean.</p>
+<p>Commoditized: model capability itself, interface polish, feature velocity, prompt engineering, generic workflows, and increasingly the code. When building software gets cheap, the product stops being a defensive line. Features get replicated within six months, sometimes within a model release.</p>
+<p>Newly scarce: proprietary data access, integration with legacy systems like hospital records, bank cores, and enterprise resource planning software, regulatory approval and audit readiness, distribution channels and existing customer relationships, permission to actually take action inside a customer&#39;s systems, and an in-house eval set with domain ground truth. Notice what these have in common. None of them is the product. The defensive line now sits outside it.</p>
+<p>That redraws the map of winners and losers. Structurally disadvantaged: seat-based simple workflow tools with no proprietary data, outsourcing businesses that bill on headcount, thin interfaces wrapped around a model API, businesses dependent on search traffic, data-entry software, and late-stage point solutions getting squeezed by stack consolidation and AI absorption at once.</p>
+<p>Structurally advantaged: the system of record that already holds the data, regulated-industry verticals where compliance is a barrier AI cannot replicate, proprietary data holders, the execution and integration layer that owns action rather than judgment, AI infrastructure and tooling that wins regardless of which application does, and the trust, security, and audit layer whose demand grows with adoption.</p>
+<p>Then there is the counterattack early-stage investors most often underweight. Incumbent SaaS already holds distribution inside the customer, a signed procurement contract, the data the AI feature needs, and the ability to bundle the feature into an existing plan without booking separate revenue. Bundling can drive a startup&#39;s standalone price to zero without the incumbent ever building a better product.</p>
+<p>So the seed question is simple to ask and hard to answer: what happens to this company if the incumbent gives this capability away free inside a bundle? If there is no answer, it is a feature, not a company. And the companion question: what does this company hold that cannot be bought with capital and time? If the answer is &quot;our team moves fast,&quot; there is no moat. Speed is a tactic. It is not an asset.</p>
+<hr>
+<h2>Fact vs. Narrative</h2>
+<p>A thesis is only useful if it separates what has been observed from what is still a story. As of late 2026, the honest split looks like this.</p>
+<p>What we can check directly is the unit of pricing. Model providers publish per-token rates. Intercom lists Fin at $0.99 per outcome. Neither price tells us what a vendor earns after retries and human escalation.</p>
+<p>Still closer to narrative: outcome pricing becomes the standard, when most contracts remain fixed or hybrid. AI replaces SaaS, when evidence of actual revenue decline at major public SaaS companies remains weak; slowing growth and replacement are not the same thing. Payroll budgets shift to software at scale, when the direction is right but the pace is unproven and accountability is the bottleneck. The one-person unicorn, a high-salience story built on a tiny sample. AI ARR being equivalent in quality to traditional SaaS ARR, when churn data has not matured past the first renewal cycle. Agentic commerce reshaping distribution, when protocol competition is loud and transaction volume is still negligible.</p>
+<p>The discipline is not to avoid narrative. Every investment is partly narrative. The discipline is to label it, and to write down the downside if the narrative turns out wrong.</p>
+<hr>
+<h2>What Would Prove This Wrong</h2>
+<p>Three counter-scenarios deserve to be stated plainly, because if they play out, half of this piece is void.</p>
+<p>First, inference cost becomes irrelevant. If token prices keep collapsing, AI cost of goods sold shrinks into a negligible line item like server hosting, margins return toward 85 percent, and today&#39;s pricing experiments become transitional artifacts. Under that scenario, penalizing low-margin companies today is the mistake; growth and retention matter more.</p>
+<p>Second, procurement habits do not change. Buyers want predictable fixed fees, accounting runs on annual cycles, and conventions that took twenty years to build do not dissolve in three. Seat and fixed pricing keep dominating, AI gets absorbed as a feature inside them, and incumbents with distribution are the biggest winners.</p>
+<p>Third, the trust bottleneck does not clear. Agents keep making mistakes, accountability is never resolved, payroll budgets never open, and AI stays a copilot. The services-as-software TAM argument collapses, and the safer money is in audit, permissions, and security.</p>
+<p>The highest-probability outcome is that all three partially happen, in different categories at different speeds. So the practical stance is narrower than the headlines: monitor margin and pricing, but do not make declarations about them. Select on assets that hold their value under any scenario: proprietary data access, integration difficulty, distribution, and an accountability structure a customer can actually sign.</p>
+<p>AI does not kill SaaS. It kills the assumption that software is free to serve. Everything else, the seat, the margin, the TAM slide, the metric language, is downstream of that.</p>
+<hr>
+<h2>The Investor Footnote</h2>
+<p>Ten questions that carry most of the weight:</p>
+<ol>
+<li>What is inference cost as a share of revenue, and what is the six-month trend?</li>
+<li>Does margin improve from in-house optimization, or from waiting on model price cuts?</li>
+<li>Is there any segment where cost scales with usage but price is flat?</li>
+<li>What share of revenue is pilots, and what is the pilot-to-annual-contract conversion rate?</li>
+<li>What share of work completes with no human intervention, and is that share rising?</li>
+<li>Who is responsible when the output is wrong, and how is that written in the contract?</li>
+<li>What asset cannot be bought with capital and time?</li>
+<li>What happens if an incumbent gives this away in a bundle?</li>
+<li>How many days to switch base models, and does the license permit this pricing model?</li>
+<li>Is there an in-house eval set, and can improvement be shown numerically?</li>
+</ol>
+<p>And the metric language, translated:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Traditional reading</th>
+<th>AI-era reading</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ARR</td>
+<td>Effectively locked-in revenue</td>
+<td>With usage pricing, closer to a forecast</td>
+</tr>
+<tr>
+<td>NDR</td>
+<td>Evidence of expansion</td>
+<td>May just be usage growth, which also means cost growth</td>
+</tr>
+<tr>
+<td>Gross margin</td>
+<td>A near-fixed constant</td>
+<td>The key variable to press on</td>
+</tr>
+<tr>
+<td>Rule of 40</td>
+<td>Composite health metric</td>
+<td>Not comparable across cost structures; a reference figure</td>
+</tr>
+<tr>
+<td>CAC payback</td>
+<td>Payback on gross profit</td>
+<td>Variable, because gross profit is variable</td>
+</tr>
+</tbody></table>
+<h2>Sources and scope</h2>
+<p>These sources document the technical examples and company disclosures. The investment conclusions are my own. Prices can change.</p>
+<ul>
+<li><a href="https://openai.com/api/pricing/">OpenAI • Inference rates by model and token type</a></li>
+<li><a href="https://www.intercom.com/pricing">Intercom • Fin pricing per outcome</a></li>
+</ul>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.usebaseflow.com/blog/intercom-fin-pricing">Intercom Fin outcome pricing ($0.99 per outcome, checked 2026-12-15)</a></li>
+<li><a href="https://www.open.cx/blog/sierra-ai-pricing">Sierra outcome-based pricing (checked 2026-11-29)</a></li>
+<li><a href="https://asknumbat.com/blog/zendesk-ai-pricing/">Zendesk AI per-resolution pricing (checked 2026-12-20)</a></li>
+<li><a href="https://blog.nonoisemetrics.com/saas-gross-margin/">SaaS gross-margin benchmarks (Bessemer / KeyBanc surveys)</a></li>
+<li><a href="https://www.llms.blog/posts/the-two-price-curves-of-llm-api-pricing-why-fixed-capability-tokens-collapsed-while-the-frontier-held">LLM inference price curves: fixed-capability vs frontier</a></li>
+</ul>
+<!-- /prerender --></div>
       </main>
 
     </div>
@@ -310,7 +443,7 @@
       // cover from post meta (else keep the default placeholder)
       var coverImg = document.getElementById('art-cover-img');
       var coverWrap = document.getElementById('art-cover');
-      if (coverImg && meta0.cover) { coverImg.src = meta0.cover; }
+      if (coverImg && meta0.cover) { coverImg.src = meta0.preview || meta0.cover; }
       else if (coverWrap && !meta0.cover) { coverWrap.classList.remove('has-photo'); coverImg && (coverImg.src = '/assets/f00tnotes1%20logo%20white.png'); }
       document.getElementById('art-meta').innerHTML = meta.map(function (m) {
         return '<div class="meta-item"><div class="meta-label">' + escHtml(m.label) +
@@ -336,8 +469,9 @@
       // do not gloss-link the Rundown list
       var heads = bodyEl.querySelectorAll('h1,h2,h3');
       heads.forEach(function (h) {
-        if (h.textContent.trim().toLowerCase() === 'rundown') {
+        if (/^(rundown|references|sources and scope|출처와 해석 범위)$/i.test(h.textContent.trim())) {
           var sib = h.nextElementSibling;
+          if (sib && sib.tagName === 'P') sib = sib.nextElementSibling;
           if (sib && (sib.tagName === 'UL' || sib.tagName === 'OL')) sib.classList.add('no-gloss');
         }
       });
