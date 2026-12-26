@@ -39,11 +39,12 @@
   const emit = name => document.dispatchEvent(new CustomEvent('reader-action',{detail:name}));
   const panel = document.createElement('aside');
   panel.className = 'fn-follow';
-  panel.innerHTML = '<strong>'+t('Follow the next footnote','다음 각주를 받아보세요')+'</strong>'+
-    '<div>'+t('Short visual breakdowns on Instagram. New essay alerts via RSS.','인스타그램에서는 핵심을 카드로, RSS에서는 글 소식을 받아보세요.')+'</div>'+
-    '<div class="fn-actions"><a class="fn-primary" href="https://www.instagram.com/f00tnotes1/" target="_blank" rel="noopener">Instagram ↗</a><a href="/feed.xml">RSS ↗</a></div>';
+  panel.innerHTML = '<strong>'+t('Get the next footnote','다음 각주를 받아보세요')+'</strong>'+
+    '<div>'+t('Get independent research on AI, startups and software economics by email.','AI와 스타트업, 소프트웨어 비즈니스 리서치를 이메일로 받아보세요.')+'</div>'+
+    '<div class="fn-actions"><a class="fn-primary" href="https://f00tnotes1.substack.com/subscribe" target="_blank" rel="noopener noreferrer">'+t('Subscribe on Substack ↗','Substack 구독 ↗')+'</a><a href="https://www.instagram.com/f00tnotes1/" target="_blank" rel="noopener">Instagram ↗</a><a href="/feed.xml">RSS ↗</a></div>';
   target.after(panel);
   document.addEventListener('click',e=>{
+    if(e.target.closest('a[href="https://f00tnotes1.substack.com/subscribe"]')) emit('substack_click');
     if(e.target.closest('a[href*="instagram.com/f00tnotes1"]')) emit('instagram_click');
   });
   const next = {
