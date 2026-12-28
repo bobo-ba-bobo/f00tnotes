@@ -165,6 +165,7 @@
   <script defer src="/assets/analytics.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다","description":"로봇 학습에 필요한 데이터는 어디서 올까?","url":"https://www.f00tnotes1.com/research/robots-cant-read-the-internet","image":"https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png","inLanguage":"ko","headline":"로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다","datePublished":"2026-06-29T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
 <link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
+<link rel="stylesheet" href="/assets/research-exhibits.css?v=1">
 </head>
 <body class="reader-page">
 
@@ -388,7 +389,7 @@
       // cover from post meta (else keep the default placeholder)
       var coverImg = document.getElementById('art-cover-img');
       var coverWrap = document.getElementById('art-cover');
-      if (coverImg && meta0.cover) { coverImg.src = meta0.preview || meta0.cover; }
+      if (coverImg && meta0.cover) { coverImg.src = (lang==='ko' && meta0.preview && /^\/assets\/plate-(?:the-90-percent-margin-is-dead|robots-cant-read-the-internet|the-forgetting-problem|top-30-unicorns)\.svg$/.test(meta0.preview)) ? meta0.preview.replace('.svg','.ko.svg') : (meta0.preview || meta0.cover); }
       else if (coverWrap && !meta0.cover) { coverWrap.classList.remove('has-photo'); coverImg && (coverImg.src = '/assets/f00tnotes1%20logo%20white.png'); }
       document.getElementById('art-meta').innerHTML = meta.map(function (m) {
         return '<div class="meta-item"><div class="meta-label">' + escHtml(m.label) +
@@ -463,5 +464,6 @@
   </script>
 
   <script src="/assets/editorial.js?v=5"></script>
+  <script src="/assets/research-exhibits.js?v=1"></script>
 </body>
 </html>

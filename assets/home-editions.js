@@ -28,7 +28,7 @@
     function url(p){return valid(p.url) ? p.url : '/post?id='+encodeURIComponent(p.id);}
     var wrap=document.createDocumentFragment();var a=put(wrap,'a','home-lead');a.href=url(p);
     if(valid(p.cover)){
-      var image=put(a,'img','home-cover');image.src=p.preview || p.cover;image.alt='';image.decoding='async';image.addEventListener('error',function(){image.remove();});
+      var image=put(a,'img','home-cover');image.src=ko && p.preview && /^\/assets\/plate-(?:the-90-percent-margin-is-dead|robots-cant-read-the-internet|the-forgetting-problem|top-30-unicorns)\.svg$/.test(p.preview) ? p.preview.replace('.svg','.ko.svg') : p.preview || p.cover;image.alt='';image.decoding='async';image.addEventListener('error',function(){image.remove();});
     }
     var date=String(p.createdAt||'').slice(0,10).replace(/-/g,'.');
     put(a,'span','home-meta','NO. '+String(list.length).padStart(3,'0')+(date?' / '+date:''));

@@ -53,7 +53,7 @@
         var href = p.url ? p.url : ('/post?id=' + encodeURIComponent(p.id));
         return '' +
           '<a class="card" href="' + href + '">' +
-            (p.cover ? '<div class="card-cover"><img src="' + esc(p.preview || p.cover) + '" alt="" loading="lazy"></div>' : '') +
+            (p.cover ? '<div class="card-cover"><img src="' + esc(document.documentElement.lang==='ko' && p.preview && /^\/assets\/plate-(?:the-90-percent-margin-is-dead|robots-cant-read-the-internet|the-forgetting-problem|top-30-unicorns)\.svg$/.test(p.preview) ? p.preview.replace('.svg','.ko.svg') : p.preview || p.cover) + '" alt="" loading="lazy"></div>' : '') +
             '<div class="card-meta">' +
               '<span class="card-issue">No. ' + p.no + '</span>' +
               '<span class="card-dot"></span>' +
@@ -68,7 +68,7 @@
                   .filter(Boolean).join(' · ')) + '</p>' : '') +
             '<div class="card-footer">' +
               '<div class="card-tags">' +
-                (p.createdBy ? '<span class="tag">' + esc(p.category || p.createdBy) + '</span>' : '') +
+                (p.createdBy ? '<span class="tag">' + esc(document.documentElement.lang==='ko'?({'AI / Business':'AI / 사업 모델','AI / Robotics':'AI / 로보틱스','AI / Infra':'AI / 인프라','Markets':'시장'}[p.category]||p.category||p.createdBy):(p.category||p.createdBy)) + '</span>' : '') +
               '</div>' +
               '<span class="card-arrow">↗</span>' +
             '</div>' +

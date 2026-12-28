@@ -135,6 +135,8 @@
   <script src="/assets/reading.js?v=4"></script>
   <link rel="stylesheet" href="/assets/editorial.css?v=4" />
 <link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
+<link rel="stylesheet" href="/assets/research-exhibits.css?v=1">
+<style>html[data-lang=ko] [data-en],html[data-lang=en] [data-ko]{display:none!important}</style>
 </head>
 <body class="reader-page">
 
@@ -157,11 +159,12 @@
     <p class="art-lede" id="lede"></p>
     <div class="art-tags"><span class="art-tag">Markets</span><span class="art-tag">Unicorns</span><span class="art-tag">AI</span><span class="art-tag">Valuation</span></div>
   </header>
-  <figure class="art-cover"><img src="/assets/unicorns/top-30-unicorns.png" alt="World's Top 30 Unicorns infographic" /></figure>
+  <div id="unicorn-rank-chart" class="unicorn-chart"></div>
+  <details class="unicorn-archive"><summary><span data-ko>참고 · 기존 원본 인포그래픽 보기</span><span data-en>View original reference infographic</span></summary><figure><img src="/assets/unicorns/top-30-unicorns.png" alt="Visual Capitalist original unicorn infographic" loading="lazy"><figcaption><span data-ko>Visual Capitalist 원본 자료. Crunchbase Unicorn Board, 2026년 6월 기준. 원본의 AI 비중 표기(약 60%)는 본문 기업 목록 분류에 따라 재계산한 81.1%와 다릅니다. 최신 기업가치 자료가 아닙니다.</span><span data-en>Visual Capitalist reference graphic, sourced from Crunchbase Unicorn Board, June 2026. Its AI share (approximately 60%) differs from the article's recalculation (81.1%) based on the displayed rows; not current valuations.</span></figcaption></figure></details>
   <hr class="rule" />
   <div class="art-metarow">
-    <div class="meta-item"><div class="meta-label">Published</div><div class="meta-val">2026.07.06</div></div>
-    <div class="meta-item"><div class="meta-label">Reading time</div><div class="meta-val">32 min</div></div>
+    <div class="meta-item"><div class="meta-label"><span data-en>Published</span><span data-ko>발행일</span></div><div class="meta-val">2026.07.06</div></div>
+    <div class="meta-item"><div class="meta-label"><span data-en>Reading time</span><span data-ko>소요 시간</span></div><div class="meta-val"><span data-en>32 min</span><span data-ko>32분</span></div></div>
     <div class="meta-item"><div class="meta-label" id="ml-date">Date</div><div class="meta-val">2026. 06</div></div>
     <div class="meta-item"><div class="meta-label" id="ml-source">Source</div><div class="meta-val">Crunchbase Unicorn Board</div></div>
     <div class="meta-item"><div class="meta-label" id="ml-author">Author</div><div class="meta-val">f00tnotes¹</div></div>
@@ -223,8 +226,8 @@ const LINKLBL = {"공식 사이트":"Website","보도":"Report","뉴스룸":"New
 
 const UI = {
  ko:{
-  eyebrow:"Research / Markets",
-  title:"세계 Top 30 유니콘",
+  eyebrow:"리서치 / 시장",
+  title:"세계에서 가장 비싼 비상장 기업 30곳",
   lede:"기업가치 10억 달러를 넘긴 비상장 기업 30곳을 모았어요. 전체 가치의 약 81%를 AI 관련 기업이 차지하는 2026년 판도를 한눈에 볼 수 있어요.",
   mlDate:"자료 기준", mlSource:"출처", mlAuthor:"글쓴이", tocTitle:"목차",
   tocIntro:"들어가며", tocOverview:"한눈에 보기", tocCompanies:"기업별 정리", tocHow:"밸류에이션은 어떻게 정해지나",
@@ -387,7 +390,7 @@ const setT = (id,html)=>{const el=document.getElementById(id); if(el) el.innerHT
 function render(lang){
   const u = UI[lang];
   document.documentElement.lang = lang;
-  document.body.className = "lang-"+lang;
+  document.documentElement.dataset.lang=lang; document.body.classList.remove("lang-ko","lang-en");document.body.classList.add("reader-page","unicorn-report","lang-"+lang);
   setT("langbtn", lang==="ko" ? "EN" : "한글");
   setT("eyebrow",esc(u.eyebrow)); setT("title",esc(u.title)); setT("lede",esc(u.lede));
   setT("ml-date",esc(u.mlDate)); setT("ml-source",esc(u.mlSource)); setT("ml-author",esc(u.mlAuthor)); setT("toc-title",esc(u.tocTitle));
@@ -396,6 +399,8 @@ function render(lang){
   setT("intro-p1",esc(u.introP1)); setT("intro-ul",u.introLi.map(x=>`<li>${x}</li>`).join("")); setT("intro-p2",u.introP2);
   setT("table-note",esc(u.tableNote));
   setT("scope",lang==="ko" ? "정정 · 기존 60%를 표 기준 81.1%로 정정합니다. AI 관련 16개 기업의 평가액 합계 비중이며 AI 매출 비중이 아닙니다." : "Correction · The original 60% figure has been recalculated from the displayed rows. The 81.1% share includes the full valuations of AI-related businesses, regardless of their AI revenue mix. This June snapshot combines reported marks from different dates.");
+  const ranked=COS.slice(0,8),max=parseFloat(ranked[0].v.replace('$',''));
+  setT("unicorn-rank-chart", '<div class="rank-kicker">'+(lang==="ko"?"2026년 6월 스냅샷 · 본문 데이터":"JUNE 2026 SNAPSHOT · ARTICLE DATA")+'</div><h2>'+(lang==="ko"?"비상장 기업가치 상위 8곳":"Eight largest private valuations")+'</h2>'+ranked.map((o,i)=>'<div class="rank-row"><span>'+esc(o.n)+'</span><div class="rank-track"><i '+(i===0?'class="first"':'')+' style="width:'+parseFloat(o.v.replace('$',''))/max*100+'%"></i></div><b>'+esc(o.v.split(' ')[0])+'</b></div>').join('')+'<div class="rank-source">'+(lang==="ko"?"출처: 아래 30개 기업 목록의 기존 평가액. 각 수치는 거래·보도 기준일이 달라 현재가나 동일 시점 시장가격이 아님. Databricks는 2026년 2월 평가액 기준.":"Source: existing valuations in the article’s 30-company table. Dates and transaction bases differ; not current or contemporaneous market prices. Databricks uses February 2026.")+'</div>');
   setT("thead-row",u.th.map(h=>`<th>${esc(h)}</th>`).join(""));
   setT("tbody",COS.map(o=>`<tr><td>${o.r}</td><td class="co-n">${esc(o.n)}</td><td class="val">${esc(o.v)}</td><td>${esc(lang==="ko"?o.ctry:(CTRY[o.ctry]||o.ctry))}</td><td>${esc(o[lang].sec)}</td><td class="ai">${o.ai?"●":""}</td></tr>`).join(""));
   setT("how-h1",esc(u.howH1)); setT("how-p1",esc(u.howP1)); setT("how-ul1",u.howUl1.map(x=>`<li>${x}</li>`).join("")); setT("how-p1b",esc(u.howP1b));
@@ -409,7 +414,7 @@ function render(lang){
     const initial = (o.n.replace(/[^A-Za-z0-9]/,"").charAt(0)||"?").toUpperCase();
     return `<article class="co">
       <div class="head">
-        ${o.logo==="prometheus" ? `<span class="logo empty">P</span>` : `<span class="logo"><img src="/assets/unicorns/logos/${o.logo}.png" alt="${esc(o.n)}" ${o.logo==='ant-group'?'style="max-width:none;max-height:none;width:100%;height:100%;object-fit:cover;object-position:left center"':''} onerror="var b=this.parentNode;b.classList.add('empty');b.textContent='${initial}'"/></span>`}
+        ${o.logo==="prometheus" ? `<span class="logo empty">P</span>` : `<span class="logo"><img src="/assets/unicorns/logos/${o.logo}.png" alt="${esc(o.n)}" ${''} onerror="var b=this.parentNode;b.classList.add('empty');b.textContent='${initial}'"/></span>`}
         <div class="htext"><div class="rank">#${o.r}${o.ai?' <span class="tag">AI</span>':''}</div><h3 class="name">${esc(o.n)}</h3></div>
         <span class="badge">${esc(o.v)}</span>
       </div>
@@ -434,7 +439,7 @@ render(LANG);
 document.getElementById("langbtn").addEventListener("click",()=>{
   LANG = LANG==="ko" ? "en" : "ko";
   try { localStorage.setItem("f00t-lang",LANG); } catch {}
-  render(LANG);
+  location.reload();
 });
 
 // 목차 active

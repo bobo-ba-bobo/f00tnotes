@@ -1,0 +1,4 @@
+# Research exhibit image credits
+- industrial-gripper.webp: Lexington Medical, Inc., *Lexington Medical, Inc. Manufacturing Robot Arm*, 2025, CC0 1.0. https://commons.wikimedia.org/wiki/File:Lexington_Medical,_Inc._Manufacturing_Robot_Arm.jpg ; https://creativecommons.org/publicdomain/zero/1.0/. Resized and re-encoded without cropping. Manufacturing context; not a photo of the companies discussed in the paper.
+- server-racks.webp: Carl Lender, *Datacenter Server Racks (22370909788)*, 2015, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg ; https://creativecommons.org/licenses/by/2.0/. Resized and re-encoded without cropping; archival context, not a specific AI inference deployment.
+- All added charts, comparison tables and workflow diagrams are editorial exhibits derived from the existing published article text. They do not modify the author's Research Markdown or assert new observations.
