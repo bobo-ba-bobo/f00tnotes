@@ -1,5 +1,6 @@
 // Run from the repository root after editing the glossary or Korean Markdown.
 const fs=require('fs'),marked=require('../assets/marked.min.js');
+require('../assets/markdown-policy.js')(marked);
 global.window={};
 require('../assets/glossary-data.v3.js');
 const posts=require('../_admin/posts/index.json');
