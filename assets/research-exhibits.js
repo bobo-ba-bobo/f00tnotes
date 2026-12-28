@@ -75,7 +75,8 @@ function robotics(){
 }
 const methods={'the-90-percent-margin-is-dead':margins,'the-forgetting-problem':memory,'robots-cant-read-the-internet':robotics};
 function run(){
- if(!methods[slug]||!body.querySelector('h2')||body.dataset.exhibits==='ready')return false;
+ if(!methods[slug]||body.dataset.articleRendered!=='true'||!body.querySelector('h2'))return false;
+ if(body.querySelector('.research-exhibit'))return true;
  body.dataset.exhibits='ready';methods[slug]();
  for(const table of body.querySelectorAll('table:not(.exhibit-table)'))if(!table.closest('.exhibit-table-wrap,.tablewrap')){
   const wrapper=document.createElement('div');wrapper.className='exhibit-table-wrap';wrapper.tabIndex=0;wrapper.setAttribute('role','region');wrapper.setAttribute('aria-label',t('Article data table','기사 표'));table.before(wrapper);wrapper.append(table)
