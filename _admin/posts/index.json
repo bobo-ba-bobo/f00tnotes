@@ -20,7 +20,9 @@
       "Memory compounds: accumulated, proprietary state is what makes leaving painful.",
       "The hard problem is deciding what to remember, forget, and retrieve - not storage.",
       "Vertical agents' workflow moat is, underneath, a memory moat."
-    ]
+    ],
+    "title_ko": "망각의 문제",
+    "subtitle_ko": "AI 에이전트의 기억은 어떻게 만들어지는가?"
   },
   {
     "id": "robots-cant-read-the-internet",
@@ -43,7 +45,9 @@
       "Hardware burns capital; demos are not deployments.",
       "Physical interaction data compounds and cannot be copied.",
       "Ask who can reuse a correction across plants and who owns the logs."
-    ]
+    ],
+    "title_ko": "로봇은 인터넷을 읽을 수 없다",
+    "subtitle_ko": "로봇 학습에 필요한 데이터는 어디서 올까?"
   },
   {
     "id": "top-30-unicorns",
@@ -65,7 +69,9 @@
       "A secondary price is not the same number as a primary round price.",
       "Revenue run-rate and valuation have to be read together.",
       "The list changes faster than the companies do."
-    ]
+    ],
+    "title_ko": "세계에서 가장 비싼 비상장 기업 30곳",
+    "subtitle_ko": "비상장 기업의 몸값은 어떻게 정해질까?"
   },
   {
     "id": "the-90-percent-margin-is-dead",
@@ -88,6 +94,8 @@
       "Seat pricing inverts: the better the agent works, the fewer seats you sell.",
       "TAM moves to the payroll budget, but accountability decides if it opens.",
       "The moat moves outside the product: data, integration, distribution, trust."
-    ]
+    ],
+    "title_ko": "90% 마진의 시대는 끝났다",
+    "subtitle_ko": "AI는 SaaS를 없애기보다 수익 구조를 바꾼다."
   }
 ]

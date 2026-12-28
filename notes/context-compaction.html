@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it." />
+  <meta name="description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Context compaction - f00tnotes¹" />
-  <meta property="og:description" content="Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it." />
+  <meta property="og:title" content="컨텍스트 압축 · f00tnotes¹" />
+  <meta property="og:description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/context-compaction" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/context-compaction.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/context-compaction.png" />
-  <meta name="twitter:title" content="Context compaction - f00tnotes¹" />
-  <meta name="twitter:description" content="Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it." />
-  <title>Context compaction - f00tnotes¹</title>
+  <meta name="twitter:title" content="컨텍스트 압축 · f00tnotes¹" />
+  <meta name="twitter:description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
+  <title>컨텍스트 압축 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/context-compaction" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Context compaction","description":"Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it.","url":"https://www.f00tnotes1.com/notes/context-compaction","image":"https://www.f00tnotes1.com/assets/share/context-compaction.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"컨텍스트 압축","description":"긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식.","url":"https://www.f00tnotes1.com/notes/context-compaction","image":"https://www.f00tnotes1.com/assets/share/context-compaction.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -152,10 +153,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Context compaction</h1>
+      <h1 class="g-title" id="g-title">컨텍스트 압축</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>Carry forward a smaller representation of a long interaction so an agent can continue without replaying all of it.</p><p>An example</p><p>Replace a long handoff transcript with the decisions, open questions, and constraints. The agent saves space but may lose the exact wording of an exception.</p><p>In practice</p><p>OpenAI documents compaction for long-running work in its Responses API. It is not durable memory or a guarantee of perfect recall.</p><p>What to check</p><p>After compaction, rerun tasks that depend on old decisions, exceptions, and exact quotes.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식.</p><p>An example</p><p>Replace a long handoff transcript with the decisions, open questions, and constraints. The agent saves space but may lose the exact wording of an exception.</p><p>In practice</p><p>OpenAI documents compaction for long-running work in its Responses API. It is not durable memory or a guarantee of perfect recall.</p><p>What to check</p><p>After compaction, rerun tasks that depend on old decisions, exceptions, and exact quotes.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

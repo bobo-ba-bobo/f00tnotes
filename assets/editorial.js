@@ -9,11 +9,20 @@
     document.body.prepend(skip);
     main.setAttribute('tabindex', '-1');
   }
+  if(document.documentElement.lang==='ko'){
+    const labels={'← Research':'← 리서치','Research':'리서치','Notes':'개념 사전','About':'소개','Startup DB':'기업 데이터','Browse by question ↗':'질문별로 읽기 ↗','Instagram':'인스타그램'}
+    document.querySelectorAll('nav a,footer a,.home-head h2,.hero-eyebrow,.hd-title,.back').forEach(el=>{
+      for(const node of el.childNodes){
+        if(node.nodeType===3 && labels[node.textContent.trim()])node.textContent=labels[node.textContent.trim()]
+      }
+    })
+  }
   var links = document.querySelector('.nav-links');
   if (links && !links.querySelector('a[href="/startupdb"]')) {
     var item = document.createElement('li');
     item.innerHTML = '<a href="/startupdb">Startup DB</a>';
     var instagram = links.querySelector('a[href*="instagram"]');
+    if(document.documentElement.lang==='ko')item.firstChild.textContent='기업 데이터';
     links.insertBefore(item, instagram ? instagram.closest('li') : links.lastElementChild);
   }
   document.querySelectorAll('.nav-links a').forEach(function (a) {

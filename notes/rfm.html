@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT." />
+  <meta name="description" content="말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Robot Foundation Model (RFM) - f00tnotes¹" />
-  <meta property="og:description" content="A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT." />
+  <meta property="og:title" content="Robot Foundation Model (RFM) · f00tnotes¹" />
+  <meta property="og:description" content="말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/rfm" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/rfm.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/rfm.png" />
-  <meta name="twitter:title" content="Robot Foundation Model (RFM) - f00tnotes¹" />
-  <meta name="twitter:description" content="A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT." />
-  <title>Robot Foundation Model (RFM) - f00tnotes¹</title>
+  <meta name="twitter:title" content="Robot Foundation Model (RFM) · f00tnotes¹" />
+  <meta name="twitter:description" content="말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다." />
+  <title>Robot Foundation Model (RFM) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/rfm" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Robot Foundation Model (RFM)","description":"A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT.","url":"https://www.f00tnotes1.com/notes/rfm","image":"https://www.f00tnotes1.com/assets/share/rfm.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Robot Foundation Model (RFM)","description":"말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다.","url":"https://www.f00tnotes1.com/notes/rfm","image":"https://www.f00tnotes1.com/assets/share/rfm.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -155,7 +156,7 @@
       <h1 class="g-title" id="g-title">Robot Foundation Model (RFM)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>A general-purpose AI model that takes a spoken command and camera view and outputs a robot’s actions. The robotics answer to GPT.</p><p>A robot foundation model is a single policy model pre-trained on large amounts of vision-language-action data. It takes a natural-language instruction, a camera image, and the robot’s joint state, and outputs how the robot should move. Just as an LLM found general capability in text, an RFM tries to find general capability in robot action.</p><p>The term spread after Covariant unveiled RFM-1 in 2024, and became common as NVIDIA shipped GR00T and Physical Intelligence shipped the π series. The central claim is that one model can drive many tasks and, increasingly, many robot bodies.</p><a href="/research/robots-cant-read-the-internet">Robots Can't Read the Internet</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>말로 내린 지시와 카메라 영상을 받아 로봇이 어떻게 움직일지 내놓는 AI 모델이다. 로봇판 GPT를 노린다.</p><p>RFM은 영상과 언어, 행동 데이터로 미리 학습한 모델 하나다. 자연어 지시와 카메라 영상, 로봇 관절 상태를 받아 움직임을 내놓는다. LLM이 텍스트 하나로 여러 일을 하듯, RFM은 로봇 행동 하나로 여러 작업을 노린다.</p><p>Covariant가 2024년 RFM-1을 공개하면서 이름이 퍼졌다. NVIDIA의 GR00T와 Physical Intelligence의 π 시리즈가 나오며 흔한 말이 됐다. 핵심 주장은 모델 하나가 여러 작업을 맡고, 점점 더 여러 로봇 몸까지 움직인다는 데 있다.</p><a href="/research/robots-cant-read-the-internet">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The model’s short-term memory: the most text it can &quot;see&quot; at one time. When it is full, things get dropped." />
+  <meta name="description" content="모델이 한 번에 볼 수 있는 텍스트 양으로, 꽉 차면 오래된 내용부터 밀려난다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Context Window - f00tnotes¹" />
-  <meta property="og:description" content="The model’s short-term memory: the most text it can &quot;see&quot; at one time. When it is full, things get dropped." />
+  <meta property="og:title" content="컨텍스트 윈도우 · f00tnotes¹" />
+  <meta property="og:description" content="모델이 한 번에 볼 수 있는 텍스트 양으로, 꽉 차면 오래된 내용부터 밀려난다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/context-window" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/context-window.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/context-window.png" />
-  <meta name="twitter:title" content="Context Window - f00tnotes¹" />
-  <meta name="twitter:description" content="The model’s short-term memory: the most text it can &quot;see&quot; at one time. When it is full, things get dropped." />
-  <title>Context Window - f00tnotes¹</title>
+  <meta name="twitter:title" content="컨텍스트 윈도우 · f00tnotes¹" />
+  <meta name="twitter:description" content="모델이 한 번에 볼 수 있는 텍스트 양으로, 꽉 차면 오래된 내용부터 밀려난다." />
+  <title>컨텍스트 윈도우 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/context-window" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Context Window","description":"The model’s short-term memory: the most text it can \"see\" at one time. When it is full, things get dropped.","url":"https://www.f00tnotes1.com/notes/context-window","image":"https://www.f00tnotes1.com/assets/share/context-window.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"컨텍스트 윈도우","description":"모델이 한 번에 볼 수 있는 텍스트 양으로, 꽉 차면 오래된 내용부터 밀려난다.","url":"https://www.f00tnotes1.com/notes/context-window","image":"https://www.f00tnotes1.com/assets/share/context-window.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -152,10 +153,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Context Window</h1>
+      <h1 class="g-title" id="g-title">컨텍스트 윈도우</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>The model’s short-term memory: the most text it can &quot;see&quot; at one time. When it is full, things get dropped.</p><p>A context window is the fixed amount of text, counted in tokens, that a model can consider in a single run. Everything the model knows in that moment, its instructions, the conversation so far, any documents you pasted in, and your actual question, has to fit inside it. When the window fills up, older or less relevant material falls out of view.</p><p>Windows have grown quickly, from a few thousand tokens to hundreds of thousands and, in some models, a million or more. But a bigger window is not the same as perfect recall: models still retrieve information from the middle of a long window less reliably than from the beginning or end. The article points to growing windows as one of the two forces eroding the value of careful context engineering.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델이 한 번에 볼 수 있는 텍스트 양으로, 꽉 차면 오래된 내용부터 밀려난다.</p><p>컨텍스트 윈도우는 모델이 한 번에 살필 수 있는 텍스트 양이다. 단위는 토큰이다. 지시문, 지금까지의 대화, 붙여 넣은 문서, 실제 질문까지 그 순간 알아야 할 내용이 전부 안에 들어가야 한다. 자리가 차면 오래됐거나 덜 중요한 내용이 밖으로 밀린다.</p><p>윈도우는 수천 토큰에서 수십만 토큰으로 커졌고, 일부 모델은 100만 토큰을 넘는다. 그렇다고 다 정확히 기억하지는 못한다. 긴 윈도우 한가운데 있는 정보는 앞뒤보다 놓치기 쉽다. 이 글은 커지는 윈도우를 세심한 컨텍스트 엔지니어링의 가치를 깎는 두 힘 중 하나로 본다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

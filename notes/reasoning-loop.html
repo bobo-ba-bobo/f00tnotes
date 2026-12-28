@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The cycle an agent repeats: think, act, look at the result, think again, until the task is done." />
+  <meta name="description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Reasoning Loop / Agent Loop (ReAct) - f00tnotes¹" />
-  <meta property="og:description" content="The cycle an agent repeats: think, act, look at the result, think again, until the task is done." />
+  <meta property="og:title" content="Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹" />
+  <meta property="og:description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/reasoning-loop" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/reasoning-loop.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/reasoning-loop.png" />
-  <meta name="twitter:title" content="Reasoning Loop / Agent Loop (ReAct) - f00tnotes¹" />
-  <meta name="twitter:description" content="The cycle an agent repeats: think, act, look at the result, think again, until the task is done." />
-  <title>Reasoning Loop / Agent Loop (ReAct) - f00tnotes¹</title>
+  <meta name="twitter:title" content="Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹" />
+  <meta name="twitter:description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
+  <title>Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/reasoning-loop" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Reasoning Loop / Agent Loop (ReAct)","description":"The cycle an agent repeats: think, act, look at the result, think again, until the task is done.","url":"https://www.f00tnotes1.com/notes/reasoning-loop","image":"https://www.f00tnotes1.com/assets/share/reasoning-loop.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Reasoning Loop / Agent Loop (ReAct)","description":"생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다.","url":"https://www.f00tnotes1.com/notes/reasoning-loop","image":"https://www.f00tnotes1.com/assets/share/reasoning-loop.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -155,7 +156,7 @@
       <h1 class="g-title" id="g-title">Reasoning Loop / Agent Loop (ReAct)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>The cycle an agent repeats: think, act, look at the result, think again, until the task is done.</p><p>A reasoning loop, a common version of which is called ReAct (short for &quot;reason and act&quot;), is the repeating cycle at the heart of most agents. The agent reasons about what to do, takes an action such as calling a tool, observes what came back, and feeds that observation into its next round of reasoning. This loop is what turns a one-shot answer into a multi-step task.</p><p>It continues until the goal is reached or the agent gives up. The article notes that an agent whose only advantage is a clever loop is exposed, because the next model release tends to do this kind of orchestration better, for free, for everyone.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다.</p><p>추론 루프는 대부분 에이전트의 심장이다. 흔한 형태인 ReAct는 &quot;reason and act&quot;의 줄임말이다. 에이전트는 할 일을 따지고, 툴을 부르는 식으로 행동하고, 돌아온 결과를 본 뒤 다음 추론에 넣는다. 한 번의 답이 여러 단계 작업으로 바뀌는 이유다.</p><p>목표에 닿거나 포기할 때까지 돈다. 영리한 루프 하나만으로 버티는 에이전트는 위태롭다. 다음 모델이 이런 오케스트레이션을 모두에게 무료로 더 잘 해주는 일이 잦기 때문이다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
