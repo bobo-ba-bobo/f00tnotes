@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
+  <meta name="description" content="로봇 학습에 필요한 데이터는 어디서 올까?" />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Robots Can&#x27;t Read the Internet - f00tnotes¹" />
-  <meta property="og:description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
+  <meta property="og:title" content="로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다 · f00tnotes¹" />
+  <meta property="og:description" content="로봇 학습에 필요한 데이터는 어디서 올까?" />
   <meta property="og:url" content="https://www.f00tnotes1.com/research/robots-cant-read-the-internet" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png" />
-  <meta name="twitter:title" content="Robots Can&#x27;t Read the Internet - f00tnotes¹" />
-  <meta name="twitter:description" content="What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures." />
-  <title>Robots Can&#x27;t Read the Internet - f00tnotes¹</title>
+  <meta name="twitter:title" content="로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다 · f00tnotes¹" />
+  <meta name="twitter:description" content="로봇 학습에 필요한 데이터는 어디서 올까?" />
+  <title>로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -158,11 +158,12 @@
   </style>
   <link rel="stylesheet" href="/assets/glossary.css" />
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/research/robots-cant-read-the-internet" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data","description":"What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures.","url":"https://www.f00tnotes1.com/research/robots-cant-read-the-internet","image":"https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png","inLanguage":"en","headline":"Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data","datePublished":"2026-06-29T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다","description":"로봇 학습에 필요한 데이터는 어디서 올까?","url":"https://www.f00tnotes1.com/research/robots-cant-read-the-internet","image":"https://www.f00tnotes1.com/assets/share/robots-cant-read-the-internet.png","inLanguage":"ko","headline":"로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다","datePublished":"2026-06-29T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
 </head>
 <body>
 
@@ -184,7 +185,7 @@
     <header class="art-header">
       <div class="art-head-text">
         <div class="art-eyebrow" id="art-cat">RESEARCH</div>
-        <h1 class="art-title" id="art-title">Robots Can't Read the Internet: Why the Robot Foundation Model Wars Will Be Won on Data</h1>
+        <h1 class="art-title" id="art-title">로봇은 인터넷을 읽지 못한다: 로봇 파운데이션 모델 승부는 데이터에서 갈린다</h1>
         <p class="art-lede" id="art-lede"></p>
         <div class="art-tags" id="art-tags"></div>
       </div>
@@ -212,61 +213,61 @@
         </div>
         <div class="art-body" id="art-body"><!-- prerender --><h2>Rundown</h2>
 <ul>
-<li>Every Robot Wakes Up Data-Starved</li>
-<li>The Three Camps, and Where the Money Is Flowing</li>
-<li>The Model Is Already Commoditizing</li>
-<li>Hardware Burns, It Does Not Own</li>
-<li>The Data Problem</li>
-<li>Can robot data have a foundry?</li>
-<li>Where Korea Should Bet</li>
+<li>데이터 없이 시작하는 로봇</li>
+<li>시장은 세 갈래로 나뉜다, 돈은 어디로 몰리나</li>
+<li>모델은 이미 누구나 사 쓸 수 있다</li>
+<li>하드웨어는 자산이 아니라 돈 먹는 하마다</li>
+<li>진짜 문제는 데이터다</li>
+<li>로봇 데이터에도 파운드리가 가능할까?</li>
+<li>한국은 어디에 걸어야 하나</li>
 </ul>
 <hr>
-<h2>Every Robot Wakes Up Data-Starved</h2>
-<p>LLMs were born on top of a vast pre-existing training set: the internet. Text had been accumulating in digital form for decades, and the model simply ate it. Robots have no such luck. The action data for a robot picking up an object, seating a cable, or cleaning an unfamiliar kitchen barely exists online. Someone has to create it, one teleoperated demonstration at a time.</p>
-<p>Open X-Embodiment brought together data from 22 robots. A token and a robot trajectory have different units. Comparing their raw counts tells us little about what a model learns. A useful measure is how many distinct failures the dataset covers on the target hardware.</p>
-<p>The industry&#39;s standard answer is that as models get better, data efficiency improves and the problem resolves itself. This piece argues the reverse. The model is the commodity. The data is the moat. And the ratio of attention flowing to each of them right now is the single most mispriced thing in the RFM stack.</p>
+<h2>데이터 없이 시작하는 로봇</h2>
+<p>LLM은 이미 쌓여 있던 데이터 위에서 나왔다. 인터넷이다. 텍스트는 수십 년 동안 디지털로 쌓였고, 모델은 그대로 학습하면 됐다. 로봇은 사정이 다르다. 물건을 집고, 케이블을 끼우고, 처음 보는 부엌을 청소하는 행동 데이터는 인터넷에 거의 없다. 누군가 로봇을 직접 조종하면서 한 번씩 시연해 만들어야 한다.</p>
+<p>Open X-Embodiment는 로봇 22종의 데이터를 모았다. 토큰 수와 로봇 궤적 수는 단위가 다르다. 실제 장비에서 어떤 실패를 얼마나 다양하게 포착했는지가 더 유용한 기준이다.</p>
+<p>업계에서는 늘 같은 답이 나온다. 모델이 좋아지면 데이터 효율도 오르니 문제는 저절로 풀린다는 얘기다. 이 글은 정반대로 본다. 모델은 누구나 사 쓸 수 있게 된다. 데이터가 해자다. 그런데 지금 관심은 거꾸로 쏠려 있다. 이 관심의 쏠림이야말로 RFM에서 가장 크게 잘못 매겨진 가격이다.</p>
 <hr>
-<h2>The Three Camps, and Where the Money Is Flowing</h2>
-<p>I divide the market by what a buyer pays for. A policy developer sells a capability, an integrated manufacturer delivers a working machine, and a data supplier records demonstrations and failures. One company can operate in several layers.</p>
-<pre><code>Raw demo data -&gt; [data infra] -&gt; [model] -&gt; [hardware] -&gt; real-world action
-                   Data          PI/Skild   Figure/1X
-                 (mid capital eff) (compute-bound) (CapEx explodes)
+<h2>시장은 세 갈래로 나뉜다, 돈은 어디로 몰리나</h2>
+<p>로봇 행동 모델, 완성 장비, 시연과 실패 데이터라는 세 가지 구매 대상에 따라 시장을 나눴다. 한 회사가 여러 영역을 맡기도 한다.</p>
+<pre><code>원본 시연 데이터 -&gt; [데이터 인프라] -&gt; [모델] -&gt; [하드웨어] -&gt; 실제 현장 행동
+                       Data           PI/Skild     Figure/1X
+                    (돈이 덜 든다)  (컴퓨트 비용에 묶인다)  (CapEx가 크다)
 </code></pre>
-<p>Figure announced more than $1 billion in Series C commitments at a $39 billion post-money valuation. That price captures investor expectations. How much of that value depends on hardware, and how much depends on learning from machines already at work?</p>
-<p>These are precisely the two layers most exposed to commoditization. The model layer is becoming something everyone can buy at the same quality, and the hardware layer only burns capital without preventing copying. The industry is sprinting toward the parts of the stack that are about to stop being defensible.</p>
+<p>Figure는 시리즈 C 투자 약정액 10억 달러 이상과 투자 후 기업가치 390억 달러를 발표했다. 이 기대 중 얼마가 장비 자체에서, 얼마가 현장 학습에서 올까?</p>
+<p>그런데 돈이 몰리는 두 곳이 가장 먼저 차별화가 사라지는 곳이다. 모델은 누구나 비슷한 수준으로 사 쓸 수 있게 바뀌고 있다. 하드웨어는 돈만 먹을 뿐, 남이 따라 만드는 걸 막지 못한다. 업계는 곧 누구나 따라잡을 수 있게 될 곳을 향해 달려가고 있다.</p>
 <hr>
-<h2>The Model Is Already Commoditizing</h2>
-<p>The model layer is the one people point to when they say &quot;the robot AI.&quot; It is also the layer standardizing fastest.</p>
-<p>Physical Intelligence reports that π0.5 completed tasks in homes outside its training set. That shows transfer under the conditions of the study. It leaves open how often a deployment needs human intervention.</p>
-<p>Shared datasets such as Open X-Embodiment give more teams a starting point. I expect that to make a generic demonstration less valuable over time.</p>
-<p>This is the textbook shape of commoditization: a capability that was scarce and bespoke becomes abundant and standardized. Just as reasoning did in LLMs, the generalization ability of a robot policy is becoming table stakes. A startup whose only edge is model capability is building on a layer that the next foundation model release will partly absorb, for free, for everyone. Worse, model-only companies are compute-bound and capital-inefficient. Expensive to run, impossible to own. The worst combination in the stack.</p>
+<h2>모델은 이미 누구나 사 쓸 수 있다</h2>
+<p>사람들이 &quot;로봇 AI&quot;라고 부르는 실체는 대개 모델이다. 동시에 가장 빨리 비슷해지는 것도 모델이다.</p>
+<p>Physical Intelligence는 π0.5가 학습에 쓰지 않은 집에서 과제를 수행했다고 보고했다. 실제 배치 시 사람의 개입 빈도는 별도로 따져야 한다.</p>
+<p>Open X-Embodiment 같은 공동 데이터셋이 확산되면 범용 시연의 희소성은 떨어질 수 있다.</p>
+<p>귀하던 성능이 흔해지고, 회사마다 다르던 성능이 비슷해진다. LLM에서 추론 능력이 그랬듯, 처음 보는 상황에서도 로봇이 알아서 움직이는 능력도 곧 기본이 된다. 모델 실력 하나만 믿는 스타트업은 위험하다. 다음 파운데이션 모델이 나오면 그 강점 일부를 무료로, 모두에게 나눠준다. 설상가상 모델만 만드는 회사는 컴퓨트 비용에 묶인다. 돌리는 비용은 비싼데 소유할 수는 없다. 가장 나쁜 조합이다.</p>
 <hr>
-<h2>Hardware Burns, It Does Not Own</h2>
-<p>Vertical integration is dangerous in a different way. Software at least has low marginal cost; hardware burns the capital itself.</p>
-<p>Figure reports more than 1,250 hours of runtime and over 90,000 parts loaded at BMW. Those are production figures from the supplier. They say little about the cost per part without downtime, staffing and maintenance costs.</p>
-<p>The next question is whether each shift makes the next deployment cheaper. A manufacturer that cannot reuse the data may have to pay for the same lesson at every new plant.</p>
-<p>If the model is commoditizing and the hardware just burns capital, a question remains. What is the one thing the model, however good it gets, structurally cannot absorb?</p>
+<h2>하드웨어는 자산이 아니라 돈 먹는 하마다</h2>
+<p>수직통합은 또 다른 방식으로 위험하다. 소프트웨어는 한계비용이라도 낮다. 하드웨어는 자본 자체를 태운다.</p>
+<p>Figure에 따르면 BMW에서 가동 시간은 1,250시간, 부품 적재량은 9만 개를 넘었다. 공급사 발표 수치다. 가동 중단 시간과 인건비, 유지비가 있어야 부품당 비용을 계산할 수 있다.</p>
+<p>한 교대조의 경험이 다음 배치 비용을 낮추는지가 관건이다. 데이터를 재사용할 수 없다면 공장마다 같은 비용을 치르게 된다.</p>
+<p>모델은 누구나 사 쓸 수 있게 되고 하드웨어는 돈만 먹는다면 질문이 하나 남는다. 모델이 아무리 좋아져도 끝내 대신할 수 없는 단 하나는 뭔가.</p>
 <hr>
-<h2>The Data Problem</h2>
-<p>It cannot absorb your data. More precisely, it cannot absorb the record of what your specific robot learned handling your specific parts on your specific factory floor over months. That is data, and it has a property no other layer has: it compounds.</p>
-<p>Every other layer is roughly as good on day one as on day five hundred. A model&#39;s generalization does not get smarter for having run a year. Hardware only wears down with use. But a data asset is unconditionally more valuable on day five hundred than on day one, because it now holds five hundred days of demonstrations, failures and corrections, edge cases, and domain specifics that no competitor can copy. Data is the only layer where time is an asset instead of a liability.</p>
-<p>The kinds of physical data matter, too. Teleoperated demonstrations are the most expensive and accurate, made by hand. Simulation data is cheap and mass-produced but has to cross the Sim2Real gap before it is usable. Field-operation logs are the data a deployed robot generates by itself every day, owned by that company alone. The genuinely hard, still-unsolved problem is how to collect, clean, and fuse these three inside one model. Dumping demonstration video into a vector store does not solve it. You have to decide what to keep as a demonstration and what to discard, how to bridge the distribution gap between simulation and reality, and how to retrain a new task in minutes rather than days. This is real infrastructure, and it is badly under-built relative to its importance, precisely because the field&#39;s attention is pointed at the layers that demo well.</p>
-<p>Consider a gripper that drops a wet part. A video shows the drop. A synchronized record of force, angle and the operator’s correction can show what to change.</p>
-<p>That distinction is the starting point for a data supplier.</p>
+<h2>진짜 문제는 데이터다</h2>
+<p>답은 내 데이터다. 정확히 말하면, 내 로봇이 내 공장에서 내 부품을 몇 달 동안 다루며 쌓은 기록이다. 모델은 이 기록을 대신 만들어낼 수 없다. 데이터에는 다른 곳에 없는 성질이 있다. 쌓일수록 강해진다.</p>
+<p>모델과 하드웨어는 첫날이나 500일째나 비슷하다. 모델은 1년 돌렸다고 처음 보는 상황에 더 잘 대응하게 되지 않는다. 하드웨어는 쓸수록 닳는다. 데이터는 다르다. 500일째 데이터가 첫날 데이터보다 무조건 값지다. 500일치 시연과 실패, 고친 기록, 드문 예외 상황, 현장에서만 아는 사정이 안에 들어 있기 때문이다. 경쟁자는 이걸 베낄 수 없다. 시간이 부채가 아니라 자산이 되는 건 데이터뿐이다.</p>
+<p>물리 데이터라고 다 같지도 않다. 텔레오퍼레이션 시연은 사람이 직접 만든다. 가장 비싸고 가장 정확하다. 시뮬레이션 데이터는 싸게 대량으로 만들 수 있지만 Sim2Real 차이를 넘어야 쓸 수 있다. 현장 운영 로그는 배치된 로봇이 매일 스스로 만든다. 그 회사만 갖는다. 진짜 어렵고 아직 풀리지 않은 문제는 이 세 가지를 모으고, 다듬고, 한 모델에 함께 학습시키는 일이다. 시연 영상을 벡터 DB에 쏟아붓는다고 끝나지 않는다. 무엇을 시연으로 남기고 무엇을 버릴지 정해야 한다. 시뮬레이션과 실제 데이터 사이 차이를 메워야 한다. 새 작업이 들어오면 며칠이 아니라 몇 분 안에 다시 학습되게 만들어야 한다. 제대로 된 인프라가 필요한 일이다. 그런데 중요도에 비해 한참 덜 만들어져 있다. 업계 관심이 데모 잘 나오는 곳에만 쏠려 있기 때문이다.</p>
+<p>젖은 부품을 놓친 집게를 생각해 보자. 영상에는 낙하가 보인다. 힘과 각도, 작업자의 교정 기록을 동기화하면 무엇을 바꿀지도 보인다.</p>
+<p>이 차이가 데이터 공급 사업의 출발점이다.</p>
 <hr>
-<h2>Can robot data have a foundry?</h2>
-<p>TechCrunch reported in May 2026 that Samsung Venture Investment led a $27 million seed round in Config. Its stated goal was to scale collection in Seoul and Vietnam to one million hours. That was a target, not a reported dataset size. The foundry analogy raises a question of trust. The factory has to trust the supplier with sensitive production details.</p>
-<p>Start with the contract. Who owns the raw logs? Can a correction learned on one line be used on another? Who pays to label an unusual failure?</p>
-<p>If each buyer requires complete isolation, the supplier sells hours of collection. If buyers permit reuse of anonymized patterns, the supplier could build an asset that gets more valuable with each shift.</p>
-<p>I would look for evidence that the next customer reaches production faster.</p>
+<h2>로봇 데이터에도 파운드리가 가능할까?</h2>
+<p>테크크런치에 따르면 삼성벤처투자가 Config의 2,700만 달러 시드 투자를 주도했다. 서울과 베트남에서 수집할 100만 시간은 당시 달성한 실적이 아닌 목표치다. 반도체 파운드리처럼 고객사의 생산 기밀을 지켜야 한다.</p>
+<p>먼저 계약을 본다. 원본 로그는 누구 소유인가? 한 라인의 교정 사례를 다른 곳에 쓸 수 있는가? 드문 실패의 라벨링 비용은 누가 내는가?</p>
+<p>고객마다 완전 격리를 요구하면 공급사는 수집 시간을 판다. 익명화한 패턴의 재사용이 허용되면 교대조마다 가치가 쌓일 수 있다.</p>
+<p>다음 고객의 양산까지 걸린 시간이 줄었는지 확인하고 싶다.</p>
 <hr>
-<h2>Where Korea Should Bet</h2>
-<p>If the thesis holds, a few things follow, and most of them cut against where attention is currently pointed.</p>
-<p>For builders: stop trying to win on the layers the foundation labs will own. A better-walking robot and a smarter general policy are depreciating assets. On that layer, the next model release is your competitor, and it ships for free. Put the engineering into the layer that compounds. An application layer built on data collected and labeled from Korean manufacturing floors (semiconductor back-end, displays, batteries), fine-tuning a model from RLWRLD or Physical Intelligence on top. Sim2real bridge tooling that connects simulation to real data. Teleoperation and data-collection SaaS for robot OEMs. This is where capital efficiency is good and the barrier to entry accrues as data.</p>
-<p>For investors: discount the model-layer and hardware-layer pitches and underwrite the compounding. The sharpest question to ask any RFM company is this: when the underlying model doubles in capability and halves in price next year, does that make you stronger or does it erase your edge? A company whose edge is model capability gets eroded by that release. A company accumulating proprietary data gets a free upgrade laid on top of a moat the upgrade cannot touch. The first kind rents its advantage from a lab. The second owns what the lab will never have: the compounding record of one specific floor.</p>
-<p>The model layer is where the magic appears to happen, and that is exactly why it is commoditizing. The hardware layer is where the demos dazzle, and that is exactly why it burns capital. The data layer is unglamorous, under-funded, and technically unfinished. And it is the only layer in the stack where time is on your side. Foundation models will keep getting smarter, cheaper, and more alike. The one thing they will never do is remember your factory for you. That is the layer left standing, and almost no one is building it as if the company&#39;s life depended on it. The ones who do are the ones still here after the model beneath them becomes a commodity.</p>
-<h2>Sources and scope</h2>
-<p>These sources document the technical examples and company disclosures. The investment conclusions are my own. Prices can change.</p>
+<h2>한국은 어디에 걸어야 하나</h2>
+<p>이 주장이 맞다면 결론은 몇 가지로 이어진다. 대부분 지금 관심이 쏠린 방향과 반대다.</p>
+<p>빌더라면 파운데이션 랩이 차지할 영역에서 이기려 들지 말아야 한다. 더 잘 걷는 로봇, 더 똑똑한 모델은 시간이 갈수록 가치가 떨어지는 자산이다. 그 영역에서는 다음 모델 출시가 경쟁자다. 게다가 무료로 나온다. 엔지니어링은 쌓일수록 강해지는 곳에 넣어야 한다. 한국 제조 현장(반도체 후공정, 디스플레이, 배터리)에서 데이터를 모으고 라벨링한 뒤, RLWRLD나 Physical Intelligence 모델을 그 위에 fine-tuning하는 애플리케이션이 그 예다. 시뮬레이션과 실제 데이터를 잇는 Sim2Real 도구도 있다. 로봇 OEM을 위한 텔레오퍼레이션·데이터 수집 SaaS도 있다. 돈이 덜 들고, 진입 장벽이 데이터로 쌓이는 자리다.</p>
+<p>투자자라면 모델과 하드웨어 피치에 할인을 적용하고, 쌓일수록 강해지는지를 봐야 한다. RFM 회사에 던질 가장 날카로운 질문은 이거다. 내년에 기반 모델 성능이 두 배가 되고 가격이 반으로 떨어지면, 회사는 강해지는가, 강점이 사라지는가. 강점이 모델 실력인 회사는 그 출시로 깎인다. 독자 데이터를 쌓는 회사는 해자를 그대로 둔 채 무료 업그레이드를 얹는다. 전자는 강점을 랩에서 빌려 쓴다. 후자는 랩이 영원히 갖지 못할 자산을 갖는다. 특정 현장에서 쌓일수록 강해지는 기록이다.</p>
+<p>모델은 마법이 일어나는 것처럼 보인다. 그래서 누구나 사 쓸 수 있게 된다. 하드웨어는 데모가 화려하다. 그래서 돈을 태운다. 데이터는 화려하지 않다. 돈도 덜 들어왔다. 기술적으로도 미완성이다. 그런데 시간이 내 편인 건 데이터뿐이다. 파운데이션 모델은 계속 똑똑해지고, 싸지고, 서로 비슷해진다. 끝내 하지 못하는 일이 하나 있다. 내 공장을 나 대신 기억하는 일이다. 마지막까지 남는 건 데이터다. 그런데 거의 아무도 회사 운명이 걸린 것처럼 데이터를 쌓지 않는다. 그렇게 쌓는 회사가 남는다. 모델 성능이 흔해진 뒤에도 살아남는 회사는 그런 회사다.</p>
+<h2>출처와 해석 범위</h2>
+<p>아래 자료는 기술 및 기업 사례의 근거다. 투자 판단은 필자의 해석이다.</p>
 <ul>
 <li><a href="https://arxiv.org/abs/2310.08864">Open X-Embodiment • Data across 22 robots</a></li>
 <li><a href="https://www.pi.website/blog/pi05">Physical Intelligence • π0.5 in unfamiliar homes</a></li>

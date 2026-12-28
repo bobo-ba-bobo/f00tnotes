@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options." />
+  <meta name="description" content="추론을 여러 갈래로 펼쳐 보고 가장 유망한 길을 남기는 방식으로, 체스 선수가 수를 따지는 모습과 닮았다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Tree-of-Thought - f00tnotes¹" />
-  <meta property="og:description" content="Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options." />
+  <meta property="og:title" content="Tree-of-Thought · f00tnotes¹" />
+  <meta property="og:description" content="추론을 여러 갈래로 펼쳐 보고 가장 유망한 길을 남기는 방식으로, 체스 선수가 수를 따지는 모습과 닮았다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/tree-of-thought" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/tree-of-thought.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/tree-of-thought.png" />
-  <meta name="twitter:title" content="Tree-of-Thought - f00tnotes¹" />
-  <meta name="twitter:description" content="Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options." />
-  <title>Tree-of-Thought - f00tnotes¹</title>
+  <meta name="twitter:title" content="Tree-of-Thought · f00tnotes¹" />
+  <meta name="twitter:description" content="추론을 여러 갈래로 펼쳐 보고 가장 유망한 길을 남기는 방식으로, 체스 선수가 수를 따지는 모습과 닮았다." />
+  <title>Tree-of-Thought · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/tree-of-thought" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tree-of-Thought","description":"Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options.","url":"https://www.f00tnotes1.com/notes/tree-of-thought","image":"https://www.f00tnotes1.com/assets/share/tree-of-thought.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tree-of-Thought","description":"추론을 여러 갈래로 펼쳐 보고 가장 유망한 길을 남기는 방식으로, 체스 선수가 수를 따지는 모습과 닮았다.","url":"https://www.f00tnotes1.com/notes/tree-of-thought","image":"https://www.f00tnotes1.com/assets/share/tree-of-thought.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -155,7 +156,7 @@
       <h1 class="g-title" id="g-title">Tree-of-Thought</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>Exploring several lines of reasoning at once and keeping the most promising, like a chess player weighing options.</p><p>Tree-of-thought lets the model branch into multiple possible lines of reasoning, evaluate them, and pursue the most promising rather than committing to the first idea it has. It suits hard planning and creative problems, where the first approach is often not the best one.</p><p>It is the most expensive of the common reasoning techniques because it explores many branches before settling. In the article it stands in for the elaborate reasoning scaffolds that applications used to construct and that the labs are now subsuming.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>추론을 여러 갈래로 펼쳐 보고 가장 유망한 길을 남기는 방식으로, 체스 선수가 수를 따지는 모습과 닮았다.</p><p>Tree-of-thought는 처음 떠오른 생각에 매달리지 않는다. 가능한 추론을 여러 갈래로 펼치고 평가한 뒤 가장 유망한 길을 따라간다. 첫 접근이 최선이 아닌 어려운 계획 문제와 창의적인 문제에 잘 맞는다.</p><p>갈래를 여럿 탐색한 뒤에야 정하니 흔한 추론 기법 중 가장 비싸다. 예전에 앱이 짜던 복잡한 추론 방식을 대표한다. 지금은 랩이 그 일을 모델 안으로 가져가고 있다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

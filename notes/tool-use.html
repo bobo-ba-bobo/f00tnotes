@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Letting the model actually do things (search, run code, send email) by calling outside functions." />
+  <meta name="description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Tool Use / Tool Calling - f00tnotes¹" />
-  <meta property="og:description" content="Letting the model actually do things (search, run code, send email) by calling outside functions." />
+  <meta property="og:title" content="Tool Use / Tool Calling · f00tnotes¹" />
+  <meta property="og:description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/tool-use" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/tool-use.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/tool-use.png" />
-  <meta name="twitter:title" content="Tool Use / Tool Calling - f00tnotes¹" />
-  <meta name="twitter:description" content="Letting the model actually do things (search, run code, send email) by calling outside functions." />
-  <title>Tool Use / Tool Calling - f00tnotes¹</title>
+  <meta name="twitter:title" content="Tool Use / Tool Calling · f00tnotes¹" />
+  <meta name="twitter:description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
+  <title>Tool Use / Tool Calling · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/tool-use" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tool Use / Tool Calling","description":"Letting the model actually do things (search, run code, send email) by calling outside functions.","url":"https://www.f00tnotes1.com/notes/tool-use","image":"https://www.f00tnotes1.com/assets/share/tool-use.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tool Use / Tool Calling","description":"검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다.","url":"https://www.f00tnotes1.com/notes/tool-use","image":"https://www.f00tnotes1.com/assets/share/tool-use.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -155,7 +156,7 @@
       <h1 class="g-title" id="g-title">Tool Use / Tool Calling</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>Letting the model actually do things (search, run code, send email) by calling outside functions.</p><p>On its own, a model can only produce text. Tool use lets it request real actions: the model outputs a structured call like &quot;search the web for X&quot; or &quot;write this file&quot;, a surrounding system actually performs that action, and the result is handed back into the model’s context. This is how an agent reads files, queries databases, or sends messages.</p><p>The key point is that the tools, not the model, are what touch the real world. The model decides what to do; the runtime does it. This division is what makes an agent useful and also what the security layer has to govern carefully.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다.</p><p>모델 혼자서는 텍스트만 만든다. 툴을 쓰면 실제 행동을 요청할 수 있다. 모델이 &quot;웹에서 X를 검색하라&quot;거나 &quot;이 파일을 쓰라&quot;는 구조화된 호출을 내놓으면 주변 시스템이 실행하고 결과를 컨텍스트에 돌려준다. 에이전트가 파일을 읽고 데이터베이스를 조회하고 메시지를 보내는 방식이다.</p><p>현실에 닿는 쪽은 모델이 아니라 툴이다. 모델은 할 일을 정하고 런타임이 실행한다. 이렇게 나눠야 에이전트가 쓸모 있어진다. 보안 쪽에서 꼼꼼히 막아야 할 지점도 여기서 생긴다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

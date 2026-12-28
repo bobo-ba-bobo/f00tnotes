@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A search engine for meaning instead of exact keywords." />
+  <meta name="description" content="정확한 단어가 아니라 뜻이 비슷한 자료를 찾아 주는 검색 엔진이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Vector Database - f00tnotes¹" />
-  <meta property="og:description" content="A search engine for meaning instead of exact keywords." />
+  <meta property="og:title" content="벡터 데이터베이스 · f00tnotes¹" />
+  <meta property="og:description" content="정확한 단어가 아니라 뜻이 비슷한 자료를 찾아 주는 검색 엔진이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/vector-database" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/vector-database.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/vector-database.png" />
-  <meta name="twitter:title" content="Vector Database - f00tnotes¹" />
-  <meta name="twitter:description" content="A search engine for meaning instead of exact keywords." />
-  <title>Vector Database - f00tnotes¹</title>
+  <meta name="twitter:title" content="벡터 데이터베이스 · f00tnotes¹" />
+  <meta name="twitter:description" content="정확한 단어가 아니라 뜻이 비슷한 자료를 찾아 주는 검색 엔진이다." />
+  <title>벡터 데이터베이스 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/vector-database" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Vector Database","description":"A search engine for meaning instead of exact keywords.","url":"https://www.f00tnotes1.com/notes/vector-database","image":"https://www.f00tnotes1.com/assets/share/vector-database.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"벡터 데이터베이스","description":"정확한 단어가 아니라 뜻이 비슷한 자료를 찾아 주는 검색 엔진이다.","url":"https://www.f00tnotes1.com/notes/vector-database","image":"https://www.f00tnotes1.com/assets/share/vector-database.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -152,10 +153,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Vector Database</h1>
+      <h1 class="g-title" id="g-title">벡터 데이터베이스</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>A search engine for meaning instead of exact keywords.</p><p>A vector database stores text (and images, audio, and more) as lists of numbers called embeddings that capture meaning. To search, it returns the stored items whose meaning is closest to your query, even when they share no exact words. This is how an agent pulls &quot;the few relevant past notes&quot; out of an enormous pile.</p><p>It is the standard storage engine behind AI memory and document retrieval, and the article’s point is that treating it as a checkbox (&quot;we’ll add a vector database&quot;) badly understates the real problem. Storing vectors is easy; deciding what is worth storing, what to forget, and how to retrieve the right three items out of a million is the hard, unsolved part.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>정확한 단어가 아니라 뜻이 비슷한 자료를 찾아 주는 검색 엔진이다.</p><p>벡터 데이터베이스는 텍스트와 이미지, 오디오를 임베딩이라는 숫자 목록으로 저장한다. 숫자에 뜻이 담긴다. 검색하면 단어가 똑같지 않아도 뜻이 가장 가까운 자료를 돌려준다. 에이전트가 거대한 더미에서 관련 메모 몇 개를 꺼내는 방식이다.</p><p>AI 메모리와 문서 검색에서는 표준 저장 엔진이다. 문제는 벡터 데이터베이스 하나 붙이면 끝난다고 보는 태도다. 저장 자체는 쉽다. 무엇을 남기고 무엇을 잊을지, 100만 개 중 딱 맞는 세 개를 어떻게 꺼낼지가 어렵고 아직 풀리지 않았다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

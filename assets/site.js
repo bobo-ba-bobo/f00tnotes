@@ -26,7 +26,11 @@
       return all
         .filter(function (p) { return p.status === 'published'; })
         .sort(function (a, b) { return new Date(a.createdAt) - new Date(b.createdAt); })
-        .map(function (p, i) { p.no = String(i + 1).padStart(3, '0'); return p; });
+        .map(function (p, i) { if(document.documentElement.lang==='ko'){
+            p.title=p.title_ko||p.title; p.hook=p.subtitle_ko||p.hook; p.subtitle=p.subtitle_ko||p.subtitle
+            p.readingTime=(p.readingTime||'').replace(' min read','분')
+          }
+          p.no = String(i + 1).padStart(3, '0'); return p; });
     });
   }
 
@@ -60,7 +64,7 @@
                     : p.subtitle ? '<p class="card-summary">' + esc(p.subtitle) + '</p>' : '') +
             ((p.readingTime || (p.takeaways && p.takeaways.length))
               ? '<p class="card-readmeta">' + esc([p.readingTime,
-                  (p.takeaways && p.takeaways.length) ? p.takeaways.length + ' key takeaways' : '']
+                  (p.takeaways && p.takeaways.length) ? p.takeaways.length + (document.documentElement.lang==='ko'?'개 핵심 요점':' key takeaways') : '']
                   .filter(Boolean).join(' · ')) + '</p>' : '') +
             '<div class="card-footer">' +
               '<div class="card-tags">' +

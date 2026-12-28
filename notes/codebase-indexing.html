@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Pre-scanning all of a project’s code so an AI tool can instantly find the parts that matter." />
+  <meta name="description" content="프로젝트 코드를 미리 훑어 색인을 만들어 AI 도구가 필요한 부분을 바로 찾게 하는 작업이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Codebase Indexing - f00tnotes¹" />
-  <meta property="og:description" content="Pre-scanning all of a project’s code so an AI tool can instantly find the parts that matter." />
+  <meta property="og:title" content="코드베이스 인덱싱 · f00tnotes¹" />
+  <meta property="og:description" content="프로젝트 코드를 미리 훑어 색인을 만들어 AI 도구가 필요한 부분을 바로 찾게 하는 작업이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/codebase-indexing" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/codebase-indexing.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/codebase-indexing.png" />
-  <meta name="twitter:title" content="Codebase Indexing - f00tnotes¹" />
-  <meta name="twitter:description" content="Pre-scanning all of a project’s code so an AI tool can instantly find the parts that matter." />
-  <title>Codebase Indexing - f00tnotes¹</title>
+  <meta name="twitter:title" content="코드베이스 인덱싱 · f00tnotes¹" />
+  <meta name="twitter:description" content="프로젝트 코드를 미리 훑어 색인을 만들어 AI 도구가 필요한 부분을 바로 찾게 하는 작업이다." />
+  <title>코드베이스 인덱싱 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/codebase-indexing" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Codebase Indexing","description":"Pre-scanning all of a project’s code so an AI tool can instantly find the parts that matter.","url":"https://www.f00tnotes1.com/notes/codebase-indexing","image":"https://www.f00tnotes1.com/assets/share/codebase-indexing.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"코드베이스 인덱싱","description":"프로젝트 코드를 미리 훑어 색인을 만들어 AI 도구가 필요한 부분을 바로 찾게 하는 작업이다.","url":"https://www.f00tnotes1.com/notes/codebase-indexing","image":"https://www.f00tnotes1.com/assets/share/codebase-indexing.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -152,10 +153,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Codebase Indexing</h1>
+      <h1 class="g-title" id="g-title">코드베이스 인덱싱</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>Pre-scanning all of a project’s code so an AI tool can instantly find the parts that matter.</p><p>Codebase indexing is when a coding assistant reads through an entire project ahead of time and builds a searchable map, usually using embeddings, of what each part of the code does and where it lives. Then, when you ask a question, it can jump straight to the few relevant files instead of rereading everything.</p><p>The article points to this index as the real, hard-to-copy asset behind AI coding tools like Cursor. A rival can use a better model, but it cannot instantly reproduce months of a specific team’s indexed code and accumulated conventions. That index is memory, and it is the moat.</p><a href="/research/the-forgetting-problem">The Forgetting Problem</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>프로젝트 코드를 미리 훑어 색인을 만들어 AI 도구가 필요한 부분을 바로 찾게 하는 작업이다.</p><p>코드베이스 인덱싱에서는 코딩 어시스턴트가 프로젝트 전체를 미리 읽는다. 보통 임베딩을 써서 각 코드가 무슨 일을 하고 어디 있는지 검색 가능한 지도로 만든다. 질문이 들어오면 전부 다시 읽지 않고 관련 파일 몇 개로 바로 간다.</p><p>이 글은 이 인덱스를 Cursor 같은 AI 코딩 도구의 베끼기 어려운 자산으로 본다. 경쟁자는 더 좋은 모델을 쓸 수 있어도 특정 팀이 몇 달간 색인한 코드와 쌓인 관행까지 바로 복제하지 못한다. 인덱스가 곧 메모리이고 해자다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>f00tnotes¹ Research</title>
+    <title>f00tnotes¹ 리서치</title>
     <link>https://www.f00tnotes1.com/research</link>
     <atom:link href="https://www.f00tnotes1.com/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Independent research on technology, business, and the economics behind the headlines. Written by an anonymous VC. Published whenever a piece is finished.</description>
-    <language>en</language>
+    <description>기술과 비즈니스의 숫자를 원문과 사례로 풀어 쓰는 한국어 리서치입니다.</description>
+    <language>ko</language>
     <item>
-      <title>The 90% Margin Is Dead</title>
+      <title>90% 마진의 시대는 끝났다</title>
       <link>https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead</link>
       <guid isPermaLink="true">https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Why AI doesn&#x27;t kill SaaS, it rewrites its economics: inference cost, seat pricing, TAM, and the metric language investors read.</description>
+      <description>AI는 SaaS를 없애기보다 수익 구조를 바꾼다.</description>
     </item>
     <item>
-      <title>The World&#x27;s Top 30 Unicorns</title>
+      <title>세계에서 가장 비싼 비상장 기업 30곳</title>
       <link>https://www.f00tnotes1.com/research/top-30-unicorns</link>
       <guid isPermaLink="true">https://www.f00tnotes1.com/research/top-30-unicorns</guid>
       <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
-      <description>The world&#x27;s 30 most valuable private companies, footnoted: valuations, investors, business models, and how private-market numbers get set.</description>
+      <description>비상장 기업의 몸값은 어떻게 정해질까?</description>
     </item>
     <item>
-      <title>Robots Can&#x27;t Read the Internet</title>
+      <title>로봇은 인터넷을 읽을 수 없다</title>
       <link>https://www.f00tnotes1.com/research/robots-cant-read-the-internet</link>
       <guid isPermaLink="true">https://www.f00tnotes1.com/research/robots-cant-read-the-internet</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
-      <description>What robot demonstrations miss about data ownership, deployment costs and the value of real-world failures.</description>
+      <description>로봇 학습에 필요한 데이터는 어디서 올까?</description>
     </item>
     <item>
-      <title>The Forgetting Problem</title>
+      <title>망각의 문제</title>
       <link>https://www.f00tnotes1.com/research/the-forgetting-problem</link>
       <guid isPermaLink="true">https://www.f00tnotes1.com/research/the-forgetting-problem</guid>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-      <description>Reasoning is becoming a commodity. Memory is the layer that compounds. Why the agent wars will be won on what agents refuse to forget.</description>
+      <description>AI 에이전트의 기억은 어떻게 만들어지는가?</description>
     </item>
   </channel>
 </rss>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers." />
+  <meta name="description" content="로봇 A로 배운 모델을 팔 길이와 손가락 수가 다른 로봇 B에 그대로 옮기기 어려운 문제다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="Embodiment Gap - f00tnotes¹" />
-  <meta property="og:description" content="A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers." />
+  <meta property="og:title" content="Embodiment Gap (로봇 몸이 달라서 생기는 문제) · f00tnotes¹" />
+  <meta property="og:description" content="로봇 A로 배운 모델을 팔 길이와 손가락 수가 다른 로봇 B에 그대로 옮기기 어려운 문제다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/embodiment-gap" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/embodiment-gap.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/embodiment-gap.png" />
-  <meta name="twitter:title" content="Embodiment Gap - f00tnotes¹" />
-  <meta name="twitter:description" content="A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers." />
-  <title>Embodiment Gap - f00tnotes¹</title>
+  <meta name="twitter:title" content="Embodiment Gap (로봇 몸이 달라서 생기는 문제) · f00tnotes¹" />
+  <meta name="twitter:description" content="로봇 A로 배운 모델을 팔 길이와 손가락 수가 다른 로봇 B에 그대로 옮기기 어려운 문제다." />
+  <title>Embodiment Gap (로봇 몸이 달라서 생기는 문제) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -124,12 +124,13 @@
     .g-basics input{accent-color:var(--accent)}
   </style>
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/reading.js"></script>
   <link rel="stylesheet" href="/assets/editorial.css" />
   <link rel="stylesheet" href="/assets/glossary-figures.css" />
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/embodiment-gap" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Embodiment Gap","description":"A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers.","url":"https://www.f00tnotes1.com/notes/embodiment-gap","image":"https://www.f00tnotes1.com/assets/share/embodiment-gap.png","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Embodiment Gap (로봇 몸이 달라서 생기는 문제)","description":"로봇 A로 배운 모델을 팔 길이와 손가락 수가 다른 로봇 B에 그대로 옮기기 어려운 문제다.","url":"https://www.f00tnotes1.com/notes/embodiment-gap","image":"https://www.f00tnotes1.com/assets/share/embodiment-gap.png","inLanguage":"ko"}</script>
 </head>
 <body>
 
@@ -152,10 +153,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">Embodiment Gap</h1>
+      <h1 class="g-title" id="g-title">Embodiment Gap (로봇 몸이 달라서 생기는 문제)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>A model trained on robot A is hard to move onto robot B with a different arm length or number of fingers.</p><p>The embodiment gap is the problem that arises when a model is moved to a robot whose form differs from the one it trained on. Different joint counts, arm lengths, and hand shapes make the same command produce different results. When model companies stress that one policy runs on any body, they are claiming to have crossed this gap.</p><p>It is central to the commoditization argument: if a model truly transfers across bodies, it is by definition tied to no single hardware maker, and its value leaks toward whoever owns the data instead.</p><a href="/research/robots-cant-read-the-internet">Robots Can't Read the Internet</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>로봇 A로 배운 모델을 팔 길이와 손가락 수가 다른 로봇 B에 그대로 옮기기 어려운 문제다.</p><p>Embodiment Gap은 학습한 로봇과 몸이 다른 로봇으로 모델을 옮길 때 생긴다. 관절 수와 팔 길이, 손 모양이 다르면 같은 명령도 다른 결과를 낸다. 모델 회사가 모델 하나로 어떤 몸에서도 돌아간다고 강조하면 이 격차를 넘었다는 주장이다.</p><p>모델이 흔해져 차별화가 안 된다는 주장의 핵심이다. 모델이 여러 로봇 몸으로 정말 옮겨 가면 특정 하드웨어 제조사에 묶이지 않는다. 가치는 데이터를 가진 쪽으로 옮겨 간다.</p><a href="/research/robots-cant-read-the-internet">관련 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>

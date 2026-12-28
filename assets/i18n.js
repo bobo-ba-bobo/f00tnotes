@@ -1,5 +1,5 @@
 /* f00tnotes language toggle (en <-> ko)
- * - reads/writes localStorage, default 'en'
+ * - reads/writes localStorage, default 'ko'
  * - sets <html data-lang> as early as possible (loaded in <head>) to avoid a flash
  * - injects CSS so [data-en]/[data-ko] elements show only in the active language
  * - wires any .lang-toggle button in the nav
@@ -10,8 +10,8 @@
   var KEY = 'f00t-lang';
 
   function get() {
-    try { return localStorage.getItem(KEY) === 'ko' ? 'ko' : 'en'; }
-    catch (e) { return 'en'; }
+    try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'ko'; }
+    catch (e) { return 'ko'; }
   }
   function apply(l) { document.documentElement.lang = l; document.documentElement.setAttribute('data-lang', l); }
   function set(l) {
