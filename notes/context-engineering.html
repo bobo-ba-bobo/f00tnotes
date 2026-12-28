@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다." />
+  <meta name="description" content="모델이 작업을 수행할 때 필요한 지시, 문서, 기억과 도구의 결과를 선별하고 구성하는 일이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="컨텍스트 엔지니어링 · f00tnotes¹" />
-  <meta property="og:description" content="매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다." />
+  <meta property="og:title" content="Context Engineering · f00tnotes¹" />
+  <meta property="og:description" content="모델이 작업을 수행할 때 필요한 지시, 문서, 기억과 도구의 결과를 선별하고 구성하는 일이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/context-engineering" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/context-engineering.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/context-engineering.png" />
-  <meta name="twitter:title" content="컨텍스트 엔지니어링 · f00tnotes¹" />
-  <meta name="twitter:description" content="매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다." />
-  <title>컨텍스트 엔지니어링 · f00tnotes¹</title>
+  <meta name="twitter:title" content="Context Engineering · f00tnotes¹" />
+  <meta name="twitter:description" content="모델이 작업을 수행할 때 필요한 지시, 문서, 기억과 도구의 결과를 선별하고 구성하는 일이다." />
+  <title>Context Engineering · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/context-engineering" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"컨텍스트 엔지니어링","description":"매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다.","url":"https://www.f00tnotes1.com/notes/context-engineering","image":"https://www.f00tnotes1.com/assets/share/context-engineering.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Context Engineering","description":"모델이 작업을 수행할 때 필요한 지시, 문서, 기억과 도구의 결과를 선별하고 구성하는 일이다.","url":"https://www.f00tnotes1.com/notes/context-engineering","image":"https://www.f00tnotes1.com/assets/share/context-engineering.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">컨텍스트 엔지니어링</h1>
+      <h1 class="g-title" id="g-title">Context Engineering</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>매 턴 한정된 윈도우에 무엇을 넣고 뺄지 고르는 일로, 프롬프트 엔지니어링보다 한 단계 넓게 본 개념이다.</p><p>컨텍스트 엔지니어링은 모델을 돌릴 때마다 윈도우에 딱 맞는 재료만 골라 넣는 기술이다. 어떤 문서를 넣을지, 대화 기록을 얼마나 남길지, 무엇을 요약하고 무엇을 아예 뺄지 정한다. 윈도우는 좁고 모델이 안을 고르게 보지도 않아서, 고르는 솜씨만으로 같은 모델의 성능이 크게 갈린다.</p><p>지금 응용 AI에서 가장 대접받는 기술이고, 지난 2년 동안 그럴 만했다. 다만 이 글은 과도기 기술로 본다. 모델의 한계를 피해 가려고 생겼는데, 윈도우가 커지고 랩이 검색과 압축, 관련성 선별을 모델 안에 넣으면서 한계 자체가 줄고 있다. 지금은 값지지만 가치는 조용히 닳고 있다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델이 작업을 수행할 때 필요한 지시, 문서, 기억과 도구의 결과를 선별하고 구성하는 일이다.</p><p>컨텍스트 엔지니어링은 모델을 돌릴 때마다 윈도우에 딱 맞는 재료만 골라 넣는 기술이다. 어떤 문서를 넣을지, 대화 기록을 얼마나 남길지, 무엇을 요약하고 무엇을 아예 뺄지 정한다. 윈도우는 좁고 모델이 안을 고르게 보지도 않아서, 고르는 솜씨만으로 같은 모델의 성능이 크게 갈린다.</p><p>지금 응용 AI에서 가장 대접받는 기술이고, 지난 2년 동안 그럴 만했다. 다만 이 글은 과도기 기술로 본다. 모델의 한계를 피해 가려고 생겼는데, 윈도우가 커지고 랩이 검색과 압축, 관련성 선별을 모델 안에 넣으면서 한계 자체가 줄고 있다. 지금은 값지지만 가치는 조용히 닳고 있다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

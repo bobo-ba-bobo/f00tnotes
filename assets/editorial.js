@@ -39,6 +39,7 @@
   const path = location.pathname;
   const topics=document.getElementById('topics');
   if(topics && location.hash==='#topics')topics.open=true;
+  if(topics && location.pathname.startsWith('/notes/'))topics.hidden=true;
   const essay = path.startsWith('/research/');
   const note = path.startsWith('/notes/');
   const target = document.querySelector('.art-body, .home-entry, #g-content, #grid');
@@ -50,7 +51,7 @@
   const panel = document.createElement('aside');
   panel.className = 'fn-follow';
   panel.innerHTML = '<strong>'+t('Get the next footnote','다음 각주를 받아보세요')+'</strong>'+
-    '<div>'+t('Get independent research on AI, startups and software economics by email.','AI와 스타트업, 소프트웨어 비즈니스 리서치를 이메일로 받아보세요.')+'</div>'+
+    '<div>'+t('Get independent research on AI, startups and software economics by email.','AI와 스타트업의 사업 모델을 분석한 글을 이메일로 받아보세요.')+'</div>'+
     '<div class="fn-actions"><a class="fn-primary" href="https://f00tnotes1.substack.com/subscribe" target="_blank" rel="noopener noreferrer">'+t('Subscribe on Substack ↗','Substack 구독 ↗')+'</a><a href="https://www.instagram.com/f00tnotes1/" target="_blank" rel="noopener">Instagram ↗</a><a href="/feed.xml">RSS ↗</a></div>';
   target.after(panel);
   document.addEventListener('click',e=>{
@@ -88,9 +89,19 @@
     });
     box.append(status);return box;
   }
-  const meta=document.querySelector('.art-metarow, .g-title');
-  if(meta)meta.after(controls(url));
-  panel.querySelector('.fn-actions').append(controls(url));
+  const meta=document.querySelector('.art-metarow') || document.querySelector('.g-alternate:not([hidden])') || document.querySelector('.g-title');
+  if(meta){
+    if(meta.classList.contains('art-metarow')){
+      const share=controls(url);
+      const mountShare=()=>{if(meta.querySelector('.meta-item')&&!meta.contains(share)){meta.append(share);return true}return meta.contains(share)};
+      if(!mountShare()){
+        const observer=new MutationObserver(()=>{if(mountShare())observer.disconnect()});
+        observer.observe(meta,{childList:true});
+        setTimeout(()=>observer.disconnect(),10000);
+      }
+    }
+    else meta.after(controls(url));
+  } else panel.querySelector('.fn-actions').append(controls(url));
   if(path!=='/research/the-90-percent-margin-is-dead')return;
   const mount=()=>{
     const anchor=document.querySelector('#art-takeaways');
@@ -117,4 +128,16 @@
     if(location.hash==='#margin-lab')lab.scrollIntoView();
   };
   if(document.readyState==='complete')mount();else window.addEventListener('load',mount);
+})();
+
+// Desktop contents remain visible. On phones this is a compact disclosure.
+(function(){
+ const toc=document.querySelector('.art-toc');
+ const nav=toc&&toc.querySelector('#toc-nav');
+ if(!nav||toc.querySelector('.toc-toggle'))return;
+ const ko=document.documentElement.lang==='ko';
+ const b=document.createElement('button');b.type='button';b.className='toc-toggle';b.setAttribute('aria-controls','toc-nav');b.setAttribute('aria-expanded','false');
+ const paint=()=>{const open=toc.classList.contains('toc-open');b.textContent=(open?'▾ ':'▸ ')+(ko?'목차':'Contents');b.setAttribute('aria-expanded',String(open))};
+ b.onclick=()=>{toc.classList.toggle('toc-open');paint()};paint();toc.prepend(b);
+ nav.addEventListener('click',e=>{if(e.target.closest('a')&&matchMedia('(max-width:700px)').matches){toc.classList.remove('toc-open');paint()}});
 })();

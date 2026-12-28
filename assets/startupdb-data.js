@@ -33,7 +33,7 @@ const STARTUPS = [
   /* ---------- AI, data & developer tools ---------- */
   { n: 'OpenAI', c: 'US', s: 'AI', vn: 500, st: 'private' },
   { n: 'Anthropic', c: 'US', s: 'AI', vn: 183, st: 'private' },
-  { n: 'Databricks', c: 'US', s: 'Data & AI', vn: 236, st: 'private', url: '/startupdb/databricks' },
+  { n: 'Databricks', c: 'US', s: 'Data & AI', vn: 236, st: 'private', url: '/startupdb/databricks', valuationDate: '2026-12-16', valuationBasis: 'strategic funding announced', valuationSource: 'https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year' },
   { n: 'xAI', c: 'US', s: 'AI', vn: 80, st: 'private', note: 'Merged with X, 2025' },
   { n: 'Figure AI', c: 'US', s: 'Robotics', vn: 39, st: 'private' },
   { n: 'Safe Superintelligence', c: 'US', s: 'AI', vn: 32, st: 'private' },

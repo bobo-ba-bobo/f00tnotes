@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="모델은 단어를 읽지 않고 토큰이라는 작은 텍스트 조각을 읽으며, 토큰화는 글을 그 조각으로 자르는 과정이다." />
+  <meta name="description" content="모델이 처리하는 텍스트의 기본 단위를 토큰이라고 한다. 토큰화는 입력을 이 단위로 나누는 과정이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
   <meta property="og:title" content="토큰 / 토큰화 · f00tnotes¹" />
-  <meta property="og:description" content="모델은 단어를 읽지 않고 토큰이라는 작은 텍스트 조각을 읽으며, 토큰화는 글을 그 조각으로 자르는 과정이다." />
+  <meta property="og:description" content="모델이 처리하는 텍스트의 기본 단위를 토큰이라고 한다. 토큰화는 입력을 이 단위로 나누는 과정이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/token" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/token.png" />
   <meta property="og:image:width" content="1200" />
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/token.png" />
   <meta name="twitter:title" content="토큰 / 토큰화 · f00tnotes¹" />
-  <meta name="twitter:description" content="모델은 단어를 읽지 않고 토큰이라는 작은 텍스트 조각을 읽으며, 토큰화는 글을 그 조각으로 자르는 과정이다." />
+  <meta name="twitter:description" content="모델이 처리하는 텍스트의 기본 단위를 토큰이라고 한다. 토큰화는 입력을 이 단위로 나누는 과정이다." />
   <title>토큰 / 토큰화 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/token" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"토큰 / 토큰화","description":"모델은 단어를 읽지 않고 토큰이라는 작은 텍스트 조각을 읽으며, 토큰화는 글을 그 조각으로 자르는 과정이다.","url":"https://www.f00tnotes1.com/notes/token","image":"https://www.f00tnotes1.com/assets/share/token.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"토큰 / 토큰화","description":"모델이 처리하는 텍스트의 기본 단위를 토큰이라고 한다. 토큰화는 입력을 이 단위로 나누는 과정이다.","url":"https://www.f00tnotes1.com/notes/token","image":"https://www.f00tnotes1.com/assets/share/token.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -156,7 +157,7 @@
       <h1 class="g-title" id="g-title">토큰 / 토큰화</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>모델은 단어를 읽지 않고 토큰이라는 작은 텍스트 조각을 읽으며, 토큰화는 글을 그 조각으로 자르는 과정이다.</p><p>모델이 글을 읽기 전에 먼저 토큰으로 자른다. 토큰은 짧은 단어 하나쯤 되거나 그 일부다. 처리도 과금도 토큰 단위라 입력과 출력이 길수록 돈과 시간이 더 든다. 토큰화는 문장을 모델이 실제로 먹는 조각 목록으로 바꾸는 일이다.</p><p>거의 모든 기준이 토큰이다. 컨텍스트 윈도우 크기도, 100만 토큰당 가격도 그렇다. &quot;모델이 생각한다&quot;는 말도 결국 유료 토큰을 만든다는 뜻이다. 생각에 쓴 토큰까지 돈을 내니 추론이 비싸다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델이 처리하는 텍스트의 기본 단위를 토큰이라고 한다. 토큰화는 입력을 이 단위로 나누는 과정이다.</p><p>모델에 텍스트를 전달하기 전에는 먼저 토큰으로 나눈다. 토큰은 단어 전체, 단어의 일부, 문자나 기호 등이 될 수 있으며 토크나이저와 언어에 따라 크기가 달라진다. 많은 모델 서비스가 입력·출력 토큰 수를 바탕으로 요금을 부과하므로 길이와 비용을 함께 살펴야 한다.</p><p>Context Window의 크기나 100만 토큰당 가격처럼 여러 지표가 토큰을 기준으로 제시된다. 일부 추론형 모델에서는 최종 답 외에 중간 추론을 생성하는 데 사용한 토큰도 과금 대상이 된다. 정확한 계산은 모델별 요금과 토큰 정의를 확인해야 한다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

@@ -164,8 +164,9 @@
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"90% 마진 시대는 끝났다: AI가 SaaS를 죽이는 게 아니다, 돈 버는 방식을 바꾼다","description":"AI는 SaaS를 없애기보다 수익 구조를 바꾼다.","url":"https://www.f00tnotes1.com/research/the-90-percent-margin-is-dead","image":"https://www.f00tnotes1.com/assets/share/the-90-percent-margin-is-dead.png","inLanguage":"ko","headline":"90% 마진 시대는 끝났다: AI가 SaaS를 죽이는 게 아니다, 돈 버는 방식을 바꾼다","datePublished":"2026-12-10T00:00:00.000Z","author":{"@type":"Organization","name":"f00tnotes¹","url":"https://www.f00tnotes1.com/about"}}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="reader-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -209,7 +210,7 @@
         <div class="gloss-hint">
           <span class="gloss-hint-mark">term¹</span>
           <span data-en>Underlined terms are <b>f00tnotes</b>. Hover for a quick note, or click to open the full explainer.</span>
-          <span data-ko>밑줄 친 용어에는 <b>f00tnotes</b> 각주가 달려 있습니다. 마우스를 올리면 짧은 설명이 뜨고, 클릭하면 자세한 설명이 열립니다.</span>
+          <span data-ko>밑줄 친 용어를 누르면 각주로 이동합니다. PC에서는 마우스를 올려 짧은 설명을 미리 볼 수 있습니다.</span>
         </div>
         <div class="art-body" id="art-body"><!-- prerender --><h2>Rundown</h2>
 <ul>
@@ -361,8 +362,9 @@
 
   <script src="/assets/marked.min.js"></script>
   <script src="/assets/markdown-policy.js?v=1"></script>
-  <script src="/assets/glossary-data.v3.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/research-ui.js?v=1"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>
     (async function () {
       function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -418,7 +420,7 @@
         if (!lede) lede = t;
       });
 
-      if (title) { document.getElementById('art-title').textContent = title; document.title = title + ' - f00tnotes¹'; }
+      if (title) { window.F00TResearchUI ? window.F00TResearchUI.formatTitle(document.getElementById('art-title'), title, lang) : document.getElementById('art-title').textContent = title; document.title = title + ' - f00tnotes¹'; }
       if (lede) document.getElementById('art-lede').textContent = lede;
 
       var category = metaLines[0] || 'Research';
@@ -438,7 +440,7 @@
         : { date: 'Date', read: 'Reading Time', author: 'Author' };
       var meta = [
         { label: lbl.date, val: date || '-' },
-        { label: lbl.read, val: read || '-' },
+        { label: lbl.read, val: (lang === 'ko' ? read.replace(/\s*min(?:utes?)?(?:\s+read)?/i, '분') : read) || '-' },
         { label: lbl.author, val: meta0.createdBy || 'f00tnotes¹' }
       ];
 
@@ -454,9 +456,11 @@
 
       // key takeaways (English-first; from the posts index)
       var tk = document.getElementById('art-takeaways');
-      if (tk && meta0.takeaways && meta0.takeaways.length) {
-        tk.innerHTML = '<h2>Key takeaways</h2><ul>' +
-          meta0.takeaways.map(function (t) { return '<li>' + escHtml(t) + '</li>'; }).join('') + '</ul>';
+      var localizedTakeaways = lang==='ko' && window.F00TResearchUI ? window.F00TResearchUI.takeaways[slug] : null;
+      var takeawayList = localizedTakeaways || meta0.takeaways || [];
+      if (tk && takeawayList.length) {
+        tk.innerHTML = '<h2>'+(lang==='ko'?'핵심 요점':'Key takeaways')+'</h2><ul>' +
+          takeawayList.map(function (t) { return '<li>' + escHtml(t) + '</li>'; }).join('') + '</ul>';
         tk.hidden = false;
       }
       if (meta0.hook && lang === 'en') {
@@ -489,10 +493,11 @@
       var seen = {}, tocHtml = '', tocHeads = [];
       bodyEl.querySelectorAll('h2,h3').forEach(function (h) {
         var text = h.textContent.trim();
-        if (/^rundown$/i.test(text)) return;
+        if (/^rundown$/i.test(text)) { h.classList.add('article-rundown'); return; }
         var base = slugify(text) || 'section', id = base, n = 1;
         while (seen[id]) id = base + '-' + (++n);
         seen[id] = true; h.id = id;
+        if(lang==='ko' && /^references$/i.test(text)){text='참고 자료';h.textContent=text;}
         tocHeads.push(h);
         tocHtml += '<a class="toc-link ' + (h.tagName === 'H3' ? 'lvl3' : 'lvl2') +
                    '" href="#' + id + '">' + escHtml(text) + '</a>';
@@ -516,6 +521,6 @@
     })();
   </script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

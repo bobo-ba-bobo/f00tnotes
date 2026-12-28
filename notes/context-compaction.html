@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
+  <meta name="description" content="긴 대화에서 필요한 정보를 요약·압축해 다음 모델 요청에 전달하는 방법이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="컨텍스트 압축 · f00tnotes¹" />
-  <meta property="og:description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
+  <meta property="og:title" content="Context compaction · f00tnotes¹" />
+  <meta property="og:description" content="긴 대화에서 필요한 정보를 요약·압축해 다음 모델 요청에 전달하는 방법이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/context-compaction" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/context-compaction.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/context-compaction.png" />
-  <meta name="twitter:title" content="컨텍스트 압축 · f00tnotes¹" />
-  <meta name="twitter:description" content="긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식." />
-  <title>컨텍스트 압축 · f00tnotes¹</title>
+  <meta name="twitter:title" content="Context compaction · f00tnotes¹" />
+  <meta name="twitter:description" content="긴 대화에서 필요한 정보를 요약·압축해 다음 모델 요청에 전달하는 방법이다." />
+  <title>Context compaction · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/context-compaction" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"컨텍스트 압축","description":"긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식.","url":"https://www.f00tnotes1.com/notes/context-compaction","image":"https://www.f00tnotes1.com/assets/share/context-compaction.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Context compaction","description":"긴 대화에서 필요한 정보를 요약·압축해 다음 모델 요청에 전달하는 방법이다.","url":"https://www.f00tnotes1.com/notes/context-compaction","image":"https://www.f00tnotes1.com/assets/share/context-compaction.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">컨텍스트 압축</h1>
+      <h1 class="g-title" id="g-title">Context compaction</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>긴 대화 전체를 매번 다시 넣는 대신, 작은 형태로 줄여 다음 작업에 넘기는 방식.</p><p>An example</p><p>Replace a long handoff transcript with the decisions, open questions, and constraints. The agent saves space but may lose the exact wording of an exception.</p><p>In practice</p><p>OpenAI documents compaction for long-running work in its Responses API. It is not durable memory or a guarantee of perfect recall.</p><p>What to check</p><p>After compaction, rerun tasks that depend on old decisions, exceptions, and exact quotes.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>긴 대화에서 필요한 정보를 요약·압축해 다음 모델 요청에 전달하는 방법이다.</p><p>쉽게 말하면</p><p>긴 인수인계 녹취 대신 결정·남은 질문·제약만 한 장에 넘기는 셈이다. 자리는 덜 차지만 예외 조건의 정확한 표현이 사라질 수 있다.</p><p>실제로는</p><p>OpenAI Responses API에는 긴 작업을 위한 압축 기능이 있다. 압축은 영구 기억이 아니며, 앞서 나온 모든 사실을 보존한다는 뜻도 아니다.</p><p>다음에 볼 것</p><p>압축 전후로 초반 결정, 예외, 원문 인용을 다시 쓰는 작업의 성공률을 비교하자.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

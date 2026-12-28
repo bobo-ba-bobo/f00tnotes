@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="모든 AI 에이전트 한가운데 있는 텍스트 엔진으로, 다음 단어를 기막히게 잘 맞힌다." />
+  <meta name="description" content="방대한 데이터로 학습해 주어진 문맥에 이어질 토큰을 예측하는 언어 모델이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="LLM (다음 단어를 맞히는 모델) · f00tnotes¹" />
-  <meta property="og:description" content="모든 AI 에이전트 한가운데 있는 텍스트 엔진으로, 다음 단어를 기막히게 잘 맞힌다." />
+  <meta property="og:title" content="Large Language Model (LLM) · f00tnotes¹" />
+  <meta property="og:description" content="방대한 데이터로 학습해 주어진 문맥에 이어질 토큰을 예측하는 언어 모델이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/llm" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/llm.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/llm.png" />
-  <meta name="twitter:title" content="LLM (다음 단어를 맞히는 모델) · f00tnotes¹" />
-  <meta name="twitter:description" content="모든 AI 에이전트 한가운데 있는 텍스트 엔진으로, 다음 단어를 기막히게 잘 맞힌다." />
-  <title>LLM (다음 단어를 맞히는 모델) · f00tnotes¹</title>
+  <meta name="twitter:title" content="Large Language Model (LLM) · f00tnotes¹" />
+  <meta name="twitter:description" content="방대한 데이터로 학습해 주어진 문맥에 이어질 토큰을 예측하는 언어 모델이다." />
+  <title>Large Language Model (LLM) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/llm" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"LLM (다음 단어를 맞히는 모델)","description":"모든 AI 에이전트 한가운데 있는 텍스트 엔진으로, 다음 단어를 기막히게 잘 맞힌다.","url":"https://www.f00tnotes1.com/notes/llm","image":"https://www.f00tnotes1.com/assets/share/llm.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Large Language Model (LLM)","description":"방대한 데이터로 학습해 주어진 문맥에 이어질 토큰을 예측하는 언어 모델이다.","url":"https://www.f00tnotes1.com/notes/llm","image":"https://www.f00tnotes1.com/assets/share/llm.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">LLM (다음 단어를 맞히는 모델)</h1>
+      <h1 class="g-title" id="g-title">Large Language Model (LLM)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>모든 AI 에이전트 한가운데 있는 텍스트 엔진으로, 다음 단어를 기막히게 잘 맞힌다.</p><p>LLM은 방대한 텍스트를 읽고 딱 한 가지를 배운다. 앞에 놓인 단어를 보고 다음 단어를 맞히는 일이다. 규모가 커지면 이 단순한 예측이 글쓰기와 요약, 번역, 코딩, 추론으로 이어진다. Claude, GPT, Gemini 모두 속은 LLM이다.</p><p>모델 혼자서는 어제 일을 기억하지 못하고, 세상에서 직접 행동하지도 못한다. 텍스트를 받아 텍스트를 내놓을 뿐이다. 사용자를 기억하고 자료를 찾고 툴을 부르는 일은 모델 밖에서 붙인다. 그래서 이 글은 모델 자체로는 차별화가 안 된다고 본다. 성능 차이는 줄고, 누구나 빌려 쓸 수 있다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>방대한 데이터로 학습해 주어진 문맥에 이어질 토큰을 예측하는 언어 모델이다.</p><p>LLM은 방대한 텍스트 등 데이터로 학습한 언어 모델이다. 주어진 문맥 다음에 나올 토큰을 예측하는 학습 방식은 글쓰기, 요약, 번역, 코딩 등 다양한 능력의 기반이 된다. Claude, GPT, Gemini 계열에는 이러한 언어 모델이 핵심 구성 요소로 사용된다.</p><p>언어 모델 자체의 입력과 출력만으로는 이전 요청이나 외부 서비스의 정보를 자동으로 이용할 수 없다. Agent가 기억을 불러오고 자료를 찾거나 도구를 실행하도록 애플리케이션이 별도 기능을 연결한다. 이 글에서는 이러한 구조를 바탕으로 모델 자체의 차별화와 그 밖의 경쟁우위를 구분한다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

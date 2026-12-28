@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
+  <meta name="description" content="Agent가 계획을 세우고 도구를 실행한 뒤 결과를 확인하며 다음 행동을 결정하는 반복 과정이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
   <meta property="og:title" content="Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹" />
-  <meta property="og:description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
+  <meta property="og:description" content="Agent가 계획을 세우고 도구를 실행한 뒤 결과를 확인하며 다음 행동을 결정하는 반복 과정이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/reasoning-loop" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/reasoning-loop.png" />
   <meta property="og:image:width" content="1200" />
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/reasoning-loop.png" />
   <meta name="twitter:title" content="Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹" />
-  <meta name="twitter:description" content="생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다." />
+  <meta name="twitter:description" content="Agent가 계획을 세우고 도구를 실행한 뒤 결과를 확인하며 다음 행동을 결정하는 반복 과정이다." />
   <title>Reasoning Loop / Agent Loop (ReAct) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/reasoning-loop" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Reasoning Loop / Agent Loop (ReAct)","description":"생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다.","url":"https://www.f00tnotes1.com/notes/reasoning-loop","image":"https://www.f00tnotes1.com/assets/share/reasoning-loop.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Reasoning Loop / Agent Loop (ReAct)","description":"Agent가 계획을 세우고 도구를 실행한 뒤 결과를 확인하며 다음 행동을 결정하는 반복 과정이다.","url":"https://www.f00tnotes1.com/notes/reasoning-loop","image":"https://www.f00tnotes1.com/assets/share/reasoning-loop.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -156,7 +157,7 @@
       <h1 class="g-title" id="g-title">Reasoning Loop / Agent Loop (ReAct)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>생각하고 행동하고 결과를 본 뒤 다시 생각하는 과정을 일이 끝날 때까지 반복하는 사이클이다.</p><p>추론 루프는 대부분 에이전트의 심장이다. 흔한 형태인 ReAct는 &quot;reason and act&quot;의 줄임말이다. 에이전트는 할 일을 따지고, 툴을 부르는 식으로 행동하고, 돌아온 결과를 본 뒤 다음 추론에 넣는다. 한 번의 답이 여러 단계 작업으로 바뀌는 이유다.</p><p>목표에 닿거나 포기할 때까지 돈다. 영리한 루프 하나만으로 버티는 에이전트는 위태롭다. 다음 모델이 이런 오케스트레이션을 모두에게 무료로 더 잘 해주는 일이 잦기 때문이다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>Agent가 계획을 세우고 도구를 실행한 뒤 결과를 확인하며 다음 행동을 결정하는 반복 과정이다.</p><p>추론 루프는 대부분 에이전트의 심장이다. 흔한 형태인 ReAct는 &quot;reason and act&quot;의 줄임말이다. 에이전트는 할 일을 따지고, 도구를 호출하는 식으로 행동하고, 돌아온 결과를 본 뒤 다음 추론에 넣는다. 한 번의 답이 여러 단계 작업으로 바뀌는 이유다.</p><p>목표에 닿거나 포기할 때까지 돈다. 영리한 루프 하나만으로 버티는 에이전트는 위태롭다. 다음 모델이 이런 오케스트레이션을 모두에게 무료로 더 잘 해주는 일이 잦기 때문이다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
+  <meta name="description" content="모델이 검색, 코드 실행 등 연결된 외부 기능을 호출해 필요한 정보나 실행 결과를 받아오는 방식이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
   <meta property="og:title" content="Tool Use / Tool Calling · f00tnotes¹" />
-  <meta property="og:description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
+  <meta property="og:description" content="모델이 검색, 코드 실행 등 연결된 외부 기능을 호출해 필요한 정보나 실행 결과를 받아오는 방식이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/tool-use" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/tool-use.png" />
   <meta property="og:image:width" content="1200" />
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/tool-use.png" />
   <meta name="twitter:title" content="Tool Use / Tool Calling · f00tnotes¹" />
-  <meta name="twitter:description" content="검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다." />
+  <meta name="twitter:description" content="모델이 검색, 코드 실행 등 연결된 외부 기능을 호출해 필요한 정보나 실행 결과를 받아오는 방식이다." />
   <title>Tool Use / Tool Calling · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/tool-use" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tool Use / Tool Calling","description":"검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다.","url":"https://www.f00tnotes1.com/notes/tool-use","image":"https://www.f00tnotes1.com/assets/share/tool-use.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Tool Use / Tool Calling","description":"모델이 검색, 코드 실행 등 연결된 외부 기능을 호출해 필요한 정보나 실행 결과를 받아오는 방식이다.","url":"https://www.f00tnotes1.com/notes/tool-use","image":"https://www.f00tnotes1.com/assets/share/tool-use.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -156,7 +157,7 @@
       <h1 class="g-title" id="g-title">Tool Use / Tool Calling</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>검색과 코드 실행, 이메일 발송처럼 외부 함수를 불러 모델이 실제로 일을 하게 만드는 기능이다.</p><p>모델 혼자서는 텍스트만 만든다. 툴을 쓰면 실제 행동을 요청할 수 있다. 모델이 &quot;웹에서 X를 검색하라&quot;거나 &quot;이 파일을 쓰라&quot;는 구조화된 호출을 내놓으면 주변 시스템이 실행하고 결과를 컨텍스트에 돌려준다. 에이전트가 파일을 읽고 데이터베이스를 조회하고 메시지를 보내는 방식이다.</p><p>현실에 닿는 쪽은 모델이 아니라 툴이다. 모델은 할 일을 정하고 런타임이 실행한다. 이렇게 나눠야 에이전트가 쓸모 있어진다. 보안 쪽에서 꼼꼼히 막아야 할 지점도 여기서 생긴다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델이 검색, 코드 실행 등 연결된 외부 기능을 호출해 필요한 정보나 실행 결과를 받아오는 방식이다.</p><p>모델 혼자서는 텍스트만 만든다. 툴을 쓰면 실제 행동을 요청할 수 있다. 모델이 &quot;웹에서 X를 검색하라&quot;거나 &quot;이 파일을 쓰라&quot;는 구조화된 호출을 내놓으면 주변 시스템이 실행하고 결과를 컨텍스트에 돌려준다. 에이전트가 파일을 읽고 데이터베이스를 조회하고 메시지를 보내는 방식이다.</p><p>현실에 닿는 쪽은 모델이 아니라 툴이다. 모델은 할 일을 정하고 런타임이 실행한다. 이렇게 나눠야 에이전트가 쓸모 있어진다. 보안 쪽에서 꼼꼼히 막아야 할 지점도 여기서 생긴다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

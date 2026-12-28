@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법." />
+  <meta name="description" content="모델의 수치 표현을 더 낮은 정밀도로 변환해 메모리 사용량과 계산 부담을 줄이는 기법이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
   <meta property="og:title" content="양자화 · f00tnotes¹" />
-  <meta property="og:description" content="모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법." />
+  <meta property="og:description" content="모델의 수치 표현을 더 낮은 정밀도로 변환해 메모리 사용량과 계산 부담을 줄이는 기법이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/quantization" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/quantization.png" />
   <meta property="og:image:width" content="1200" />
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/quantization.png" />
   <meta name="twitter:title" content="양자화 · f00tnotes¹" />
-  <meta name="twitter:description" content="모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법." />
+  <meta name="twitter:description" content="모델의 수치 표현을 더 낮은 정밀도로 변환해 메모리 사용량과 계산 부담을 줄이는 기법이다." />
   <title>양자화 · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/quantization" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"양자화","description":"모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법.","url":"https://www.f00tnotes1.com/notes/quantization","image":"https://www.f00tnotes1.com/assets/share/quantization.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"양자화","description":"모델의 수치 표현을 더 낮은 정밀도로 변환해 메모리 사용량과 계산 부담을 줄이는 기법이다.","url":"https://www.f00tnotes1.com/notes/quantization","image":"https://www.f00tnotes1.com/assets/share/quantization.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -156,7 +157,7 @@
       <h1 class="g-title" id="g-title">양자화</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>모델 내부 숫자를 덜 정밀한 형식으로 저장해 메모리 사용량을 줄이는 기법.</p><p>An example</p><p>Rounding a price table saves space but can erase small distinctions. Model quality may change when precision drops.</p><p>In practice</p><p>Hugging Face documents lower-bit model formats. Lower memory is the direct goal; speed and quality depend on the method and hardware.</p><p>What to check</p><p>Check memory, speed and task-level accuracy on the same hardware and representative inputs.</p><a href="/research/the-90-percent-margin-is-dead">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델의 수치 표현을 더 낮은 정밀도로 변환해 메모리 사용량과 계산 부담을 줄이는 기법이다.</p><p>쉽게 말하면</p><p>가격표를 반올림하면 기록이 가벼워지지만 작은 차이가 사라진다. 모델도 정밀도를 낮추면 품질이 달라질 수 있다.</p><p>실제로는</p><p>Hugging Face는 적은 비트로 모델을 담는 방식을 문서화했다. 직접적인 효과는 메모리 절감이고, 속도와 품질은 방식과 장비에 따라 다르다.</p><p>다음에 볼 것</p><p>같은 장비와 실제 입력에서 메모리·속도·작업 정확도를 함께 비교하자.</p><a href="/research/the-90-percent-margin-is-dead">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

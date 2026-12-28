@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음." />
+  <meta name="description" content="모델이나 시스템의 성능을 일관된 기준으로 평가하기 위해 구성한 입력, 기대 결과와 채점 기준의 묶음이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="평가 세트 (eval set) · f00tnotes¹" />
-  <meta property="og:description" content="시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음." />
+  <meta property="og:title" content="Evaluation set (eval set) · f00tnotes¹" />
+  <meta property="og:description" content="모델이나 시스템의 성능을 일관된 기준으로 평가하기 위해 구성한 입력, 기대 결과와 채점 기준의 묶음이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/eval-set" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/eval-set.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/eval-set.png" />
-  <meta name="twitter:title" content="평가 세트 (eval set) · f00tnotes¹" />
-  <meta name="twitter:description" content="시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음." />
-  <title>평가 세트 (eval set) · f00tnotes¹</title>
+  <meta name="twitter:title" content="Evaluation set (eval set) · f00tnotes¹" />
+  <meta name="twitter:description" content="모델이나 시스템의 성능을 일관된 기준으로 평가하기 위해 구성한 입력, 기대 결과와 채점 기준의 묶음이다." />
+  <title>Evaluation set (eval set) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/eval-set" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"평가 세트 (eval set)","description":"시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음.","url":"https://www.f00tnotes1.com/notes/eval-set","image":"https://www.f00tnotes1.com/assets/share/eval-set.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Evaluation set (eval set)","description":"모델이나 시스템의 성능을 일관된 기준으로 평가하기 위해 구성한 입력, 기대 결과와 채점 기준의 묶음이다.","url":"https://www.f00tnotes1.com/notes/eval-set","image":"https://www.f00tnotes1.com/assets/share/eval-set.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">평가 세트 (eval set)</h1>
+      <h1 class="g-title" id="g-title">Evaluation set (eval set)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>시스템이 실제 일을 얼마나 잘하는지 반복해서 확인하는 문제와 채점 기준의 묶음.</p><p>An example</p><p>A practice test with real edge cases is more useful than one handpicked demo. A good score can still hide a failed rare case.</p><p>In practice</p><p>OpenAI’s example for document Q&amp;A separates retrieval from final-answer quality. Test cases should reflect real usage rather than only easy, familiar inputs.</p><p>What to check</p><p>Track held-out examples and the failure categories customers actually care about; watch for regressions after a model switch.</p><a href="/research/the-90-percent-margin-is-dead">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>모델이나 시스템의 성능을 일관된 기준으로 평가하기 위해 구성한 입력, 기대 결과와 채점 기준의 묶음이다.</p><p>쉽게 말하면</p><p>잘된 데모 하나보다 실제 예외가 들어간 모의고사가 유용하다. 점수가 좋아도 드문 실패는 가려질 수 있다.</p><p>실제로는</p><p>OpenAI의 문서 질의응답 예시는 자료 검색과 최종 답변의 품질을 나눠 본다. 쉽고 익숙한 문제만으로 실제 사용을 대표할 수 없다.</p><p>다음에 볼 것</p><p>학습에 쓰지 않은 예시와 고객이 중요하게 보는 실패 유형을 따로 두고, 모델을 바꾼 뒤 성능이 퇴보하는지 보자.</p><a href="/research/the-90-percent-margin-is-dead">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

@@ -446,8 +446,9 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="home-page">
 
   <!-- ─── NAV ─────────────────────────────────────────────── -->
   <nav>
@@ -469,7 +470,7 @@
       <h1 class="hero-title"><span data-en>The footnotes<br><em>everyone skips.</em></span><span data-ko>모두가 건너뛰는<br><em>각주.</em></span></h1>
       <p class="hero-desc">
         <span data-en>Independent research on technology, business, and the context that gets left out. Read the argument, look up the concepts, or explore the companies behind the numbers.</span>
-        <span data-ko>기술과 비즈니스에서 헤드라인이 놓친 맥락을 파고듭니다. 리서치를 읽고, 낯선 개념을 찾아보고, 숫자 뒤의 기업을 살펴보세요.</span>
+        <span data-ko>기술이 바꾸는 시장, 기업이 돈을 버는 방식, 투자자가 확인해야 할 숫자를 분석합니다.</span>
       </p>
     </section>
 
@@ -495,16 +496,16 @@
         </section>
         <section class="home-pane" id="notes-preview" aria-labelledby="home-notes-title">
           <div class="home-head"><div><span class="home-kicker"><span data-en>02 / Concept dictionary</span><span data-ko>02 / 개념 사전</span></span><h2 id="home-notes-title">Notes</h2></div><a href="/notes" aria-label="Notes dictionary">↗</a></div>
-          <p class="home-intro"><span data-en>Look up the term you just read.</span><span data-ko>방금 읽던 글에서 걸린 용어를 찾아보세요.</span></p>
+          <p class="home-intro"><span data-en>Look up the term you just read.</span><span data-ko>투자와 기술의 핵심 개념을 실제 기업 사례와 함께 이해합니다.</span></p>
           <div class="home-note-list" id="home-notes">
             <a class="home-note" href="/notes/gmv"><strong>GMV</strong><small><span data-en>Why transaction value is not revenue.</span><span data-ko>총거래액과 매출은 왜 다를까?</span></small></a>
             <a class="home-note" href="/notes/rag"><strong>RAG</strong><small><span data-en>How an AI model looks things up.</span><span data-ko>AI가 답하기 전에 자료를 찾는 방식.</span></small></a>
           </div>
-          <div class="home-pane-footer"><a href="/notes"><span data-en>Open the dictionary</span><span data-ko>각주 사전 열기</span> ↗</a></div>
+          <div class="home-pane-footer"><a href="/notes"><span data-en>Open the dictionary</span><span data-ko>개념 사전 열기</span> ↗</a></div>
         </section>
         <section class="home-pane" id="startup-preview" aria-labelledby="home-db-title">
           <div class="home-head"><div><span class="home-kicker"><span data-en>03 / Company tracker</span><span data-ko>03 / 기업 데이터</span></span><h2 id="home-db-title">Startup DB</h2></div><a href="/startupdb" aria-label="Startup database">↗</a></div>
-          <p class="home-intro"><span data-en>Companies that crossed $1B, and what happened next.</span><span data-ko>기업가치 10억 달러를 넘긴 회사들과 그다음 이야기.</span></p>
+          <p class="home-intro"><span data-en>Companies that crossed $1B, and what happened next.</span><span data-ko>기업가치 10억 달러를 넘겼던 기업들의 성장과 변화.</span></p>
           <div id="home-db">
             <div class="home-data-list">
               <a class="home-data-row" href="/startupdb/databricks"><strong>Databricks ↗</strong><span data-en>Private</span><span data-ko>비상장</span></a>
@@ -516,10 +517,10 @@
         </section>
       </div>
       <section class="home-vc" aria-labelledby="home-vc-title">
-        <div><span class="home-kicker">04 / VC</span><h2 id="home-vc-title"><span data-en>Think like an investor.</span><span data-ko>투자자의 관점으로.</span></h2><p><span data-en>Study real companies and original investment memos. Cases in Korean.</span><span data-ko>실제 기업과 공개 투자 메모를 읽고, 당시의 판단을 직접 복기합니다.</span></p><a class="home-vc-all" href="/venture"><span data-en>Explore cases</span><span data-ko>전체 사례 보기</span> ↗</a></div>
+        <div><span class="home-kicker">04 / VC</span><h2 id="home-vc-title"><span data-en>Think like an investor.</span><span data-ko>투자자의 관점으로.</span></h2><p><span data-en>Study real companies and original investment memos. Cases in Korean.</span><span data-ko>실제 기업 사례와 공개 투자 메모를 읽으며, 당시 투자자가 무엇을 판단했는지 살펴봅니다.</span></p><a class="home-vc-all" href="/venture"><span data-en>Explore cases</span><span data-ko>전체 사례 보기</span> ↗</a></div>
         <div class="home-vc-list">
           <a href="/venture#case-16"><small>2009 · SEED</small><strong>Twilio</strong><span data-ko>매출이 더디게 늘어도 좋은 투자일까?</span><span data-en>What mattered before growth?</span><b>↗</b></a>
-          <a href="/venture#case-17"><small>2010 · SERIES A</small><strong>Shopify</strong><span data-ko>작은 판매자를 잡으면 더 큰 고객도 따라올까?</span><span data-en>Could small sellers lead to a platform?</span><b>↗</b></a>
+          <a href="/venture#case-17"><small>2010 · SERIES A</small><strong>Shopify</strong><span data-ko>작은 판매자에서 시작해 더 큰 고객으로 확장할 수 있을까?</span><span data-en>Could small sellers lead to a platform?</span><b>↗</b></a>
           <a href="/venture#case-18"><small>2012 · SERIES B</small><strong>Twitch</strong><span data-ko>게임을 하는 사람이 아니라 보는 사람에게 투자한다</span><span data-en>Investing in viewers, not players.</span><b>↗</b></a>
         </div>
       </section>
@@ -541,10 +542,10 @@
     </footer>
   </div>
 
-  <script src="/assets/glossary-data.v3.js"></script>
-  <script src="/assets/startupdb-data.js?v=2"></script>
-  <script src="/assets/home-editions.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
+  <script src="/assets/startupdb-data.js?v=3"></script>
+  <script src="/assets/home-editions.js?v=3"></script>
 
-  <script src="/assets/editorial.js?v=4"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

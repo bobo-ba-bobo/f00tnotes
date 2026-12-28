@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="기존 고객 매출이 확장과 이탈까지 반영해 작년보다 얼마나 늘거나 줄었는지 보여 주는 지표다." />
+  <meta name="description" content="기존 고객 집단의 반복매출이 확장, 축소, 이탈을 반영해 이후 기간에 얼마나 유지됐는지 나타낸다. 신규 고객 매출은 제외한다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="NDR (순매출 유지율) · f00tnotes¹" />
-  <meta property="og:description" content="기존 고객 매출이 확장과 이탈까지 반영해 작년보다 얼마나 늘거나 줄었는지 보여 주는 지표다." />
+  <meta property="og:title" content="NDR (Net Revenue Retention) · f00tnotes¹" />
+  <meta property="og:description" content="기존 고객 집단의 반복매출이 확장, 축소, 이탈을 반영해 이후 기간에 얼마나 유지됐는지 나타낸다. 신규 고객 매출은 제외한다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/ndr" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/ndr.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/ndr.png" />
-  <meta name="twitter:title" content="NDR (순매출 유지율) · f00tnotes¹" />
-  <meta name="twitter:description" content="기존 고객 매출이 확장과 이탈까지 반영해 작년보다 얼마나 늘거나 줄었는지 보여 주는 지표다." />
-  <title>NDR (순매출 유지율) · f00tnotes¹</title>
+  <meta name="twitter:title" content="NDR (Net Revenue Retention) · f00tnotes¹" />
+  <meta name="twitter:description" content="기존 고객 집단의 반복매출이 확장, 축소, 이탈을 반영해 이후 기간에 얼마나 유지됐는지 나타낸다. 신규 고객 매출은 제외한다." />
+  <title>NDR (Net Revenue Retention) · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/ndr" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"NDR (순매출 유지율)","description":"기존 고객 매출이 확장과 이탈까지 반영해 작년보다 얼마나 늘거나 줄었는지 보여 주는 지표다.","url":"https://www.f00tnotes1.com/notes/ndr","image":"https://www.f00tnotes1.com/assets/share/ndr.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"NDR (Net Revenue Retention)","description":"기존 고객 집단의 반복매출이 확장, 축소, 이탈을 반영해 이후 기간에 얼마나 유지됐는지 나타낸다. 신규 고객 매출은 제외한다.","url":"https://www.f00tnotes1.com/notes/ndr","image":"https://www.f00tnotes1.com/assets/share/ndr.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">NDR (순매출 유지율)</h1>
+      <h1 class="g-title" id="g-title">NDR (Net Revenue Retention)</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>기존 고객 매출이 확장과 이탈까지 반영해 작년보다 얼마나 늘거나 줄었는지 보여 주는 지표다.</p><p>순매출 유지율은 신규 고객을 빼고 기존 고객이 지금 내는 돈과 1년 전에 낸 돈을 견준다. 확장과 축소, 이탈을 모두 넣는다. 100%를 넘으면 기존 기반만으로 매출이 자란다.</p><p>사용량 기반 AI 가격에서는 NDR이 높아도 고객이 더 많이 썼다는 뜻일 수 있다. 벤더 컴퓨트 비용도 함께 늘었다는 뜻이다. 비용 쪽까지 같이 봐야 한다.</p><a href="/research/the-90-percent-margin-is-dead">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>기존 고객 집단의 반복매출이 확장, 축소, 이탈을 반영해 이후 기간에 얼마나 유지됐는지 나타낸다. 신규 고객 매출은 제외한다.</p><p>순매출 유지율은 신규 고객을 빼고 기존 고객이 지금 내는 돈과 1년 전에 낸 돈을 견준다. 확장과 축소, 이탈을 모두 넣는다. 100%를 넘으면 기존 기반만으로 매출이 자란다.</p><p>사용량 기반 AI 가격에서는 NDR이 높아도 고객이 더 많이 썼다는 뜻일 수 있다. 벤더 컴퓨트 비용도 함께 늘었다는 뜻이다. 비용 쪽까지 같이 봐야 한다.</p><a href="/research/the-90-percent-margin-is-dead">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

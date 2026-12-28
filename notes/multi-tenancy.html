@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다." />
+  <meta name="description" content="여러 고객이 동일한 소프트웨어 인프라를 공유하되 각 고객의 데이터와 권한은 분리하는 구조다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="멀티테넌시 · f00tnotes¹" />
-  <meta property="og:description" content="고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다." />
+  <meta property="og:title" content="Multi-tenancy · f00tnotes¹" />
+  <meta property="og:description" content="여러 고객이 동일한 소프트웨어 인프라를 공유하되 각 고객의 데이터와 권한은 분리하는 구조다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/multi-tenancy" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/multi-tenancy.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/multi-tenancy.png" />
-  <meta name="twitter:title" content="멀티테넌시 · f00tnotes¹" />
-  <meta name="twitter:description" content="고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다." />
-  <title>멀티테넌시 · f00tnotes¹</title>
+  <meta name="twitter:title" content="Multi-tenancy · f00tnotes¹" />
+  <meta name="twitter:description" content="여러 고객이 동일한 소프트웨어 인프라를 공유하되 각 고객의 데이터와 권한은 분리하는 구조다." />
+  <title>Multi-tenancy · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/multi-tenancy" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"멀티테넌시","description":"고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다.","url":"https://www.f00tnotes1.com/notes/multi-tenancy","image":"https://www.f00tnotes1.com/assets/share/multi-tenancy.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Multi-tenancy","description":"여러 고객이 동일한 소프트웨어 인프라를 공유하되 각 고객의 데이터와 권한은 분리하는 구조다.","url":"https://www.f00tnotes1.com/notes/multi-tenancy","image":"https://www.f00tnotes1.com/assets/share/multi-tenancy.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">멀티테넌시</h1>
+      <h1 class="g-title" id="g-title">Multi-tenancy</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>고객마다 사본을 따로 두지 않고 공유 소프트웨어 하나로 모든 고객을 한꺼번에 받는 구조다.</p><p>멀티테넌시에서는 코드베이스 하나와 인프라 하나가 모든 고객을 한꺼번에 받는다. 데이터만 안에서 나눠 둔다. SaaS가 기술적으로 돌아가는 핵심 방식이다.</p><p>예전 호스팅 소프트웨어는 고객마다 사본을 줘서 규모가 커져도 비용이 줄지 않았다. 시스템을 하나로 공유하자 고객 한 명이 더 늘어도 비용이 거의 들지 않게 됐다.</p><a href="/research/the-90-percent-margin-is-dead">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>여러 고객이 동일한 소프트웨어 인프라를 공유하되 각 고객의 데이터와 권한은 분리하는 구조다.</p><p>멀티테넌시에서는 코드베이스 하나와 인프라 하나가 모든 고객을 한꺼번에 받는다. 데이터만 안에서 나눠 둔다. SaaS가 기술적으로 돌아가는 핵심 방식이다.</p><p>예전 호스팅 소프트웨어는 고객마다 사본을 줘서 규모가 커져도 비용이 줄지 않았다. 시스템을 하나로 공유하자 고객 한 명이 더 늘어도 비용이 거의 들지 않게 됐다.</p><a href="/research/the-90-percent-margin-is-dead">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

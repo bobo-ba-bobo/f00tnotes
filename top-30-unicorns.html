@@ -134,8 +134,9 @@
 </style>
   <script src="/assets/reading.js?v=4"></script>
   <link rel="stylesheet" href="/assets/editorial.css?v=4" />
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="reader-page">
 
 <nav>
   <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -179,7 +180,7 @@
     </aside>
 
     <main class="art-body">
-      <details open><summary>Key takeaways</summary><ul><li>Private valuations reflect transactions that can be months apart.</li><li>A secondary price is not the same number as a primary round price.</li><li>Revenue run-rate and valuation have to be read together.</li><li>The list changes faster than the companies do.</li></ul></details>
+      <section class="art-takeaways"><h2><span data-en>Key takeaways</span><span data-ko>핵심 요점</span></h2><ul><li><span data-en>Private valuations reflect transactions that can be months apart.</span><span data-ko>비상장 기업가치는 수개월 간격으로 이뤄진 서로 다른 거래에서 책정될 수 있다.</span></li><li><span data-en>A secondary price is not the same number as a primary round price.</span><span data-ko>구주 거래 가격과 신주 투자 라운드 가격은 같은 기준이 아니다.</span></li><li><span data-en>Revenue run-rate and valuation have to be read together.</span><span data-ko>매출 Run Rate와 기업가치는 함께 살펴봐야 한다.</span></li><li><span data-en>The list changes faster than the companies do.</span><span data-ko>순위는 기업의 사업 자체보다 빠르게 바뀔 수 있다.</span></li></ul></section>
       <h2 id="intro"></h2>
       <p id="intro-p1"></p>
       <ul id="intro-ul"></ul>
@@ -443,6 +444,6 @@ if("IntersectionObserver" in window){
   ["intro","overview","companies","how"].forEach(id=>{const el=document.getElementById(id); if(el) obs.observe(el);});
 }
 </script>
-  <script src="/assets/editorial.js?v=4"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

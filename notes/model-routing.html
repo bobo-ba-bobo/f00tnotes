@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식." />
+  <meta name="description" content="요청의 특성과 성능·비용 요건에 맞춰 작업을 처리할 모델을 선택하는 방식이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="모델 라우팅 · f00tnotes¹" />
-  <meta property="og:description" content="모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식." />
+  <meta property="og:title" content="Model routing · f00tnotes¹" />
+  <meta property="og:description" content="요청의 특성과 성능·비용 요건에 맞춰 작업을 처리할 모델을 선택하는 방식이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/model-routing" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/model-routing.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/model-routing.png" />
-  <meta name="twitter:title" content="모델 라우팅 · f00tnotes¹" />
-  <meta name="twitter:description" content="모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식." />
-  <title>모델 라우팅 · f00tnotes¹</title>
+  <meta name="twitter:title" content="Model routing · f00tnotes¹" />
+  <meta name="twitter:description" content="요청의 특성과 성능·비용 요건에 맞춰 작업을 처리할 모델을 선택하는 방식이다." />
+  <title>Model routing · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/model-routing" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"모델 라우팅","description":"모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식.","url":"https://www.f00tnotes1.com/notes/model-routing","image":"https://www.f00tnotes1.com/assets/share/model-routing.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Model routing","description":"요청의 특성과 성능·비용 요건에 맞춰 작업을 처리할 모델을 선택하는 방식이다.","url":"https://www.f00tnotes1.com/notes/model-routing","image":"https://www.f00tnotes1.com/assets/share/model-routing.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">모델 라우팅</h1>
+      <h1 class="g-title" id="g-title">Model routing</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>모든 요청에 같은 모델을 쓰지 않고, 작업마다 어느 모델에 보낼지 고르는 방식.</p><p>An example</p><p>A desk sends routine forms to the quick queue and messy exceptions to a specialist. A bad triage decision sends the hard work to the wrong person.</p><p>In practice</p><p>Microsoft Foundry documents routing requests to different models. A cheaper model is not a saving if weak results require costly retries or human correction.</p><p>What to check</p><p>Measure cost and latency per accepted result, including escalations, not just the first model call.</p><a href="/research/the-90-percent-margin-is-dead">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>요청의 특성과 성능·비용 요건에 맞춰 작업을 처리할 모델을 선택하는 방식이다.</p><p>쉽게 말하면</p><p>접수대가 단순 서류는 빠른 창구로, 복잡한 예외는 전문가에게 보낸다. 분류가 틀리면 어려운 일이 잘못 배정된다.</p><p>실제로는</p><p>Microsoft Foundry는 요청별로 모델을 선택하는 방식을 문서화했다. 싼 모델을 써도 재시도나 사람 수정이 늘면 절감이 아닐 수 있다.</p><p>다음에 볼 것</p><p>첫 호출 단가가 아니라 상향 라우팅까지 포함한 최종 성공 건당 비용과 지연을 보자.</p><a href="/research/the-90-percent-margin-is-dead">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

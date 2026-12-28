@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="에이전트에게도 메모장과 일기장, 교과서, 몸에 밴 습관처럼 서로 다른 기억이 필요하다." />
+  <meta name="description" content="일시적인 작업 문맥, 과거 경험, 축적된 지식, 반복 작업의 절차를 구분해 Agent의 기억을 설계하는 관점이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="AI 메모리 네 가지 · f00tnotes¹" />
-  <meta property="og:description" content="에이전트에게도 메모장과 일기장, 교과서, 몸에 밴 습관처럼 서로 다른 기억이 필요하다." />
+  <meta property="og:title" content="The Four Types of AI Memory · f00tnotes¹" />
+  <meta property="og:description" content="일시적인 작업 문맥, 과거 경험, 축적된 지식, 반복 작업의 절차를 구분해 Agent의 기억을 설계하는 관점이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/memory-types" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/memory-types.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/memory-types.png" />
-  <meta name="twitter:title" content="AI 메모리 네 가지 · f00tnotes¹" />
-  <meta name="twitter:description" content="에이전트에게도 메모장과 일기장, 교과서, 몸에 밴 습관처럼 서로 다른 기억이 필요하다." />
-  <title>AI 메모리 네 가지 · f00tnotes¹</title>
+  <meta name="twitter:title" content="The Four Types of AI Memory · f00tnotes¹" />
+  <meta name="twitter:description" content="일시적인 작업 문맥, 과거 경험, 축적된 지식, 반복 작업의 절차를 구분해 Agent의 기억을 설계하는 관점이다." />
+  <title>The Four Types of AI Memory · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/memory-types" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"AI 메모리 네 가지","description":"에이전트에게도 메모장과 일기장, 교과서, 몸에 밴 습관처럼 서로 다른 기억이 필요하다.","url":"https://www.f00tnotes1.com/notes/memory-types","image":"https://www.f00tnotes1.com/assets/share/memory-types.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"The Four Types of AI Memory","description":"일시적인 작업 문맥, 과거 경험, 축적된 지식, 반복 작업의 절차를 구분해 Agent의 기억을 설계하는 관점이다.","url":"https://www.f00tnotes1.com/notes/memory-types","image":"https://www.f00tnotes1.com/assets/share/memory-types.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">AI 메모리 네 가지</h1>
+      <h1 class="g-title" id="g-title">The Four Types of AI Memory</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>에이전트에게도 메모장과 일기장, 교과서, 몸에 밴 습관처럼 서로 다른 기억이 필요하다.</p><p>에이전트 기억은 네 가지다. 작업 기억(working)은 지금 컨텍스트 윈도우에 든 내용이라 세션이 끝나면 사라진다. 에피소드 기억(episodic)은 지난 사건과 대화 기록이다. 의미 기억(semantic)은 한 분야의 안정적인 사실이다. 절차 기억(procedural)은 특정 사용자에게 잘 통하는 일 처리 방식과 패턴이다.</p><p>지금 에이전트가 제대로 갖춘 쪽은 사실상 작업 기억뿐이다. 나머지 셋을 오래 남기고 잘 꺼내는 일이 어렵고 대부분 풀리지 않았다. 이 글의 중심 주장도 여기 있다. 다들 추론만 볼 때, 오래 남는 세 기억 쪽에 시간이 갈수록 커지는 가치가 모인다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>일시적인 작업 문맥, 과거 경험, 축적된 지식, 반복 작업의 절차를 구분해 Agent의 기억을 설계하는 관점이다.</p><p>에이전트 기억은 네 가지다. 작업 기억(working)은 지금 컨텍스트 윈도우에 든 내용이라 세션이 끝나면 사라진다. 에피소드 기억(episodic)은 지난 사건과 대화 기록이다. 의미 기억(semantic)은 한 분야의 안정적인 사실이다. 절차 기억(procedural)은 특정 사용자에게 잘 통하는 일 처리 방식과 패턴이다.</p><p>지금 에이전트가 제대로 갖춘 쪽은 사실상 작업 기억뿐이다. 나머지 셋을 오래 남기고 잘 꺼내는 일이 어렵고 대부분 풀리지 않았다. 이 글의 중심 주장도 여기 있다. 다들 추론만 볼 때, 오래 남는 세 기억 쪽에 시간이 갈수록 커지는 가치가 모인다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>

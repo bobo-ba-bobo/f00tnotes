@@ -35,8 +35,8 @@
     put(a,'strong','home-title',name(p));
     var sub=ko&&(p.subtitle_ko||(label[p.id]||[])[1])||p.hook||p.subtitle;
     if(sub)put(a,'span','home-subtitle',sub);
-    if(p.readingTime)put(a,'span','home-readmeta',[p.readingTime,p.takeaways&&p.takeaways.length+' key takeaways',l('Read research ↗','리서치 읽기 ↗')].filter(Boolean).join(' · '));
-    if(x){var link=put(wrap,'a','home-second',l('Also read: ','함께 읽기: ')+name(x)+' ↗');link.href=url(x);}
+    if(p.readingTime)put(a,'span','home-readmeta',[ko?p.readingTime.replace(/\s*min(?:utes?)?\s*read/i,'분'):p.readingTime,p.takeaways&&p.takeaways.length+(ko?'개 핵심 요점':' key takeaways'),l('Read research ↗','리서치 읽기 ↗')].filter(Boolean).join(' · '));
+    if(x){var link=put(wrap,'a','home-second',l('Also read: ','함께 읽기 · ')+name(x)+' ↗');link.href=url(x);}
     research.replaceChildren(wrap);
   }).catch(function(){ /* Static published issue remains a usable fallback. */ });
   var notes=window.F00T_GLOSSARY&&window.F00T_GLOSSARY.terms;
@@ -46,7 +46,7 @@
       var nf=document.createDocumentFragment();
       rows.forEach(function(t){
         var a=put(nf,'a','home-note');a.href='/notes/'+encodeURIComponent(t.slug);
-        put(a,'strong',null,ko&&t.term_ko||t.term);
+        put(a,'strong',null,ko&&['gmv','gross-margin','secondary-sale'].includes(t.slug)?t.term_ko:t.term);
         put(a,'small',null,ko&&t.hover_ko||t.hover);
       });
       note.replaceChildren(nf);
@@ -55,7 +55,7 @@
   if(typeof STARTUPS!=='undefined'&&Array.isArray(STARTUPS)&&STARTUPS.length){
     var df=document.createDocumentFragment(),total=put(df,'div','home-total');
     put(total,'strong',null,STARTUPS.length);
-    put(total,'span',null,l('companies tracked','기록한 기업'));
+    put(total,'span',null,l('companies tracked','추적 중인 기업'));
     var count=STARTUPS.reduce(function(n,row){n[row.st]=(n[row.st]||0)+1;return n;},Object.create(null));
     put(df,'p','home-mini-stat',l('PRIVATE ','비상장 ')+(count.private||0)+l('  /  IPO ','  /  상장 ')+(count.ipo||0)+l('  /  M&A ','  /  인수 ')+(count.acquired||0));
     var rows=put(df,'div','home-data-list');

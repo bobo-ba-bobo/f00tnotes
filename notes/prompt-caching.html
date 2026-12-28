@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="프롬프트에서 바뀌지 않는 부분을 저장해 두고 재사용해 매번 다시 처리하는 비용을 아끼는 기능이다." />
+  <meta name="description" content="반복되는 입력 처리 결과를 재사용해 동일한 부분을 다시 계산하는 비용과 시간을 줄이는 방식이다." />
   <meta name="theme-color" content="#111413" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="f00tnotes¹" />
-  <meta property="og:title" content="프롬프트 캐싱 · f00tnotes¹" />
-  <meta property="og:description" content="프롬프트에서 바뀌지 않는 부분을 저장해 두고 재사용해 매번 다시 처리하는 비용을 아끼는 기능이다." />
+  <meta property="og:title" content="Prompt Caching · f00tnotes¹" />
+  <meta property="og:description" content="반복되는 입력 처리 결과를 재사용해 동일한 부분을 다시 계산하는 비용과 시간을 줄이는 방식이다." />
   <meta property="og:url" content="https://www.f00tnotes1.com/notes/prompt-caching" />
   <meta property="og:image" content="https://www.f00tnotes1.com/assets/share/prompt-caching.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.f00tnotes1.com/assets/share/prompt-caching.png" />
-  <meta name="twitter:title" content="프롬프트 캐싱 · f00tnotes¹" />
-  <meta name="twitter:description" content="프롬프트에서 바뀌지 않는 부분을 저장해 두고 재사용해 매번 다시 처리하는 비용을 아끼는 기능이다." />
-  <title>프롬프트 캐싱 · f00tnotes¹</title>
+  <meta name="twitter:title" content="Prompt Caching · f00tnotes¹" />
+  <meta name="twitter:description" content="반복되는 입력 처리 결과를 재사용해 동일한 부분을 다시 계산하는 비용과 시간을 줄이는 방식이다." />
+  <title>Prompt Caching · f00tnotes¹</title>
   <style>
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Light.ttf') format('truetype'); font-weight: 300; }
     @font-face { font-family: 'Pretendard'; src: url('/fonts/Pretendard-Regular.ttf') format('truetype'); font-weight: 400; }
@@ -130,9 +130,10 @@
   <link rel="canonical" href="https://www.f00tnotes1.com/notes/prompt-caching" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"프롬프트 캐싱","description":"프롬프트에서 바뀌지 않는 부분을 저장해 두고 재사용해 매번 다시 처리하는 비용을 아끼는 기능이다.","url":"https://www.f00tnotes1.com/notes/prompt-caching","image":"https://www.f00tnotes1.com/assets/share/prompt-caching.png","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Prompt Caching","description":"반복되는 입력 처리 결과를 재사용해 동일한 부분을 다시 계산하는 비용과 시간을 줄이는 방식이다.","url":"https://www.f00tnotes1.com/notes/prompt-caching","image":"https://www.f00tnotes1.com/assets/share/prompt-caching.png","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
 </head>
-<body>
+<body class="notes-page">
 
   <nav>
     <a href="/" class="brand"><img src="/assets/f00tnotes-logo.png" alt="f00tnotes¹"></a>
@@ -153,10 +154,10 @@
         <span class="g-eyebrow" id="g-cat">NOTES</span>
         <span class="g-diff" id="g-diff"></span>
       </div>
-      <h1 class="g-title" id="g-title">프롬프트 캐싱</h1>
+      <h1 class="g-title" id="g-title">Prompt Caching</h1>
       <p class="g-alternate" id="g-alternate" hidden></p>
     </header>
-    <main class="g-content" id="g-content"><!-- prerender --><p>프롬프트에서 바뀌지 않는 부분을 저장해 두고 재사용해 매번 다시 처리하는 비용을 아끼는 기능이다.</p><p>프롬프트에는 매 호출마다 똑같이 반복되는 긴 구간이 많다. 시스템 지시문, 툴 정의, 참고 문서가 그렇다. 프롬프트 캐싱은 첫 호출 뒤 이 구간을 저장해 둔다. 매번 다시 처리하고 과금하지 않으니 반복 구간의 비용과 지연이 크게 준다.</p><p>앱마다 따로 만들 필요 없이 모델 제공사가 기능으로 준다. 이 글에서는 앱이 하던 일을 랩이 가져가는 사례로 든다. 컨텍스트 엔지니어링의 우위가 깎이는 흐름과 같다.</p><a href="/research/the-forgetting-problem">관련 리서치 읽기</a><!-- /prerender --></main>
+    <main class="g-content" id="g-content"><!-- prerender --><p>반복되는 입력 처리 결과를 재사용해 동일한 부분을 다시 계산하는 비용과 시간을 줄이는 방식이다.</p><p>프롬프트에는 매 호출마다 똑같이 반복되는 긴 구간이 많다. 시스템 지시문, 툴 정의, 참고 문서가 그렇다. 프롬프트 캐싱은 첫 호출 뒤 이 구간을 저장해 둔다. 매번 다시 처리하고 과금하지 않으니 반복 구간의 비용과 지연이 크게 준다.</p><p>앱마다 따로 만들 필요 없이 모델 제공사가 기능으로 준다. 이 글에서는 앱이 하던 일을 랩이 가져가는 사례로 든다. 컨텍스트 엔지니어링의 우위가 깎이는 흐름과 같다.</p><a href="/research/the-forgetting-problem">연결된 리서치 읽기</a><!-- /prerender --></main>
   </div>
 
   <footer>
@@ -168,11 +169,11 @@
     </ul>
   </footer>
 
-  <script src="/assets/glossary-data.v3.js"></script>
+  <script src="/assets/glossary-data.v3.js?v=4"></script>
   <script src="/assets/glossary-figures.js"></script>
-  <script src="/assets/glossary.v3.js"></script>
+  <script src="/assets/glossary.v3.js?v=4"></script>
   <script>window.F00T && window.F00T.renderConceptPage();</script>
 
-  <script src="/assets/editorial.js?v=3"></script>
+  <script src="/assets/editorial.js?v=5"></script>
 </body>
 </html>
