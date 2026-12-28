@@ -32,7 +32,7 @@ const REGIONS = {
 const STARTUPS = [
   /* ---------- AI, data & developer tools ---------- */
   { n: 'OpenAI', c: 'US', s: 'AI', vn: 500, st: 'private' },
-  { n: 'Anthropic', c: 'US', s: 'AI', vn: 183, st: 'private' },
+  { n: 'Anthropic', c: 'US', s: 'AI', vn: 965, st: 'ipo', note: 'NASDAQ: ANT, 2026', url: '/startupdb/anthropic', valuationDate: '2026.05.28', valuationType: 'Series H', valuationSource: 'https://www.anthropic.com/news/series-h' },
   { n: 'Databricks', c: 'US', s: 'Data & AI', vn: 236, st: 'private', url: '/startupdb/databricks', valuationDate: '2026-12-16', valuationBasis: 'strategic funding announced', valuationSource: 'https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year' },
   { n: 'xAI', c: 'US', s: 'AI', vn: 80, st: 'private', note: 'Merged with X, 2025' },
   { n: 'Figure AI', c: 'US', s: 'Robotics', vn: 39, st: 'private' },
@@ -79,7 +79,7 @@ const STARTUPS = [
   { n: 'DeepMind', c: 'UK', s: 'AI', vn: 0.5, st: 'acquired', note: 'Google, ~$500M, 2014' },
 
   /* ---------- Fintech & crypto ---------- */
-  { n: 'Stripe', c: 'US', s: 'Payments', vn: 106.5, st: 'private' },
+  { n: 'Stripe', c: 'US', s: 'Payments', vn: 159, st: 'private', url: '/startupdb/stripe', valuationDate: '2026.02.24', valuationType: 'Tender', valuationSource: 'https://stripe.com/newsroom/news/stripe-2025-update' },
   { n: 'Revolut', c: 'UK', s: 'Neobank', vn: 75, st: 'private' },
   { n: 'Ripple', c: 'US', s: 'Crypto', vn: 40, st: 'private' },
   { n: 'Ramp', c: 'US', s: 'Fintech', vn: 32, st: 'private' },
@@ -176,7 +176,7 @@ const STARTUPS = [
   { n: 'Linear', c: 'US', s: 'Dev Tools', vn: 1.25, st: 'private' },
   { n: 'UiPath', c: 'Romania', s: 'Automation', vn: 35, st: 'ipo', note: 'NYSE: PATH, 2021' },
   { n: 'Snowflake', c: 'US', s: 'Data', vn: 33, st: 'ipo', note: 'NYSE: SNOW, 2020' },
-  { n: 'Figma', c: 'US', s: 'Design', vn: 20, st: 'ipo', note: 'NYSE: FIG, 2025' },
+  { n: 'Figma', c: 'US', s: 'Design', vn: 20, st: 'ipo', note: 'NYSE: FIG, 2025', url: '/startupdb/figma' },
   { n: 'GitLab', c: 'US', s: 'Dev Tools', vn: 11, st: 'ipo', note: 'NASDAQ: GTLB, 2021' },
   { n: 'Confluent', c: 'US', s: 'Data', vn: 9.1, st: 'ipo', note: 'NASDAQ: CFLT, 2021' },
   { n: 'Datadog', c: 'US', s: 'Observability', vn: 7.8, st: 'ipo', note: 'NASDAQ: DDOG, 2019' },
