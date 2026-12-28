@@ -112,3 +112,11 @@ body .art-body h2[id]{scroll-margin-top:110px}
 .report-links a:hover,.art-body section a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 #facts,#references{scroll-margin-top:155px}
 html[data-theme=light] body:has(.reading-mode) :is(.action,form button){color:white}
+/* Consistent, quiet editorial navigation and reading contrast. */
+html[data-theme=light] .home-pane .home-meta,html[data-theme=light] .home-pane .card-issue{color:var(--text-3);opacity:1}
+body>nav .nav-links a{font-size:12px;letter-spacing:.035em}
+html[data-theme] body>nav .nav-links a[aria-current=page]{color:var(--accent)}
+.db-latest{margin:14px 0;color:var(--text-3);font-size:13px;line-height:1.55}
+.db-latest a,.db-snapshot a{color:var(--accent)}
+.db-snapshot{margin-bottom:32px}
+@media(max-width:700px){body>nav .nav-links a{font-size:11px;letter-spacing:0}}

@@ -23,7 +23,8 @@
     item.innerHTML = '<a href="/startupdb">Startup DB</a>';
     var instagram = links.querySelector('a[href*="instagram"]');
     if(document.documentElement.lang==='ko')item.firstChild.textContent='기업 데이터';
-    links.insertBefore(item, instagram ? instagram.closest('li') : links.lastElementChild);
+    const about=links.querySelector('a[href="/about"]');
+    links.insertBefore(item, about ? about.closest('li') : instagram ? instagram.closest('li') : links.lastElementChild);
   }
   document.querySelectorAll('.nav-links a').forEach(function (a) {
     var path = new URL(a.href).pathname;

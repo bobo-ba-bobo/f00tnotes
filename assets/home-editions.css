@@ -47,3 +47,15 @@
 [data-lang="ko"] .home-hero .hero-desc,[data-lang="ko"] .home-note small{word-break:keep-all}
 
 .home-readmeta{display:block;margin-top:10px;font-family:"IBMPlexMono",monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;opacity:0.65;}
+
+.home-vc{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,1.6fr);gap:clamp(24px,6vw,85px);padding:38px 0;margin-top:28px;border-top:1px solid var(--border)}
+.home-vc h2{font-size:clamp(25px,3vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.2;margin-bottom:12px}
+.home-vc p{font-size:15px;color:var(--text-2);max-width:36ch;line-height:1.7}
+.home-vc-all{display:inline-block;margin-top:18px;font-size:14px;border-bottom:1px solid var(--border-h);padding-bottom:3px}
+.home-vc-list{border-top:1px solid var(--border-s)}
+.home-vc-list a{display:grid;grid-template-columns:110px 95px minmax(0,1fr) 16px;align-items:center;gap:10px;padding:17px 0;border-bottom:1px solid var(--border-s);font-size:14px}
+.home-vc-list small{font:10px IBMPlexMono,monospace;color:var(--text-3)}
+.home-vc-list strong{font-size:17px;font-weight:600}
+.home-vc-list span{color:var(--text-2);line-height:1.4}
+.home-vc-list a:hover{color:var(--accent);background:var(--bg-raised)}
+@media(max-width:760px){.home-vc{display:block;padding:24px 0}.home-vc-list{margin-top:24px}.home-vc-list a{grid-template-columns:85px 1fr 14px;gap:5px 12px}.home-vc-list span{grid-column:2/4;grid-row:2}.home-vc-list b{grid-column:3;grid-row:1}}

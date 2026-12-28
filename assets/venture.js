@@ -2,7 +2,7 @@ const lessons = [
 {
  company:'에어비앤비', year:2009, round:'초기 투자', concept:'공급 밀도',
  title:'빈방이 몇 개 있어야 시장이 열릴까?',
- scene:'여행자가 호텔 대신 개인의 빈방을 예약합니다. 창업팀은 뉴욕을 직접 찾아가 집주인들을 만나고 숙소 사진을 개선합니다. 이 팀에 투자하자는 동료는 사진만 바꿔도 예약이 늘 수 있다고 말합니다. 다른 동료는 도시마다 창업자가 직접 뛰어야 한다면 확장이 어렵다고 봅니다.',
+ scene:'여행자가 호텔 대신 개인의 빈방을 예약합니다. 창업팀은 뉴욕을 직접 찾아가 집주인들을 만나고 숙소 사진을 개선합니다. 폴 그레이엄의 2020년 회고에 따르면, 당시 창업팀은 집주인이 임대료를 마련하기 위해 서비스를 이용한다는 사실도 알게 됐습니다. 이 팀에 투자하자는 동료는 사진만 바꿔도 예약이 늘 수 있다고 말합니다. 다른 동료는 도시마다 창업자가 직접 뛰어야 한다면 확장이 어렵다고 봅니다.',
  lesson:'여행객에게 중요한 건 전 세계의 방 개수보다 원하는 날짜에 목적지 근처에서 예약할 수 있는 방의 수입니다. 이렇게 거래가 일어나는 좁은 범위에 공급이 얼마나 모여 있는지를 공급 밀도라고 합니다.',
  task:'서울의 한 대학 축제 기간에만 예약이 몰렸다고 가정해 보세요. 관광객의 평소 수요와 행사 특수를 구분하려면 어떤 날짜와 지역을 비교하겠어요?',
  test:'사진을 바꾼 집은 주인도 더 적극적이었을 수 있습니다. 비슷한 위치와 가격의 숙소를 무작위로 나눠 한쪽만 먼저 촬영하고, 같은 기간 검색 노출당 예약률을 비교해 보세요. 예약률이 그대로라면 사진보다 가격이나 신뢰가 문제일 수 있습니다.',
@@ -10,7 +10,7 @@ const lessons = [
  outcome:'세쿼이아는 투자했고 에어비앤비는 2020년 상장했습니다. 상장 사실만으로 사진 촬영의 효과를 입증할 수 있을까요? 당시의 실험 기록과 훗날의 회사 성과를 구분해 보세요.',
  sources:[
  ['투자자 블로그','프레드 윌슨의 투자 거절 회고','https://avc.com/2011/03/airbnb/','거절 당시의 우려 중 지금도 유효한 것을 고르세요.'],
- ['에세이','폴 그레이엄이 기억하는 초기 창업팀','https://paulgraham.com/airbnb.html','창업자가 직접 움직여서만 알 수 있었던 정보는 무엇인가요?'],
+ ['에세이','폴 그레이엄이 기억하는 초기 창업팀','https://essays.paulgraham.com/airbnbs.html','창업자가 직접 움직여서만 알 수 있었던 정보는 무엇인가요?'],
  ['기업 공시','에어비앤비 상장 신고서','https://www.sec.gov/Archives/edgar/data/1559720/000119312520294801/d81668ds1.htm','숙소 제공자와 여행자 양쪽의 위험을 찾아보세요.']]
 },
 {
@@ -42,7 +42,6 @@ const lessons = [
 }
 ]
 lessons[0].sources.push(['도서','앤드루 첸의 《콜드 스타트》','https://www.coldstart.com/','처음으로 거래가 반복될 만큼 작은 시장을 어떻게 정할까요?'])
-lessons[1].sources.push(['창업자 인터뷰','토니 쉬가 말하는 도어대시의 성장','https://www.youtube.com/results?search_query=Tony+Xu+DoorDash+Stanford+View+From+The+Top','영상 검색에서 스탠퍼드 대담을 찾아 초기 고객에게 배운 점을 적어 보세요.'])
 lessons.push(...[
   {
     "company": "슬랙",
@@ -285,80 +284,139 @@ lessons.push(...[
     ]
   }
 ])
-const menu={learn:'학습 과정',cases:'투자 사례',library:'자료실',people:'투자자',concepts:'핵심 개념',notes:'내 노트'}
-const main=document.querySelector('main')
-const nav=document.querySelector('nav')
+
+lessons[0].sources.push(['투자자 회고','폴 그레이엄 · What We Look for in Founders (2010)','https://essays.paulgraham.com/founders.html','창업자의 문제 해결 방식과 초기 시장의 불확실성을 구분해 보세요.'])
+lessons.push({
+ company:'위워크', year:2019, round:'상장 직전 검토', concept:'기간 불일치',
+ title:'고객은 단기로 계약하지만 회사는 장기로 빌린다',
+ scene:'2019년 8월, 위워크는 상장 신고서를 제출했습니다. 6월 말 기준 계약된 미래 최소 리스 지급액(할인 전)은 472억 달러였습니다. 공유 오피스 고객은 유연한 공간 사용을 원하지만, 회사는 건물주에게 장기 임차료를 지급해야 합니다.',
+ lesson:'매출이 반복된다는 사실과 현금 지급 의무가 같은 기간에 발생한다는 사실은 별개입니다. 수요가 줄어도 남아 있는 리스 계약은 바로 사라지지 않습니다.',
+ task:'경기 침체로 멤버십의 재계약률이 크게 하락한다고 가정하세요. 지점별로 어떤 데이터를 받아야 고정 지급 의무를 버틸 수 있을지 판단할 수 있나요? 계약을 종료할 수 있는 권리도 검토하세요.',
+ test:'공실률, 신규 계약 기간, 현금성 자산, 임대료 지급 일정과 해지 조항을 함께 보세요. 전체 매출 성장률만으로 자금 여력을 판단할 수 없습니다. 472억 달러는 일시에 갚는 부채가 아니라 여러 기간에 걸친 할인 전 리스 의무입니다.',
+ outcome:'2019년 9월 30일 회사는 상장 신청을 철회했습니다. 당시의 철회 사실은 모든 초기 투자 판단이 잘못됐음을 증명하지 않습니다. 가격, 투자조건과 당시 정보에 따라 합리적 판단은 달라질 수 있습니다.',
+ sources:[
+ ['당시 공시','위워크 2019년 8월 S-1','https://www.sec.gov/Archives/edgar/data/1533523/000119312519220499/d781982ds1.htm','Lease obligations와 risk factors를 함께 읽으세요.'],
+ ['사후 결과','SEC 상장 신청 철회 · 2019-09-30','https://www.sec.gov/Archives/edgar/data/1533523/000119312519258913/0001193125-19-258913-index-headers.html','판단을 기록한 뒤 결과를 확인하세요.']]
+})
+lessons.push(
+{company:'트윌리오',year:2009,round:'시드 · 실제 투자 메모',concept:'제품 실행력',title:'매출이 더디게 늘어도 좋은 투자일까?',scene:'2009년 11월 베세머의 투자 검토 당시 트윌리오는 개발자가 통신 기능을 웹 API로 구현하도록 돕는 서비스였습니다. 출시 9개월 후 월 반복매출은 약 2만 달러였습니다. 대기업과의 협의가 진행 중이었지만 유료 사용의 깊이는 확인이 필요했습니다.',lesson:'초기에는 현재 매출만으로 미래 시장을 판단하기 어렵습니다. 제품을 사용해 문제를 해결하는 속도, 재사용, 사용량 증가, 고객이 직접 도입하는 경로가 더 강한 선행 신호일 수 있습니다.',task:'한정된 시드 투자 예산이 있습니다. 성장세가 아직 폭발적이지 않은 통신 API 회사에 투자하려면 어떤 개발자와 어떤 대기업 담당자를 만나겠습니까? 사용 실험과 본계약을 구분하는 질문을 적으세요.',test:'고객 개발자에게 기존 방법으로 걸린 시간과 새 방법으로 걸린 시간을 묻고, 재구현 시 떠날 비용과 제품 장애 시 대체재를 확인하세요. 대기업에서는 예산·트래픽·서비스 배포 범위가 실제로 확정됐는지 조사할 수 있습니다.',person:'베세머 벤처 파트너스',view:'2009년 11월 6일 공개된 당시 메모에는 12만 5천 달러 초기 투자 권고가 담겨 있습니다. 팀의 제품 개발 속도와 고객 반응을 긍정적으로 보되 시장 크기와 영업 성과를 더 확인하려 했습니다.',outcome:'후속 투자 과정은 베세머의 2017년 회고에서 확인할 수 있습니다. 초기 소액 투자와 시리즈 A 전체를 결정하는 절차를 구분했던 점을 복기해 보세요.',sources:[['원본 투자 메모','Bessemer · Twilio (2009-11-06)','https://www.bvp.com/memos/twilio','당시 투자자가 확인한 고객 사례와 미확정 영업 기회를 구분하세요.'],['투자자 회고','Bessemer · An inside look at our investment process for Twilio','https://www.bvp.com/atlas/an-inside-look-at-our-investment-process-for-twilio/','후속 라운드에서 새롭게 확인한 근거를 비교하세요.']]},
+{company:'쇼피파이',year:2010,round:'시리즈 A · 실제 투자 메모',concept:'플랫폼 확장',title:'작은 판매자를 잡으면 더 큰 고객도 따라올까?',scene:'2010년 쇼피파이는 중소 판매자에게 온라인 상점을 만드는 소프트웨어를 제공했습니다. 기본 제품 밖의 기능은 외부 앱 개발자가 제공할 수 있었습니다. 기존 기업용 솔루션의 복잡함을 줄이는 동시에 더 큰 판매자로 확장할 수 있을지가 관건이었습니다.',lesson:'소규모 고객에게 단순하게 제공하는 제품과 복잡한 기능을 모두 자체 개발하는 방식은 다릅니다. 외부 개발자가 기능을 공급하는 생태계가 고객의 확장과 함께 성장한다면 기존 핵심 제품을 복잡하게 만들지 않고도 새 시장에 접근할 수 있습니다.',task:'매장 다섯 곳을 운영하는 고객과 매장 하나를 운영하는 고객이 있습니다. 두 고객을 같은 제품으로 만족시키려면 무엇은 핵심 제품에 넣고 무엇은 외부 앱에서 해결해야 할까요? 누가 앱을 만들어야 경제성이 생길까요?',test:'고객 규모별 잔존율, 실제 앱 설치 이후 활용률, 개발자의 수익 및 플랫폼 의존도를 비교하세요. 앱 숫자가 늘어도 유료 가치가 커지지 않는다면 플랫폼 투자 가설을 다시 검토해야 합니다.',person:'베세머 벤처 파트너스',view:'2010년 10월 12일 메모는 2,500만 달러 프리머니에 500만 달러를 투자하는 시리즈 A 조건을 설명합니다. 저비용으로 확보한 고객이 성장하면서 거래수익을 늘리고 앱 생태계가 차별화한다는 관점이었습니다.',outcome:'쇼피파이는 2015년 상장했습니다. 메모에 포함된 당시 기업가치 기대와 사후 회고를 함께 읽고, 초기 분석이 과소평가했던 성장 경로를 생각해 보세요.',sources:[['원본 투자 메모','Bessemer · Shopify (2010-10-12)','https://www.bvp.com/memos/shopify','제품, 경쟁, 투자 조건과 결과 분석 부분을 비교하세요.'],['투자사 포트폴리오','Bessemer · Shopify','https://www.bvp.com/portfolio/shopify','실제 상장 결과와 초기 가설을 구분하세요.']]},
+{company:'트위치',year:2012,round:'시리즈 B · 실제 투자 메모',concept:'잠재 시장',title:'게임을 하는 사람이 아니라 보는 사람에게 투자한다',scene:'2012년 게임 방송 시장은 아직 낯설었습니다. 트위치는 저스틴TV에서 게임 중심으로 방향을 바꾼 뒤 방송하는 게이머와 시청자의 상호작용을 만들고 있었습니다. 유튜브 같은 대형 영상 플랫폼이 따라올 가능성도 있었습니다.',lesson:'현재 지출이 적은 시장이라도 사람들이 이미 시간과 관심을 쓰고 있다면 다른 사업 모델이 만들어질 수 있습니다. 다만 관심이 실제 수익으로 전환될지, 방송자가 경쟁 서비스로 이동하기 쉬운지를 분리해서 봐야 합니다.',task:'시청 시간이 빠르게 늘지만 유료 구독의 미래가 불확실합니다. 경쟁사가 더 많은 방송자 창작 보상을 제안하면 방송자와 시청자가 얼마나 이탈할까요? 유효한 증거와 필요 없는 지표를 구분해 보세요.',test:'시청 횟수보다 동시 시청, 팬과 방송자의 관계 지속성, 방송자 다중 플랫폼 사용, 대체 플랫폼의 기능 격차를 조사하세요. 시장 규모는 기존 게임 판매액이 아니라 새로운 시청 행태에 근거해 가설로 모델링해야 합니다.',person:'베세머 벤처 파트너스',view:'2012년 투자 메모에서 베세머는 5,300만 달러 프리머니의 1,800만 달러 라운드에 1,300만 달러 투자를 권고했습니다. 게임을 시청하는 잠재 수요를 믿었지만 시장 크기를 핵심 위험으로 보았습니다.',outcome:'2014년 아마존이 트위치를 인수했습니다. 투자 이후 성과와 2012년 당시 합리적으로 확인할 수 있었던 증거를 따로 평가하세요.',sources:[['원본 투자 메모','Bessemer · Twitch (2012)','https://www.bvp.com/memos/twitch','시장 크기 및 유튜브 경쟁 위험을 어떤 증거로 검토했는지 읽으세요.'],['투자자 회고','Bessemer · Twitch와 Periscope의 투자 메모','https://www.bvp.com/atlas/a-look-at-the-internal-memos-of-twitch-and-periscope','유사한 기술과 다른 시장 진입 시점을 비교하세요.'],['투자사 포트폴리오','Bessemer · Twitch','https://www.bvp.com/portfolio/twitch','인수 결과를 확인하세요.']]}
+)
+const groups=[{id:'early',label:'초기 시장과 팀',indices:[0,1,2,16,17,18]},{id:'software',label:'소프트웨어와 고객',indices:[3,4,5,6,7]},{id:'marketplace',label:'플랫폼과 유통',indices:[8,9,10,11]},{id:'risk',label:'성장과 위험',indices:[12,13,14,15]}]
+const menu={learn:'둘러보기',cases:'투자 사례',library:'자료실',people:'투자자',concepts:'핵심 개념',notes:'내 노트'}
+const main=document.querySelector('main'),nav=document.querySelector('.vc-subnav')
 const key=i=>'venture:'+lessons[i].company
-function read(i){
- try{return JSON.parse(localStorage.getItem(key(i)))||{}}catch{return {}}
+const read=i=>{try{return JSON.parse(localStorage.getItem(key(i)))||{}}catch{return{}}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const actual=i=>i<3||i>=16
+const kind=i=>i>=16?'원본 투자 메모':i<3?'초기 투자 재구성':'공시 기반 사례'
+const number=i=>String(i+1).padStart(2,'0')
+const groupOf=i=>groups.find(g=>g.indices.includes(i)).label
+const caseHref=i=>'#case-'+i
+const examples=[
+ ['같은 숙소 100개, 다른 선택 폭','가상 · 동네별 공급량을 균등 분배한다는 가정',[['10개 동네 분산',10,'10개'],['2개 동네 집중',50,'50개']],'실제 에어비앤비 수치가 아닌 공급 밀도 설명용 예시.'],
+ ['첫 주문자 100명의 재주문','가상 · 동일 관찰 기간의 100명',[['재주문 없음',60,'60명'],['쿠폰 재주문',30,'30명'],['제값 재주문',10,'10명']],'쿠폰 사용자를 모두 쿠폰 의존 고객으로 단정할 수 없다.'],
+ ['물류센터 손익분기 주문량','가상 · 월 고정비 1억 원',[['건당 1천 원',100000,'100,000'],['건당 1,500원',66667,'66,667']],'처리능력과 증설 비용은 별도 검토해야 한다.'],
+ ['전환율의 분모','가상 · 최초 100개 조직, 잔존 50개, 결제 20개',[['최초 가입 기준',20,'20%'],['잔존 조직 기준',40,'40%']],'동일한 20곳이라도 분모가 다르면 결과가 달라진다.'],
+ ['직원 10명 초과 고객의 매출 비중','공시 · 2017~2019년 1월 말 종료 회계연도',[['2017',69,'69%'],['2018',75,'75%'],['2019',78,'78%']],'아래 공시 원문에서 고객 정의를 확인. 직원 10명 초과는 대기업과 동일하지 않다.'],
+ ['같은 고객 집단의 두 유지율','가상 · 최초 10개 조직, 6개 잔존',[['고객 유지율',60,'60%'],['매출 유지율',158,'158%']],'기존 고객 집단의 매출 변화와 고객 수 변화는 다른 지표다.'],
+ ['도입한 보안 모듈 수','공시 · 2019년 1월 말 유료 구독 고객',[['4개 미만',53,'53%'],['4개 이상',47,'47%']],'단순 도입 수를 실제 사용량이나 인과관계로 해석할 수 없다.'],
+ ['사용과 구매는 다르다','가상 · 대학 협업 소프트웨어 계약',null,'사용자 2,000명 → 구매 권한자 → 대학 1곳 계약'],
+ ['거래액 100만 원의 플랫폼 수입','가상 · 공급자가 부담하는 수수료와 구매자 이용료',[['공급자 수수료',10,'10만 원'],['구매자 이용료',3,'3만 원']],'총 거래액과 회계상 매출은 다를 수 있다.'],
+ ['월간 사용 빈도의 분포','가상 · 100명, 총 500회 탑승',[['상위 10명',41,'41회'],['나머지 90명',1,'1회']],'전체 평균은 5회이나 특정 고객군 의존도를 가린다.'],
+ ['요청 중 성사된 비율','가상 · 같은 지역, 시간대의 두 주',[['첫째 주',80,'80%'],['둘째 주',65,'65%']],'성사 건수는 80건에서 130건으로 증가했지만 비율은 하락.'],
+ ['연간 순이용자와 월평균 이용자','공시 · 2021년 3월까지 12개월, 중국',[['연간',377,'3.77억'],['월평균',156,'1.56억']],'기간이 달라 동일한 활동 지표가 아님.'],
+ ['처리비가 순이익에 미치는 영향','가상 민감도 · 2017년 공시 수치를 기반으로 기타 비용과 세금 고정',[['기존 순이익',500,'$5M'],['매출의 1% 추가 비용',100.4,'$1M']],'반올림. 실제 미래 수익 예측이 아닌 가정.'],
+ ['1분기 소매 판매 대수','공시 · 2018년은 당시 회사 예상치',[['2017년 실적',8334,'8,334'],['2018년 예상',18450,'18,450']],'예상과 확정 실적을 구분해야 한다.'],
+ ['2020년 총순매출 구성','공시 · 거래 기반 $720M, 총순매출 약 $959M',[['거래 기반',75,'75%'],['이자 및 기타',25,'25%']],'반올림. 매출 의존도와 이익 의존도는 다르다.'],
+ ['리스 계약과 수요의 시간 차','구조도 · 계약 기간 불일치',null,'단기 고객 계약 → 공실 가능성 → 장기 임차료 지급 의무'],
+ ['시드에서 확인할 신호','투자 메모 · 2009년 11월',null,'제품 사용 → 실제 배포 → 반복 사용량 → 매출'],
+ ['성장의 두 번째 축','투자 메모 · 2010년 10월',null,'판매자 유입 → 앱 개발 수요 → 외부 개발자 → 더 많은 기능'],
+ ['새 시장의 만들어지는 과정','투자 메모 · 2012년',null,'방송자 → 시청자 커뮤니티 → 광고·구독 수요']
+]
+const lenses=[
+ ['직접 관찰해서 새로운 거래 방식이 확인되면 작은 지역에서도 가설을 검증할 수 있다.','특정 행사 특수와 적극적인 집주인의 효과를 일반 수요로 잘못 해석할 위험.'],
+ ['팀이 직접 배달하면서 고객이 어떤 불편에 돈을 내는지 빠르게 확인할 수 있다.','창업자가 시간을 무료로 투입한 경제성이 유료 배달로 확장되지 않을 수 있다.'],
+ ['빠른 배송이 재구매를 만들고 지역 주문 밀도가 높아지면 고정비 회수가 가능하다.','주문 밀도가 낮은 신규 지역에서 투자비를 회수하기 전 현금이 소진될 수 있다.'],
+ ['무료 팀이 유료 기능을 자연스럽게 필요로 한다면 효율적인 고객 확보 경로가 된다.','무료 이용의 이유가 가격이라면 팀 수가 늘어도 유료 예산은 늘지 않는다.'],
+ ['사용자가 고객 조직에서 자체적으로 확산될 수 있다.','고객 분류가 작동 방식보다 과장된 기업영업 기대를 만들 수 있다.'],
+ ['기존 고객의 작업량 성장에 따라 매출이 복리로 늘어날 수 있다.','고객 집중도와 인프라 비용이 확대되면 순매출 유지율이 이익으로 이어지지 않을 수 있다.'],
+ ['모듈을 추가할수록 고객 업무에 통합되고 교체가 어려워질 가능성.','할인 묶음 판매와 대형 고객 선택 효과라면 락인 신호가 아니다.'],
+ ['팀 단위의 도입이 전사 계약으로 전환되는 제품 주도 성장 경로.','사용과 구매 권한이 분리되어 보안 심사나 예산 타이밍에 막힐 수 있다.'],
+ ['기업이 반복해서 인력을 구하면 플랫폼에 남을 이유와 거래량이 증가한다.','거래 상대가 직접 계약으로 이탈하거나 경쟁 플랫폼을 병행할 수 있다.'],
+ ['통근 고객이 반복 사용하면 수요가 예측 가능해진다.','일회성 행사 고객이 활동 지표를 부풀리거나 일부 고객이 대부분의 매출을 만들 수 있다.'],
+ ['지역 거래가 쌓이면 차량과 승객이 서로를 더 빠르게 찾는다.','도시별 공급 균형과 기사 인센티브 비용이 다르면 전체 규모가 방어력을 보장하지 않는다.'],
+ ['다양한 주행 목적이 이용 빈도를 높이고 다른 서비스를 교차 판매할 가능성.','연간·월간 이용자 집합의 관찰 기간이 달라 실제 이탈 원인을 알기 어렵다.'],
+ ['브랜드와 상품 선별이 반복 구매를 만들면 고객 확보비 부담을 낮출 수 있다.','반품, 재고와 물류에 작은 비용 증가만 발생해도 이익이 크게 줄 수 있다.'],
+ ['구매와 배송 경험을 표준화하면 기존 중고차 거래보다 신뢰를 얻을 수 있다.','재고 보유와 자금 조달 비용이 성장과 함께 급격히 늘어날 수 있다.'],
+ ['거래 접근성을 개선하고 직접 수수료가 없어 신규 고객이 빠르게 유입된다.','거래빈도, 규제와 거래상대방 지급 단가가 매출을 좌우한다.'],
+ ['유연한 오피스가 기업의 고정 사무실 수요를 대체하는 새로운 카테고리가 될 수 있다.','고객은 쉽게 떠날 수 있어도 건물 임차료 지급 의무는 남는다.'],
+ ['고객이 직접 API를 사용하며 제품 개발 속도와 적용 범위를 확인할 수 있다.','대기업 검토가 계약으로 이어지지 않거나 통신 사업자에게 가격 결정권이 있을 수 있다.'],
+ ['작은 판매자가 성장하고 외부 앱이 고객별 기능을 제공하면 시장 확장성이 생긴다.','판매자의 이탈과 앱 개발자 수익성이 나쁘면 생태계가 성장하지 못한다.'],
+ ['방송과 채팅이 결합되어 게임 플레이와 다른 새로운 소비 행태를 만들 수 있다.','규모 있는 영상 플랫폼이 기능을 복제하면 방송자가 이동하거나 광고·구독 수요가 부족할 수 있다.']
+]
+function graphic(i){
+ const colors=['#9bb0a6','#d46155','#c8b084']; const c=colors[i%3]
+ if(i===18)return '<svg viewBox="0 0 250 130" role="img" aria-label="방송과 시청자 연결 도식"><rect x="23" y="30" width="98" height="65" rx="3" fill="none" stroke="currentColor"/><path d="M60 48l29 15-29 15z" fill="'+c+'"/><path d="M121 62h35m0 0v-30m0 30v30" stroke="currentColor" fill="none"/><g fill="'+c+'"><circle cx="173" cy="31" r="6"/><circle cx="173" cy="61" r="6"/><circle cx="173" cy="92" r="6"/></g><path d="M180 31h40m-40 30h32m-32 31h43" stroke="currentColor" opacity=".35"/></svg>'
+ if(i===17)return '<svg viewBox="0 0 250 130" role="img" aria-label="판매자와 외부 앱 생태계"><rect x="90" y="43" width="70" height="48" rx="3" fill="'+c+'"/><path d="M90 51H43V28m117 23h47V28M90 82H43v25m117-25h47v25" stroke="currentColor" fill="none"/><g fill="none" stroke="currentColor"><rect x="25" y="14" width="36" height="25"/><rect x="189" y="14" width="36" height="25"/><rect x="25" y="95" width="36" height="25"/><rect x="189" y="95" width="36" height="25"/></g><text x="125" y="71" fill="#141716" text-anchor="middle" font-size="11">STORE</text></svg>'
+ return '<svg viewBox="0 0 250 130" role="img" aria-label="API 연결 도식"><g fill="none" stroke="currentColor"><rect x="20" y="38" width="60" height="51" rx="3"/><rect x="105" y="38" width="43" height="51" rx="3"/><rect x="178" y="18" width="49" height="34" rx="3"/><rect x="178" y="75" width="49" height="34" rx="3"/><path d="M80 64h25m43 0h16V35h14m-14 29v28h14"/></g><rect x="108" y="41" width="37" height="45" fill="'+c+'"/><text x="126" y="67" fill="#121514" text-anchor="middle" font-size="11">API</text><path d="M31 56h38m-38 8h26m-26 8h32" stroke="currentColor" opacity=".55"/></svg>'
 }
-function sources(l){
- return l.sources.map(([type,name,url,hint])=>`<a href="${url}" target="_blank" rel="noopener">${type} · ${name} ↗</a><p>${hint}</p>`).join('')
-}
-function row(l,i){
- return `<a class="row" href="#case-${i}"><small>${String(i+1).padStart(2,'0')}　${l.company} · ${l.year}년</small><b>${l.title}</b><span>${read(i).choice?'기록 있음':l.concept} →</span></a>`
-}
-function render(){
- const route=location.hash.slice(1)
- const id=Number(route.match(/^case-(\d+)$/)?.[1])
- const i=lessons[id]?id:-1
- const page=i>=0?'cases':Object.hasOwn(menu,route)?route:'learn'
- nav.innerHTML=Object.entries(menu).map(([id,name])=>`<a href="#${id}" ${id===page?'aria-current="page"':''}>${name}</a>`).join('')
- const intro=`<small>벤처투자 입문　 /　 전 ${lessons.length}강　·　무료</small>`
- if(i>=0){
-  const l=lessons[i], saved=read(i)
-  main.innerHTML=`<small>제${i+1}강　 /　 ${l.company} · ${l.year}년 · ${l.round}</small>
-  <h1>${l.title}</h1><section><article>
-  <small>공개 자료로 재구성한 상황입니다. 동료의 의견과 실습 수치는 가상입니다.</small>
-  <p>${l.scene}</p><h2>창업자에게 무엇을 묻겠어요?</h2><p>${l.task}</p>
-  <form><select aria-label="투자 판단" required><option value="">판단을 선택하세요</option><option>투자</option><option>보류 후 추가 조사</option><option>투자 거절</option></select>
-  <textarea aria-label="투자 메모" required rows="5" placeholder="판단 근거와 실습 답을 적어 보세요. 어떤 증거가 나오면 생각을 바꾸겠어요?"></textarea>
-  <small>저장한 메모는 이 브라우저에서만 볼 수 있습니다.</small><br>
-  <button>기록하고 복기하기</button><span role="status"></span></form>
-  <details><summary>해설과 근거 보기</summary>
-  <h2>가설을 검증하는 방법</h2><p>${l.test}</p>
-  <h2>${l.person?l.person+'의 관점':'다음 실사에서 확인할 것'}</h2>${l.view?'<p>'+l.view+'</p>':''}<p>${l.outcome}</p>
-  <h2>근거를 따라 읽기</h2><small>일부 외부 원문은 영어입니다.</small>${sources(l)}
-  <a class="action" href="${i===lessons.length-1?'#notes':'#case-'+(i+1)}">${i===lessons.length-1?'내 노트 보기':'다음 사례'} →</a></details>
-  </article><aside><h2>¹ ${l.concept}</h2><p>${l.lesson}</p>
-  <a href="#concepts">개념 비교하기 →</a><a href="#case-${(i+1)%lessons.length}">함께 볼 사례 · ${lessons[(i+1)%lessons.length].company} →</a></aside></section>`
-  const form=main.querySelector('form')
-  const [choice,memo]=form.elements
-  choice.value=saved.choice||''
-  memo.value=saved.memo||''
-  form.onsubmit=e=>{
-   e.preventDefault()
-   const status=form.querySelector('span')
-   if(!memo.value.trim()){status.textContent='근거를 적어 주세요.';return}
-   try{
-    localStorage.setItem(key(i),JSON.stringify({choice:choice.value,memo:memo.value}))
-    status.textContent='저장했습니다.'
-   }catch{status.textContent='브라우저 저장이 차단되어 기록하지 못했습니다.'}
-   const details=main.querySelector('details')
-   details.open=true
-   details.scrollIntoView()
-  }
- }else{
-  main.innerHTML=intro+(page==='learn'?`<h1>그때, 당신이라면<br>투자했을까요?</h1><p>1~3강에서는 초기 투자와 사업 확장을 검토합니다. 4강부터는 증권신고서를 읽고 그 시점에 투자할지 판단합니다. 실습 수치는 계산을 위한 가정입니다. 당시 알 수 있던 사실과 나중에 드러난 결과를 나눠 읽고, 내 판단을 바꿀 증거를 찾아보세요.</p>`:`<h1>${menu[page]}</h1>`)
-  if(page==='library')main.insertAdjacentHTML('beforeend','<p>외부 자료에는 영어 원문과 영상 검색이 포함됩니다. 투자 결과가 먼저 드러날 수 있습니다.</p>')
-  lessons.forEach((l,j)=>{
-   if(page==='people'&&!l.person)return
-   const saved=read(j)
-   const body={
-    library:`<h2>${l.company}</h2>${sources(l)}`,
-    people:`<h2>${l.person}</h2><p>${l.view}</p>`,
-    concepts:`<h2>${l.concept}</h2><p>${l.lesson}</p>`,
-    notes:`<h2>${l.company}</h2><p></p>`
-   }[page]||''
-   if((page==='learn'||page==='cases')&&[0,3,8,12].includes(j)){
-    main.insertAdjacentHTML('beforeend','<h2>'+({0:'1부 · 초기 투자와 확장',3:'2부 · 기업용 소프트웨어의 고객',8:'3부 · 플랫폼에서 일어나는 거래',12:'4부 · 성장의 비용과 위험'})[j]+'</h2>')
-   }
-   main.insertAdjacentHTML('beforeend',body+row(l,j))
-   if(page==='notes')main.querySelectorAll('p')[j].textContent=saved.choice?saved.choice+'\n'+saved.memo:'아직 기록이 없습니다.'
-  })
+function sourceList(l){return '<ol class="source-list">'+l.sources.map(([type,name,url,hint])=>'<li><small>'+esc(type)+'</small><br><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(name)+' ↗</a><p>'+esc(hint)+'</p></li>').join('')+'</ol>'}
+function row(l,i){return '<a class="case-row" href="'+caseHref(i)+'"><span class="number">'+number(i)+'</span><span class="company">'+esc(l.company)+'<small>'+l.year+' · '+esc(kind(i))+'</small></span><span class="question">'+esc(l.title)+'</span><span class="status">'+(read(i).choice?'✓ 기록':esc(l.concept))+' ↗</span></a>'}
+function exhibit(i,l){const [title,sub,data,note]=examples[i];let body=data?'<div class="bars">'+data.map(([label,value,display])=>'<div class="bar"><span>'+esc(label)+'</span><div class="bar-track"><i style="width:'+value/Math.max(...data.map(r=>r[1]),([0,1,3,4,6,10,14].includes(i)?100:0))*100+'%"></i></div><b>'+esc(display)+'</b></div>').join('')+'</div>':'<div class="callout">'+esc(note)+'</div>';return '<figure class="exhibit"><figcaption>'+esc(title)+'</figcaption><div class="legend">'+esc(sub)+'</div>'+body+'<div class="exhibit-note">'+(data?esc(note)+' · ':'')+'<a href="'+esc(l.sources[0][2])+'" target="_blank" rel="noopener">관련 원문 ↗</a></div></figure>'}
+function renderIndex(page){
+ const done=lessons.filter((_,i)=>read(i).choice).length
+ main.innerHTML='<section class="vc-hero"><div><div class="eyebrow">f00tnotes¹ / vc</div><h1>투자자의 관점을<br>연습하는 곳.</h1><p>기업이 성장하기 전, 그때의 투자자는 무엇을 알 수 있었을까? 실제 기업의 자료를 읽고 자신만의 판단을 세우고 복기합니다.</p></div><div class="stats"><div><strong>'+lessons.length+'</strong><small>기업 사례</small></div><div><strong>'+done+'</strong><small>나의 기록</small></div></div></section><div class="vc-index"><aside><h3>사례 탐색</h3><div class="index-filter"><button data-filter="all" aria-pressed="true">전체 사례</button>'+groups.map(g=>'<button data-filter="'+g.id+'" aria-pressed="false">'+esc(g.label)+'</button>').join('')+'<button data-filter="memo" aria-pressed="false">원본 투자 메모</button></div><input class="search" type="search" aria-label="기업이나 개념 검색" placeholder="기업, 개념 검색"></aside><div><div id="featured"><div class="eyebrow">실제 투자 메모</div><h2>원문에서 시작하기</h2><div class="feature-grid">'+[16,17,18].map(i=>'<a class="feature" href="'+caseHref(i)+'"><div class="feature-graphic">'+graphic(i)+'</div><div class="feature-text"><small>'+lessons[i].year+' · Bessemer</small><h3>'+esc(lessons[i].company)+'</h3><small>'+esc(lessons[i].title)+'</small></div></a>').join('')+'</div></div><div style="display:flex;justify-content:space-between;align-items:center"><h2>사례 아카이브</h2><small id="result-count"></small></div><div id="case-list"></div></div></div>'
+ let selected='all';const search=main.querySelector('.search'),list=main.querySelector('#case-list')
+ function update(){
+  const q=search.value.trim().toLocaleLowerCase()
+  const found=i=>(!q||[lessons[i].company,lessons[i].concept,lessons[i].title,kind(i)].join(' ').toLocaleLowerCase().includes(q))&&(selected==='all'||(selected==='memo'&&i>=16)||groups.find(g=>g.id===selected)?.indices.includes(i))
+  let count=0;list.innerHTML=groups.map(g=>{const indices=g.indices.filter(found);count+=indices.length;return indices.length?'<h3 class="group-label">'+esc(g.label)+'</h3><div class="case-table">'+indices.map(i=>row(lessons[i],i)).join('')+'</div>':''}).join('')||'<p class="empty">일치하는 사례가 없습니다.</p>'
+  main.querySelector('#result-count').textContent=count+'개 사례';main.querySelector('#featured').hidden=q!==''||selected!=='all'||page==='cases'
  }
- main.focus({preventScroll:true})
- window.scrollTo(0,0)
+ main.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{selected=b.dataset.filter;main.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',x===b));update()})
+ search.addEventListener('input',update);update()
 }
-addEventListener('hashchange',render)
-render()
+function renderCase(i){
+ const l=lessons[i],saved=read(i),outline=[['context','당시 상황'],['mechanism',l.concept],['judgment','투자 논점'],['memo','나의 투자 메모'],['review','실제 논리와 복기'],['sources','원문 자료']]
+ main.innerHTML='<div class="case-layout"><aside class="case-outline"><div class="outline-label">CASE '+number(i)+' · 목차</div>'+outline.map(([id,name])=>'<a data-section="'+id+'" href="#'+id+'">'+esc(name)+'</a>').join('')+'</aside><article class="case-article"><a class="muted" href="#cases">← 전체 사례</a><div class="eyebrow" style="margin-top:24px">CASE '+number(i)+' / '+esc(groupOf(i))+'</div><h1>'+esc(l.company)+'</h1><p class="subtitle">'+esc(l.title)+'</p><div class="case-meta"><span>'+l.year+'년 · '+esc(l.round)+'</span><span>'+esc(kind(i))+'</span><span>'+l.sources.length+'개 원문</span></div><section id="context"><h2>당시 상황</h2><p>'+esc(l.scene)+' <a href="'+esc(l.sources[0][2])+'" target="_blank" rel="noopener" style="color:var(--accent)">[1]</a></p><small>'+(actual(i)?'공개 자료를 바탕으로 구성한 학습 사례입니다. 회고 자료와 당시 기록을 구분합니다.':'상장 전후 공시를 이용한 분석 사례입니다. 실제 초기 투자 결정을 복원한 자료는 아닙니다.')+'</small></section><section id="mechanism"><h2>'+esc(l.concept)+'</h2><p>'+esc(l.lesson)+'</p>'+exhibit(i,l)+'</section><section id="judgment"><h2>투자 논점</h2><div class="lens-grid"><div class="lens"><h3>투자를 검토할 이유</h3><p>'+esc(lenses[i][0])+'</p></div><div class="lens"><h3>반대 논리</h3><p>'+esc(lenses[i][1])+'</p></div></div><p class="callout">'+esc(l.task)+'</p><small>양쪽 논리는 학습을 위한 분석 가설이며 실제 투자자의 발언이 아닙니다.</small></section><section id="memo"><h2>나의 투자 메모</h2><p>투자 여부보다 근거와 반증 조건이 중요합니다. 결론을 내리기 전에 어떤 질문을 더 할지 기록하세요.</p><form class="memo-form"><label for="choice">나의 판단</label><select id="choice" required><option value="">선택</option><option>투자</option><option>보류 후 추가 조사</option><option>투자 거절</option></select><label for="memo-text">핵심 가설 · 반대 논리 · 확인할 증거</label><textarea id="memo-text" required placeholder="이 기업이 성공하려면 무엇이 사실이어야 할까? 어떤 증거가 나오면 생각을 바꿀까?"></textarea><small>메모는 현재 브라우저에만 저장됩니다.</small><br><button type="submit">기록하고 복기하기</button><span role="status"></span></form></section><section id="review"><h2>실제 논리와 복기</h2><details class="review"><summary>검토할 증거와 이후 전개 읽기</summary><h3>가설 검증</h3><p>'+esc(l.test)+'</p>'+(l.person?'<h3>'+esc(l.person)+'의 관점</h3><p>'+esc(l.view)+'</p>':'')+'<h3>복기</h3><p>'+esc(l.outcome)+'</p><small>나중의 성공·실패는 당시 판단의 질과 동일하지 않습니다.</small></details></section><section id="sources"><h2>원문 자료</h2><p>기록과 회고를 구분하여 직접 읽어 보세요. 일부 원문은 영어입니다.</p>'+sourceList(l)+'</section><a class="primary-link" href="'+caseHref((i+1)%lessons.length)+'">다음 사례 · '+esc(lessons[(i+1)%lessons.length].company)+' →</a></article><aside class="case-related"><small>연결해서 읽기</small><a href="#concepts">'+esc(l.concept)+' · 개념 비교 ↗</a><a href="#library">원문 아카이브 ↗</a>'+groups.find(g=>g.indices.includes(i)).indices.filter(j=>j!==i).slice(0,3).map(j=>'<a href="'+caseHref(j)+'">'+esc(lessons[j].company)+'<small>'+esc(lessons[j].concept)+'</small></a>').join('')+'</aside></div>'
+ const form=main.querySelector('form'),choice=form.querySelector('select'),memo=form.querySelector('textarea');choice.value=saved.choice||'';memo.value=saved.memo||''
+ form.onsubmit=e=>{e.preventDefault();const status=form.querySelector('[role=status]');if(!memo.value.trim()){status.textContent='근거를 적어 주세요.';return}try{localStorage.setItem(key(i),JSON.stringify({choice:choice.value,memo:memo.value}));status.textContent='이 브라우저에 기록했습니다.'}catch{status.textContent='저장할 수 없습니다.'}const review=main.querySelector('.review');review.open=true;review.scrollIntoView({block:'start'})}
+ main.querySelectorAll('[data-section]').forEach(a=>a.onclick=e=>{e.preventDefault();const target=document.getElementById(a.dataset.section);target?.scrollIntoView({block:'start'});if(a.dataset.section==='review')main.querySelector('.review').open=true})
+ const sections=outline.map(([id])=>document.getElementById(id));function highlight(){let n=0;sections.forEach((s,j)=>{if(s.getBoundingClientRect().top<155)n=j});main.querySelectorAll('[data-section]').forEach((a,j)=>a.classList.toggle('current',n===j))}
+ window.addEventListener('scroll',highlight,{passive:true,signal:scrollController.signal});highlight()
+}
+
+const pathways=[
+ ['창업자와 초기 수요','Paul Graham · Do Things that Don’t Scale','https://essays.paulgraham.com/ds.html','스타트업이 수동으로 초기 고객을 만나면서 무엇을 학습하는지 읽고 도어대시의 직접 배달과 연결하세요.',1],
+ ['제품과 시장','Sequoia · The Arc Product-Market Fit Framework','https://sequoiacap.com/article/pmf-framework','고객이 문제를 인식하는 방식에 따라 제품 검증의 방향이 달라지는지 검토합니다.',16],
+ ['네트워크 효과','NFX · The Network Effects Manual','https://www.nfx.com/post/network-effects-manual','사용자가 늘 때 각 사용자에게 가치가 증가하는 경로를 구체적으로 비교합니다.',0],
+ ['시장과 지표','Paul Graham · Startup = Growth','https://essays.paulgraham.com/growth.html','성장률 자체보다 반복 성장의 조건과 제약을 생각하세요.',2],
+ ['창업자 판단','Paul Graham · What We Look for in Founders','https://essays.paulgraham.com/founders.html','이력보다 관찰할 수 있는 실행 행동을 어떻게 평가할지 생각하세요.',0],
+ ['도서','Andrew Chen · The Cold Start Problem','https://www.coldstart.com/','시장 초기의 공급과 수요를 어떤 좁은 단위에서 동시에 해결할 수 있을지 검토하세요.',18],
+ ['제품 성장','Sequoia · Evolution of a Product','https://articles.sequoiacap.com/evolution-of-a-product','제품의 초기 검증, 확장 단계에서 각기 어떤 증거가 필요한지 비교하세요.',17],
+ ['네트워크 효과','NFX · The Network Effects Bible','https://www.nfx.com/post/network-effects-bible','멀티호밍과 거래 우회가 플랫폼에 미치는 영향이 무엇인지 검토하세요.',8]
+]
+
+function renderResources(page){
+ const headings={library:['원문을 읽고, 연결하기','공개 투자 메모·공시·에세이·회고. 원문의 성격에 따라 근거의 무게를 다르게 봅니다.'],people:['투자자의 관점','실제 투자 당시 문서와 이후 설명을 구분합니다.'],concepts:['개념을 사례로 연결하기','개념의 정의보다 어떤 결정에 활용하는지 생각해 보세요.'],notes:['나의 투자 기록','같은 브라우저에 저장한 판단을 다시 읽고 수정할 수 있습니다.']}
+ const [title,subtitle]=headings[page]
+ main.innerHTML='<div class="vc-hero"><div><div class="eyebrow">VC / '+esc(page)+'</div><h1>'+title+'</h1><p>'+subtitle+'</p></div></div><div class="vc-index"><aside><a href="#cases">← 투자 사례 전체</a></aside><div id="resource-list"></div></div>'
+ const target=main.querySelector('#resource-list')
+ let rows=lessons.map((l,i)=>({l,i})); if(page==='people')rows=rows.filter(({l})=>l.person);if(page==='notes')rows=rows.filter(({i})=>read(i).choice)
+ if(page==='library')rows.sort((a,b)=>Number(b.i>=16)-Number(a.i>=16))
+ target.innerHTML=rows.map(({l,i})=>'<article class="resource"><small>'+number(i)+' · '+l.year+' · '+esc(kind(i))+'</small><h3><a href="'+caseHref(i)+'">'+esc(page==='concepts'?l.concept+' · '+l.company:page==='people'?l.person+' · '+l.company:l.company)+' ↗</a></h3>'+(page==='library'?sourceList(l):'<p>'+esc(page==='notes'?read(i).choice+' / '+read(i).memo:page==='people'?l.view:l.lesson)+'</p>')+'</article>').join('')||'<p class="empty">아직 남긴 기록이 없습니다. 사례에서 첫 투자 메모를 작성해 보세요.</p>'
+ if(page==='library')target.insertAdjacentHTML('afterbegin','<div class="eyebrow">읽기 경로</div><h2>사례에서 관점으로</h2><div class="pathways">'+pathways.map(([type,name,url,hint,i])=>'<div class="resource"><small>'+esc(type)+'</small><h3><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(name)+' ↗</a></h3><p>'+esc(hint)+'</p><a class="muted" href="'+caseHref(i)+'">연결 사례 · '+esc(lessons[i].company)+' →</a></div>').join('')+'</div><h2 style="margin-top:36px">기업별 원문</h2>')
+
+}
+let scrollController=new AbortController()
+function render(){
+ scrollController.abort();scrollController=new AbortController()
+ const route=location.hash.slice(1),id=Number(route.match(/^case-(\d+)$/)?.[1]),i=lessons[id]?id:-1,page=i>=0?'cases':Object.hasOwn(menu,route)?route:'learn'
+ nav.innerHTML=Object.entries(menu).map(([k,v])=>'<a href="#'+k+'" '+(k===page?'aria-current="page"':'')+'>'+v+'</a>').join('')
+ if(i>=0)renderCase(i);else if(page==='learn'||page==='cases')renderIndex(page);else renderResources(page)
+ main.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})
+ document.title=(i>=0?lessons[i].company+' · ':'')+'VC · f00tnotes¹'
+}
+addEventListener('hashchange',render);render()
