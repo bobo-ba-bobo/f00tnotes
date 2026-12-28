@@ -9,7 +9,7 @@
     if (!header) return
     if (links && !links.querySelector('[href="/venture"]')) {
       const li = document.createElement('li')
-      li.innerHTML = '<a href="/venture">VC 수업</a>'
+      li.innerHTML = '<a href="/venture">VC</a>'
       links.insertBefore(li, links.children[2] || null)
     }
     const btn = document.createElement('button')
