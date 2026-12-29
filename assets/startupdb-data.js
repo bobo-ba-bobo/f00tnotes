@@ -135,7 +135,7 @@ const STARTUPS = [
   { n: 'FTX', c: 'Bahamas', s: 'Crypto', vn: 32, st: 'defunct', note: 'Collapsed, 2022' },
 
   /* ---------- Enterprise software & infrastructure ---------- */
-  { n: 'Canva', c: 'Australia', s: 'Design', vn: 42, st: 'private' },
+  { n: 'Canva', c: 'Australia', s: 'Design', vn: 42, st: 'private', url: '/startupdb/canva' },
   { n: 'Miro', c: 'Netherlands', s: 'Collaboration', vn: 17.5, st: 'private' },
   { n: 'Grammarly (Superhuman)', c: 'US', s: 'Productivity', vn: 13, st: 'private' },
   { n: 'Celonis', c: 'Germany', s: 'Process Mining', vn: 13, st: 'private' },
@@ -238,7 +238,7 @@ const STARTUPS = [
   { n: 'Swiggy', c: 'India', s: 'Delivery', vn: 11.3, st: 'ipo', note: 'NSE: SWIGGY, 2024' },
   { n: 'Talabat', c: 'UAE', s: 'Delivery', vn: 10, st: 'ipo', note: 'DFM: TALABAT, 2024' },
   { n: 'Lenskart', c: 'India', s: 'Eyewear', vn: 8, st: 'ipo', note: 'NSE, 2025' },
-  { n: 'Duolingo', c: 'US', s: 'EdTech', vn: 6.5, st: 'ipo', note: 'NASDAQ: DUOL, 2021' },
+  { n: 'Duolingo', c: 'US', s: 'EdTech', vn: 6.5, st: 'ipo', note: 'NASDAQ: DUOL, 2021', url: '/startupdb/duolingo' },
   { n: 'Reddit', c: 'US', s: 'Social', vn: 6.4, st: 'ipo', note: 'NYSE: RDDT, 2024' },
   { n: 'Meesho', c: 'India', s: 'E-commerce', vn: 4.9, st: 'ipo', note: 'NSE, 2025' },
   { n: 'WhatsApp', c: 'US', s: 'Messaging', vn: 19, st: 'acquired', note: 'Meta, $19B, 2014' },
@@ -296,7 +296,7 @@ const STARTUPS = [
   { n: 'Argo AI', c: 'US', s: 'Autonomy', vn: 7.25, st: 'defunct', note: 'Wound down, 2022' },
 
   /* ---------- Cautionary tales ---------- */
-  { n: 'WeWork', c: 'US', s: 'PropTech', vn: 47, st: 'defunct', note: 'Chapter 11, 2023' },
+  { n: 'WeWork', c: 'US', s: 'PropTech', vn: 47, st: 'private', note: 'Chapter 11 2023 → restructured 2024', note_ko: '2023년 Chapter 11 → 2024년 회생·증권 등록 종료', url: '/startupdb/wework', statusSource: 'https://www.sec.gov/Archives/edgar/data/1813756/000119312524159169/d812118d1512g.htm' },
   { n: "Byju's", c: 'India', s: 'EdTech', vn: 22, st: 'defunct', note: 'Collapsed, 2024' },
   { n: 'Katerra', c: 'US', s: 'ConTech', vn: 4, st: 'defunct', note: 'Shut down, 2021' },
   { n: 'Convoy', c: 'US', s: 'Logistics', vn: 3.8, st: 'defunct', note: 'Shut down, 2023' },
