@@ -107,13 +107,13 @@
   @media(max-width:900px){ :root{--pad:24px;} .hd-title{font-size:34px;} .stats{gap:30px;} td.c-note{display:none;} .outcome-sm{display:block;} }
   @media(max-width:600px){ :root{--pad:20px;} .hd-title{font-size:27px;} .hd-lede{font-size:15.5px;} td.c-val,.hq{display:none;} .fsep{display:none;} .sel{flex:1 1 45%;max-width:none;} footer{flex-direction:column;gap:16px;} }
 </style>
-  <script src="/assets/reading.js?v=4"></script>
+  <script src="/assets/reading.js?v=5"></script>
   <link rel="stylesheet" href="/assets/editorial.css?v=4" />
   <link rel="canonical" href="https://www.f00tnotes1.com/startupdb" />
   <link rel="alternate" type="application/rss+xml" title="f00tnotes¹ Research" href="https://www.f00tnotes1.com/feed.xml" />
   <script defer src="/assets/analytics.js"></script>
 <link rel="stylesheet" href="/assets/editorial-v2.css?v=1">
-<link rel="stylesheet" href="/assets/company-wiki.css?v=1"></head>
+<link rel="stylesheet" href="/assets/company-wiki.css?v=2"></head>
 <body class="db-page">
 
 <nav>
@@ -139,7 +139,7 @@
   </header>
 
   <hr class="rule" />
-<section class="wiki-list"><header><h2><span data-ko>기업 위키</span><span data-en>Company wiki</span></h2><small><span data-ko>7개 심층 기업 사례 · 원문 기반</span><span data-en>7 source-led company profiles</span></small></header><div class="wiki-listgrid"><a href="/startupdb/databricks"><small>Data / AI</small><strong>Databricks ↗</strong><span class="wiki-headline"><span data-ko>데이터 처리량이 매출이 되는 구조</span><span data-en>Usage-based data economics</span></span><b>&gt;$8B<em><span data-ko>2026.12 매출 런레이트</span><span data-en>2026.12 run rate</span></em></b></a><a href="/startupdb/stripe"><small>Payments</small><strong>Stripe ↗</strong><span class="wiki-headline"><span data-ko>결제 거래액은 매출이 아니다</span><span data-en>Volume is not revenue</span></span><b>$1.9T<em><span data-ko>2025년 결제 거래액</span><span data-en>2025 payment volume</span></em></b></a><a href="/startupdb/anthropic"><small>Foundation models</small><strong>Anthropic ↗</strong><span class="wiki-headline"><span data-ko>AI 매출과 연산비의 구조</span><span data-en>AI revenue and compute costs</span></span><b>$33.24B<em><span data-ko>2026년 1~9월 매출</span><span data-en>9M 2026 revenue</span></em></b></a><a href="/startupdb/figma"><small>Design / Collaboration</small><strong>Figma ↗</strong><span class="wiki-headline"><span data-ko>디자인 툴에서 협업 인프라로</span><span data-en>From design tools to infrastructure</span></span><b>131%<em><span data-ko>2026년 3분기 NDR</span><span data-en>Q3 2026 NDR</span></em></b></a><a href="/startupdb/canva"><small>Design / Productivity</small><strong>Canva ↗</strong><span class="wiki-headline"><span data-ko>무료 디자인과 조직의 반복 업무</span><span data-en>Free design, then enterprise workflows</span></span><b>260M<em><span data-ko>2025 월간 사용자</span><span data-en>2025 monthly users</span></em></b></a><a href="/startupdb/duolingo"><small>EdTech</small><strong>Duolingo ↗</strong><span class="wiki-headline"><span data-ko>무료 학습과 구독의 연결</span><span data-en>Free learning and subscriptions</span></span><b>64.9M<em><span data-ko>2026년 3분기 DAU</span><span data-en>Q3 2026 DAU</span></em></b></a><a href="/startupdb/wework"><small>PropTech · 실패·회생 사례</small><strong>WeWork ↗</strong><span class="wiki-headline"><span data-ko>반복매출과 장기 임차 비용</span><span data-en>Recurring revenue vs long leases</span></span><b>$47.2B<em><span data-ko>2019.06 미래 최소 임차료 약정</span><span data-en>Jun 2019 future lease payments</span></em></b></a></div></section>
+<section class="wiki-list"><header><h2><span data-ko>기업 위키</span><span data-en>Company wiki</span></h2><small id="wiki-total" aria-live="polite"><span data-ko>8개 심층 기업 사례 · 원문 기반</span><span data-en>8 source-led company profiles</span></small></header><div class="wiki-controls" hidden><label for="wiki-q"><span data-ko>기업·주제 검색</span><span data-en>Search cases by company or topic</span></label><div><input type="search" id="wiki-q" autocomplete="off"/><button type="button" id="wiki-clear"><span data-ko>초기화</span><span data-en>Clear</span></button></div></div><div class="wiki-listgrid"><a href="/startupdb/databricks" data-search="데이터브릭스 Databricks DBU AI 런레이트"><small>Data / AI</small><strong>Databricks ↗</strong><span class="wiki-headline"><span data-ko>데이터 처리량이 매출이 되는 구조</span><span data-en>Usage-based data economics</span></span><b>&gt;$8B<em><span data-ko>매출 런레이트</span><span data-en>Revenue run rate</span> · 2026.12</em></b></a><a href="/startupdb/stripe" data-search="결제 스트라이프 Stripe GMV"><small>Payments / Fintech</small><strong>Stripe ↗</strong><span class="wiki-headline"><span data-ko>결제 거래액은 매출이 아니다</span><span data-en>Volume is not revenue</span></span><b>$1.9T<em><span data-ko>2025년 결제 거래액</span><span data-en>2025 payment volume</span> · FY 2025</em></b></a><a href="/startupdb/anthropic" data-search="앤트로픽 Claude AI 손익"><small>AI / Foundation models</small><strong>Anthropic ↗</strong><span class="wiki-headline"><span data-ko>AI 매출, 연산비와 현금흐름</span><span data-en>AI revenue, compute and cash flow</span></span><b>$33.24B<em><span data-ko>9개월 매출</span><span data-en>9M revenue</span> · 2026.01–09</em></b></a><a href="/startupdb/figma" data-search="피그마 NDR ARR"><small>Design / Collaboration</small><strong>Figma ↗</strong><span class="wiki-headline"><span data-ko>디자인 툴에서 협업 인프라로</span><span data-en>From design tools to infrastructure</span></span><b>131%<em><span data-ko>Net Dollar Retention</span><span data-en>Net Dollar Retention</span> · 2026.09.30</em></b></a><a href="/startupdb/canva" data-search="캔바 Canva freemium"><small>Design / Productivity</small><strong>Canva ↗</strong><span class="wiki-headline"><span data-ko>무료 디자인과 조직의 반복 업무</span><span data-en>Free design, then enterprise workflows</span></span><b>260M<em><span data-ko>월간 사용자</span><span data-en>Monthly users</span> · 2025 review</em></b></a><a href="/startupdb/duolingo" data-search="듀오링고 구독 bookings"><small>EdTech / Consumer subscription</small><strong>Duolingo ↗</strong><span class="wiki-headline"><span data-ko>무료 학습과 구독의 연결</span><span data-en>Free learning and subscriptions</span></span><b>64.9M<em><span data-ko>일간 활성 사용자</span><span data-en>Daily active users</span> · Q3 2026 avg</em></b></a><a href="/startupdb/wework" data-search="위워크 실패 회생 임대 Chapter 11"><small>PropTech / Flexible workspace</small><strong>WeWork ↗</strong><span class="wiki-headline"><span data-ko>반복매출과 장기 임차 비용</span><span data-en>Recurring revenue vs long leases</span></span><b>$47.2B<em><span data-ko>미래 최소 임차료 약정</span><span data-en>Future minimum lease payments</span> · 2019.06.30</em></b></a><a href="/startupdb/snowflake" data-search="스노우플레이크 Snowflake RPO NRR 클라우드 데이터"><small>Data / Cloud infrastructure</small><strong>Snowflake ↗</strong><span class="wiki-headline"><span data-ko>계약한 용량과 실제 사용량의 차이</span><span data-en>Contracted capacity vs actual consumption</span></span><b>$1.68B<em><span data-ko>분기 제품 매출</span><span data-en>Quarterly product revenue</span> · Q3 FY27</em></b></a></div><p id="wiki-empty" hidden><span data-ko>해당하는 기업 사례가 없습니다.</span><span data-en>No matching company cases.</span></p><button type="button" id="wiki-more" hidden><span data-ko>기업 사례 더 보기</span><span data-en>Show more cases</span></button></section>
   <details class="basis"><summary><span data-en>Valuation methodology & data dates</span><span data-ko>기업가치와 데이터 기준일</span></summary><p class="note">
     <span data-en>Values are historical collected transaction or reported marks, not necessarily current. Individual dates and sources are shown when verified. For exited companies, a historical financing or transaction mark may be shown; it is not current market capitalization. Selection is curated, not exhaustive: roughly 1,200 companies have crossed $1B worldwide, and this list keeps the ones an early-stage investor should be able to name on the spot. Last updated 2026.08.</span>
     <span data-ko>기존에 수집한 거래·보도 기준의 기업가치입니다. 현재 평가액과 다를 수 있으며 신주 투자, 구주 거래, IPO, 인수 가격은 같은 기준이 아니며 상장 기업의 과거 투자 평가액은 현재 시가총액이 아닙니다. 개별 평가 기준과 출처를 확인한 경우 행에 표시하고, 확인되지 않은 기록은 기준일 미확인으로 구분합니다. 전체 데이터는 2026년 8월 수집본을 바탕으로 개별 갱신 중입니다.</span>
@@ -149,7 +149,7 @@
   <hr class="rule" />
 
   <div class="ctrl">
-    <input type="text" class="search" id="q" autocomplete="off">
+    <input type="search" class="search" id="q" autocomplete="off">
 
     <div class="filters">
       <button class="chip on" data-status="all"></button>
@@ -189,7 +189,7 @@
   </ul>
 </footer>
 
-<script src="/assets/startupdb-data.js?v=5"></script>
+<script src="/assets/startupdb-data.js?v=6"></script>
 <script>
 (function () {
   'use strict';
@@ -249,8 +249,33 @@
 
   var state = { q: '', status: 'all', sector: 'all', region: 'all', sort: 'val', wikiOnly: false };
 
+  // Wiki discovery is independent from the historical valuation table.
+  var wikiCards = Array.from(document.querySelectorAll('.wiki-listgrid > a'));
+  var wikiQ = document.getElementById('wiki-q'), wikiMore = document.getElementById('wiki-more');
+  var wikiLimit = 8;
+  wikiQ.placeholder = L === 'ko' ? '예: Snowflake, 구독, RPO' : 'e.g. Snowflake, subscription, RPO';
+  document.querySelector('.wiki-controls').hidden = false;
+  function renderWiki() {
+    var terms = wikiQ.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var matching = wikiCards.filter(function(card) {
+      var text = (card.textContent + ' ' + card.dataset.search).toLowerCase();
+      return terms.every(function(term) { return text.indexOf(term) !== -1; });
+    });
+    wikiCards.forEach(function(card) { card.hidden = matching.indexOf(card) < 0 || matching.indexOf(card) >= wikiLimit; });
+    document.getElementById('wiki-total').textContent = L === 'ko'
+      ? matching.length + ' / ' + wikiCards.length + '개 심층 기업 사례 · 원문 기반'
+      : matching.length + ' of ' + wikiCards.length + ' source-led company profiles';
+    document.getElementById('wiki-empty').hidden = matching.length > 0;
+    wikiMore.hidden = matching.length <= wikiLimit;
+  }
+  wikiQ.addEventListener('input', function() { wikiLimit = 8; renderWiki(); });
+  document.getElementById('wiki-clear').addEventListener('click', function() { wikiQ.value = ''; wikiLimit = 8; renderWiki(); wikiQ.focus(); });
+  wikiMore.addEventListener('click', function() { wikiLimit += 8; renderWiki(); });
+  renderWiki();
+
   // static labels
   el.q.placeholder = T.search;
+  el.q.setAttribute('aria-label', T.search);
   el.empty.textContent = T.empty;
   el.thead.innerHTML = T.head.map(function (h, i) {
     return '<th' + (i === 3 ? ' style="text-align:right"' : '') + '>' + h + '</th>';

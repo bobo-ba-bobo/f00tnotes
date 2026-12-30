@@ -23,10 +23,12 @@
     header.after(btn)
     function paint() {
       const light = root.dataset.theme === 'light'
-      btn.textContent = light ? '◐  어둡게' : '◑  밝게'
+      const ko = root.lang !== 'en'
+      btn.textContent = ko ? (light ? '◐  어둡게' : '◑  밝게') : (light ? '◐  Dark' : '◑  Light')
       btn.setAttribute('aria-pressed', String(!light))
-      btn.setAttribute('aria-label', light ? '어두운 화면으로 전환' : '밝은 화면으로 전환')
-      btn.title = light ? '어두운 화면으로 전환' : '밝은 화면으로 전환'
+      const label = ko ? (light ? '어두운 화면으로 전환' : '밝은 화면으로 전환') : (light ? 'Switch to dark theme' : 'Switch to light theme')
+      btn.setAttribute('aria-label', label)
+      btn.title = label
       const meta = document.querySelector('[name="theme-color"]')
       if (meta) meta.content = light ? '#ffffff' : '#151617'
     }

@@ -175,7 +175,7 @@ const STARTUPS = [
   { n: 'Ledger', c: 'France', s: 'Crypto Hardware', vn: 1.4, st: 'private' },
   { n: 'Linear', c: 'US', s: 'Dev Tools', vn: 1.25, st: 'private' },
   { n: 'UiPath', c: 'Romania', s: 'Automation', vn: 35, st: 'ipo', note: 'NYSE: PATH, 2021' },
-  { n: 'Snowflake', c: 'US', s: 'Data', vn: 33, st: 'ipo', note: 'NYSE: SNOW, 2020' },
+  { n: 'Snowflake', c: 'US', s: 'Data', vn: 33, st: 'ipo', note: 'NYSE: SNOW, 2020', url: '/startupdb/snowflake' },
   { n: 'Figma', c: 'US', s: 'Design', vn: 20, st: 'ipo', note: 'NYSE: FIG, 2025', url: '/startupdb/figma' },
   { n: 'GitLab', c: 'US', s: 'Dev Tools', vn: 11, st: 'ipo', note: 'NASDAQ: GTLB, 2021' },
   { n: 'Confluent', c: 'US', s: 'Data', vn: 9.1, st: 'ipo', note: 'NASDAQ: CFLT, 2021' },
