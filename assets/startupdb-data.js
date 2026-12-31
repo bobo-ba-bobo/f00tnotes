@@ -228,7 +228,7 @@ const STARTUPS = [
   { n: 'Substack', c: 'US', s: 'Creator', vn: 1.1, st: 'private' },
   { n: 'Lime', c: 'US', s: 'Micromobility', vn: 1, st: 'private' },
   { n: 'Coupang', c: 'Korea', s: 'E-commerce', vn: 60, st: 'ipo', note: 'NYSE: CPNG, 2021' },
-  { n: 'Airbnb', c: 'US', s: 'Travel', vn: 47, st: 'ipo', note: 'NASDAQ: ABNB, 2020' },
+  { n: 'Airbnb', c: 'US', s: 'Travel', vn: 47, st: 'ipo', note: 'NASDAQ: ABNB, 2020', url: '/startupdb/airbnb' },
   { n: 'Roblox', c: 'US', s: 'Gaming', vn: 41, st: 'ipo', note: 'NYSE: RBLX, 2021' },
   { n: 'Grab', c: 'Singapore', s: 'Super App', vn: 40, st: 'ipo', note: 'NASDAQ: GRAB, 2021' },
   { n: 'DoorDash', c: 'US', s: 'Delivery', vn: 39, st: 'ipo', note: 'NASDAQ: DASH, 2020' },
