@@ -231,7 +231,7 @@ const STARTUPS = [
   { n: 'Airbnb', c: 'US', s: 'Travel', vn: 47, st: 'ipo', note: 'NASDAQ: ABNB, 2020', url: '/startupdb/airbnb' },
   { n: 'Roblox', c: 'US', s: 'Gaming', vn: 41, st: 'ipo', note: 'NYSE: RBLX, 2021' },
   { n: 'Grab', c: 'Singapore', s: 'Super App', vn: 40, st: 'ipo', note: 'NASDAQ: GRAB, 2021' },
-  { n: 'DoorDash', c: 'US', s: 'Delivery', vn: 39, st: 'ipo', note: 'NASDAQ: DASH, 2020' },
+  { n: 'DoorDash', c: 'US', s: 'Delivery', vn: 39, st: 'ipo', note: 'NASDAQ: DASH, 2020', url: '/startupdb/doordash' },
   { n: 'Instacart', c: 'US', s: 'Delivery', vn: 39, st: 'ipo', note: 'NASDAQ: CART, 2023' },
   { n: 'Paytm', c: 'India', s: 'Fintech', vn: 20, st: 'ipo', note: 'NSE: PAYTM, 2021' },
   { n: 'Zomato (Eternal)', c: 'India', s: 'Delivery', vn: 13, st: 'ipo', note: 'NSE: ETERNAL, 2021' },
