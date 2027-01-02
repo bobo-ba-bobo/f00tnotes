@@ -59,7 +59,8 @@
     var count=STARTUPS.reduce(function(n,row){n[row.st]=(n[row.st]||0)+1;return n;},Object.create(null));
     put(df,'p','home-mini-stat',l('PRIVATE ','비상장 ')+(count.private||0)+l('  /  IPO ','  /  상장 ')+(count.ipo||0)+l('  /  M&A ','  /  인수 ')+(count.acquired||0));
     var rows=put(df,'div','home-data-list');
-    ['DoorDash','Airbnb','Snowflake','Canva','WeWork'].forEach(function(n){
+    var shopify=put(rows,'a','home-data-row');shopify.href='/startupdb/shopify';put(shopify,'strong',null,'Shopify ↗');put(shopify,'span',null,l('IPO','상장'));
+    ['DoorDash','Airbnb','Snowflake','Canva'].forEach(function(n){
       var p=STARTUPS.find(function(r){return r.n===n;});if(!p)return;
       var row=put(rows,valid(p.url)?'a':'div','home-data-row');
       if(valid(p.url))row.href=p.url;
